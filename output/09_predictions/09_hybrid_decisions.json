@@ -21,7 +21,7 @@
     "triggered_rules": [
       "R5_no_hazard_rule_fired"
     ],
-    "latency_ms": 1693.6,
+    "latency_ms": 1397.36,
     "annotated_image": "output/09_predictions/IMG_19258_annotated.jpg"
   },
   {
@@ -47,7 +47,7 @@
       "R2_prominent_medium_object",
       "R4_low_light_caution"
     ],
-    "latency_ms": 948.68,
+    "latency_ms": 886.61,
     "annotated_image": "output/09_predictions/IMG_19229_annotated.jpg"
   },
   {
@@ -75,7 +75,7 @@
     "triggered_rules": [
       "R3_cluttered_scene"
     ],
-    "latency_ms": 840.42,
+    "latency_ms": 792.04,
     "annotated_image": "output/09_predictions/IMG_19209_annotated.jpg"
   },
   {
@@ -107,7 +107,7 @@
     "triggered_rules": [
       "R3_cluttered_scene"
     ],
-    "latency_ms": 811.04,
+    "latency_ms": 801.2,
     "annotated_image": "output/09_predictions/IMG_19211_annotated.jpg"
   },
   {
@@ -134,7 +134,7 @@
       "R1_high_risk_obstacle",
       "R2_prominent_medium_object"
     ],
-    "latency_ms": 803.49,
+    "latency_ms": 781.96,
     "annotated_image": "output/09_predictions/IMG_19194_annotated.jpg"
   },
   {
@@ -159,7 +159,7 @@
     "triggered_rules": [
       "R2_prominent_medium_object"
     ],
-    "latency_ms": 1017.28,
+    "latency_ms": 980.95,
     "annotated_image": "output/09_predictions/IMG_19226_annotated.jpg"
   }
 ]

@@ -135,14 +135,14 @@ window.CEP_DATA = {
     images_with_person: 38,
     pct_person: "9.5%",
     person_boxes: 117,
-    method: "GaussianBlur(radius=18) over Person bounding boxes",
+    method: "Union of GT + YOLOv8s (conf>=0.20) Person boxes, +12% padding, GaussianBlur(radius=24)",
     retention: "Local storage only; no cloud upload or PII database",
     samples: [
-      { id: "IMG_23792", count: 2, img: "../output/11_blurred_demo/IMG_23792_anonymized.jpg" },
-      { id: "IMG_23784", count: 1, img: "../output/11_blurred_demo/IMG_23784_anonymized.jpg" },
-      { id: "IMG_23786", count: 1, img: "../output/11_blurred_demo/IMG_23786_anonymized.jpg" },
-      { id: "IMG_23847", count: 1, img: "../output/11_blurred_demo/IMG_23847_anonymized.jpg" },
-      { id: "IMG_24270", count: 2, img: "../output/11_blurred_demo/IMG_24270_anonymized.jpg" }
+      { id: "IMG_20891", count: 19, img: "../output/11_blurred_demo/IMG_20891_anonymized.jpg" },
+      { id: "IMG_19209", count: 13, img: "../output/11_blurred_demo/IMG_19209_anonymized.jpg" },
+      { id: "IMG_19211", count: 16, img: "../output/11_blurred_demo/IMG_19211_anonymized.jpg" },
+      { id: "IMG_20274", count: 56, img: "../output/11_blurred_demo/IMG_20274_anonymized.jpg" },
+      { id: "IMG_23110", count: 10, img: "../output/11_blurred_demo/IMG_23110_anonymized.jpg" }
     ]
   },
   hardware: {

@@ -2,14 +2,20 @@
   const D = window.CEP_DATA;
 
   // --- Tabs ---
+  function activateTab(name) {
+    const targetBtn = document.querySelector(`.tab-btn[data-tab="${name}"]`);
+    const targetPanel = document.getElementById("tab-" + name);
+    if (!targetBtn || !targetPanel) return;
+    document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+    document.querySelectorAll(".tab-panel").forEach((p) => p.classList.remove("active"));
+    targetBtn.classList.add("active");
+    targetPanel.classList.add("active");
+  }
   document.querySelectorAll(".tab-btn").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
-      document.querySelectorAll(".tab-panel").forEach((p) => p.classList.remove("active"));
-      btn.classList.add("active");
-      document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
-    });
+    btn.addEventListener("click", () => activateTab(btn.dataset.tab));
   });
+  const initialTab = new URLSearchParams(window.location.search).get("tab");
+  if (initialTab) activateTab(initialTab);
 
   // --- Lightbox ---
   const lightbox = document.getElementById("lightbox");
@@ -246,6 +252,7 @@
   const btnAuto = document.getElementById("btn-cam-auto");
   const btnStop = document.getElementById("btn-cam-stop");
   const inputUpload = document.getElementById("input-upload");
+  const chkBlur = document.getElementById("chk-blur-persons");
   const liveAnnotated = document.getElementById("live-annotated");
   const liveEmpty = document.getElementById("live-annotated-empty");
   const liveMeta = document.getElementById("live-meta");
@@ -304,7 +311,7 @@
       const res = await fetch("/api/analyze", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload)
+        body: JSON.stringify({ ...payload, blur_persons: chkBlur ? chkBlur.checked : true })
       });
       const out = await res.json();
       if (out.error) throw new Error(out.error);

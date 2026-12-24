@@ -4,39 +4,49 @@
   "pct_images_containing_person": 9.5,
   "test_images_containing_person": 16,
   "total_person_boxes_in_manifest": 117,
-  "anonymization_method": "GaussianBlur(radius=18) applied to Person bounding boxes",
+  "anonymization_method": "Union of GT + YOLOv8s (conf>=0.20) Person boxes, +12% padding, GaussianBlur(radius=24)",
   "retention_control": "Inference prototype writes annotated outputs locally to output/09_predictions/ with no cloud upload or PII database storage.",
   "dataset_source": "ROD-Dataset (Kaggle, abtinzandi/obstacle-detection-dataset)",
   "demo_anonymized_samples": [
     {
-      "image_id": "IMG_23792",
+      "image_id": "IMG_20891",
       "split": "valid",
-      "person_regions_blurred": 2,
-      "saved_file": "output/11_blurred_demo/IMG_23792_anonymized.jpg"
+      "gt_person_boxes": 7,
+      "yolo_person_boxes": 12,
+      "total_regions_blurred": 19,
+      "saved_file": "output/11_blurred_demo/IMG_20891_anonymized.jpg"
     },
     {
-      "image_id": "IMG_23784",
-      "split": "valid",
-      "person_regions_blurred": 1,
-      "saved_file": "output/11_blurred_demo/IMG_23784_anonymized.jpg"
+      "image_id": "IMG_19209",
+      "split": "test",
+      "gt_person_boxes": 5,
+      "yolo_person_boxes": 8,
+      "total_regions_blurred": 13,
+      "saved_file": "output/11_blurred_demo/IMG_19209_anonymized.jpg"
     },
     {
-      "image_id": "IMG_23786",
-      "split": "valid",
-      "person_regions_blurred": 1,
-      "saved_file": "output/11_blurred_demo/IMG_23786_anonymized.jpg"
+      "image_id": "IMG_19211",
+      "split": "test",
+      "gt_person_boxes": 4,
+      "yolo_person_boxes": 12,
+      "total_regions_blurred": 16,
+      "saved_file": "output/11_blurred_demo/IMG_19211_anonymized.jpg"
     },
     {
-      "image_id": "IMG_23847",
-      "split": "valid",
-      "person_regions_blurred": 1,
-      "saved_file": "output/11_blurred_demo/IMG_23847_anonymized.jpg"
+      "image_id": "IMG_20274",
+      "split": "test",
+      "gt_person_boxes": 30,
+      "yolo_person_boxes": 26,
+      "total_regions_blurred": 56,
+      "saved_file": "output/11_blurred_demo/IMG_20274_anonymized.jpg"
     },
     {
-      "image_id": "IMG_24270",
+      "image_id": "IMG_23110",
       "split": "valid",
-      "person_regions_blurred": 2,
-      "saved_file": "output/11_blurred_demo/IMG_24270_anonymized.jpg"
+      "gt_person_boxes": 5,
+      "yolo_person_boxes": 5,
+      "total_regions_blurred": 10,
+      "saved_file": "output/11_blurred_demo/IMG_23110_anonymized.jpg"
     }
   ]
 }

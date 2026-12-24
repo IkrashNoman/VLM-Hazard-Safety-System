@@ -28,7 +28,7 @@ from pathlib import Path
 import threading
 import time
 
-from PIL import Image, ImageStat
+from PIL import Image, ImageFilter, ImageStat
 import torch
 from transformers import BlipForConditionalGeneration, BlipProcessor
 from ultralytics import YOLO
@@ -149,7 +149,7 @@ class HybridEngine:
         self.blip.eval()
         print("Engine ready!")
 
-    def analyze(self, rgb: Image.Image, skip_vlm: bool = False) -> dict:
+    def analyze(self, rgb: Image.Image, skip_vlm: bool = False, blur_persons: bool = True) -> dict:
         with self.lock:
             t0 = time.perf_counter()
             gray = rgb.convert("L").resize((64, 64))
@@ -222,9 +222,22 @@ class HybridEngine:
                 decision = "NO_HAZARD_DETECTED"
                 reason = f"Ensemble score {final_score:.3f} < threshold {gp['decision_thresh']:.3f}."
 
-            # Annotated JPEG (BGR -> RGB)
+            # Annotated JPEG (BGR -> RGB) with optional privacy blurring of Person boxes
             plotted_bgr = res.plot()
             annotated = Image.fromarray(plotted_bgr[:, :, ::-1])
+            blurred_persons = 0
+            if blur_persons and res.boxes is not None and len(res.boxes) > 0:
+                aw, ah = annotated.size
+                for b in res.boxes:
+                    if self.yolo.names[int(b.cls.item())] == "Person" and float(b.conf.item()) >= 0.20:
+                        x1, y1, x2, y2 = map(int, b.xyxy[0].tolist())
+                        px, py = int((x2 - x1) * 0.12), int((y2 - y1) * 0.12)
+                        rx1, ry1 = max(0, x1 - px), max(0, y1 - py)
+                        rx2, ry2 = min(aw, x2 + px), min(ah, y2 + py)
+                        if rx2 > rx1 and ry2 > ry1:
+                            crop = annotated.crop((rx1, ry1, rx2, ry2)).filter(ImageFilter.GaussianBlur(radius=24))
+                            annotated.paste(crop, (rx1, ry1))
+                            blurred_persons += 1
             buf = io.BytesIO()
             annotated.save(buf, format="JPEG", quality=85)
             img_b64 = "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode("ascii")
@@ -245,6 +258,7 @@ class HybridEngine:
                 "triggered_rules": triggered_rules,
                 "latency_ms": total_ms,
                 "skip_vlm": skip_vlm,
+                "blurred_persons": blurred_persons,
                 "annotated_image": img_b64,
             }
 
@@ -349,6 +363,7 @@ class Handler(SimpleHTTPRequestHandler):
             length = int(self.headers.get("Content-Length", "0"))
             body = json.loads(self.rfile.read(length).decode("utf-8"))
             skip_vlm = bool(body.get("skip_vlm", False))
+            blur_persons = bool(body.get("blur_persons", True))
 
             if body.get("image_data_url"):
                 data_url = body["image_data_url"]
@@ -368,7 +383,7 @@ class Handler(SimpleHTTPRequestHandler):
                 self._send_json({"error": "Provide image_data_url or file_path"}, 400)
                 return
 
-            result = ENGINE.analyze(rgb, skip_vlm=skip_vlm)
+            result = ENGINE.analyze(rgb, skip_vlm=skip_vlm, blur_persons=blur_persons)
             result["source"] = source_label
             self._send_json(result)
         except Exception as exc:

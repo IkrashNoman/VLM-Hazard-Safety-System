@@ -27,7 +27,7 @@ import json
 from pathlib import Path
 import time
 
-from PIL import Image, ImageStat
+from PIL import Image, ImageFilter, ImageStat
 import torch
 from transformers import BlipForConditionalGeneration, BlipProcessor
 from ultralytics import YOLO
@@ -268,9 +268,21 @@ def main() -> None:
         recommendation = build_recommendation(decision, det_summary, brightness)
         total_ms = round((time.perf_counter() - t0) * 1000.0, 2)
 
-        # Save annotated detection image
+        # Save annotated detection image with Person regions blurred for privacy
         annotated_path = PRED_OUT_DIR / f"{item['image_id']}_annotated.jpg"
-        det.save(filename=str(annotated_path))
+        plotted_rgb = Image.fromarray(det.plot()[:, :, ::-1])
+        if det.boxes is not None and len(det.boxes) > 0:
+            pw, ph = plotted_rgb.size
+            for b in det.boxes:
+                if yolo.names[int(b.cls.item())] == "Person" and float(b.conf.item()) >= 0.20:
+                    x1, y1, x2, y2 = map(int, b.xyxy[0].tolist())
+                    px, py = int((x2 - x1) * 0.12), int((y2 - y1) * 0.12)
+                    rx1, ry1 = max(0, x1 - px), max(0, y1 - py)
+                    rx2, ry2 = min(pw, x2 + px), min(ph, y2 + py)
+                    if rx2 > rx1 and ry2 > ry1:
+                        crop = plotted_rgb.crop((rx1, ry1, rx2, ry2)).filter(ImageFilter.GaussianBlur(radius=24))
+                        plotted_rgb.paste(crop, (rx1, ry1))
+        plotted_rgb.save(annotated_path, quality=92)
 
         rec = {
             "image_id": item["image_id"],

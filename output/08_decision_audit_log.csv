@@ -1,0 +1,201 @@
+image_id,condition,brightness,hazard_present_gt,primary_hazard_type,yolo_score,vlm_score,symbolic_score,ensemble_score,ensemble_pred,abstain_flag,decision,reason,vlm_caption,triggered_rules,vlm_hallucination_flag
+IMG_19194,clear,142.88,1,Plant Pot,0.5154,0.45,1.0,0.6856,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.686>=0.371,a green plastic pot with a black base,R1_high_risk_obstacle|R2_prominent_medium_object,0
+IMG_19209,cluttered_occluded,128.19,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a man and woman sitting at a table,R3_cluttered_scene,0
+IMG_19211,cluttered_occluded,122.73,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a man and woman are sitting at a table,R3_cluttered_scene,0
+IMG_19226,clear,104.46,1,Motorcycle,0.9366,0.45,0.55,0.6915,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.692>=0.371,a man in a helmet and leather jacket riding a motorcycle on a dirt road,R2_prominent_medium_object,1
+IMG_19229,low_light,50.73,1,Motorcycle,0.9221,0.45,0.7,0.9136,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.914>=0.371,a motorcycle parked in a garage with a light on,R2_prominent_medium_object|R4_low_light_caution,1
+IMG_19230,low_light,39.47,1,Motorcycle,0.9282,0.45,0.7,0.9161,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.916>=0.371,a motorcycle parked in front of a wooden wall,R2_prominent_medium_object|R4_low_light_caution,1
+IMG_19234,clear,130.94,1,Motorcycle,0.921,0.45,0.55,0.685,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.685>=0.371,a red motorcycle parked on the side of a road,R2_prominent_medium_object,1
+IMG_19239,clear,124.91,1,Bike,0.8662,0.45,0.55,0.6621,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.662>=0.371,a man and woman sitting on a bike,R2_prominent_medium_object,1
+IMG_19246,cluttered_occluded,138.94,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,mango trees in the field,R5_no_hazard_rule_fired,1
+IMG_19258,low_light,20.95,0,none,0.0,0.8,0.0,0.3336,0,1,ABSTAIN_HUMAN_REVIEW,low_confidence_boundary,a black and white photo of a stairway,R5_no_hazard_rule_fired,1
+IMG_19274,clear,224.9,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,people crossing a street in tokyo,R5_no_hazard_rule_fired,1
+IMG_19310,clear,141.06,1,Guard rail,0.8853,0.0,0.55,0.5788,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.579>=0.371,a metal rail on a road next to a forest,R2_prominent_medium_object,1
+IMG_19316,clear,162.21,0,none,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a city street with cars and pedestrians crossing,R5_no_hazard_rule_fired,1
+IMG_19324,low_light,64.99,1,Guard rail,0.8572,0.45,0.7,0.8864,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.886>=0.371,a car driving down a road with a hill in the background,R2_prominent_medium_object|R4_low_light_caution,1
+IMG_19329,clear,109.96,1,Guard rail,0.8483,0.45,0.55,0.6546,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.655>=0.371,a car is on the side of the road,R2_prominent_medium_object,1
+IMG_19335,clear,99.55,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a black and white image of a zebra crossing,R5_no_hazard_rule_fired,0
+IMG_19337,clear,124.69,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a field with trees and a soccer field,R3_cluttered_scene,0
+IMG_19373,clear,89.69,0,none,0.2431,0.0,0.0,0.1018,0,0,NO_HAZARD_DETECTED,ensemble_score=0.102<0.371,a street with a white line on it,R5_no_hazard_rule_fired,1
+IMG_19374,clear,96.43,0,none,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a car driving down a street with a white line painted on the road,R5_no_hazard_rule_fired,1
+IMG_19379,clear,101.07,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a person standing on a floor with a laptop,R5_no_hazard_rule_fired,1
+IMG_19381,clear,85.08,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a person is walking down the street with a umbrella,R5_no_hazard_rule_fired,1
+IMG_19384,low_light,83.91,1,Guard rail,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a car driving down a road with a shadow on the road,R5_no_hazard_rule_fired,1
+IMG_19385,low_light,78.18,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a curved road with a white line on it,R5_no_hazard_rule_fired,1
+IMG_19386,low_light,84.9,0,none,0.3684,0.45,0.9,0.7575,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.758>=0.371,a car driving down a road with a shadow on the ground,R2_prominent_medium_object|R3_cluttered_scene|R4_low_light_caution,1
+IMG_19387,clear,89.74,0,none,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a car driving down a road with a white line,R5_no_hazard_rule_fired,1
+IMG_19391,clear,91.66,0,none,0.2809,0.0,0.0,0.1176,0,0,NO_HAZARD_DETECTED,ensemble_score=0.118<0.371,a street with a white arrow painted on it,R5_no_hazard_rule_fired,1
+IMG_19392,clear,98.16,1,Guard rail,0.7584,0.45,0.55,0.6169,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.617>=0.371,a person riding a bike down a street,R2_prominent_medium_object,1
+IMG_19395,clear,107.94,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a street with a white line painted on it,R3_cluttered_scene,1
+IMG_19398,clear,99.05,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a person walking down a street with a dog,R5_no_hazard_rule_fired,1
+IMG_19404,low_light,59.09,1,Bench,0.9617,0.45,0.7,0.9301,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.930>=0.371,a bench in the middle of a park at night,R2_prominent_medium_object|R4_low_light_caution,0
+IMG_19406,low_light,80.23,1,Bench,0.9771,0.45,0.7,0.9366,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.937>=0.371,a bench in the middle of a city,R2_prominent_medium_object|R4_low_light_caution,0
+IMG_19408,low_light,52.57,1,Bench,0.9668,0.45,0.7,0.9323,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.932>=0.371,a bench in the middle of a park at night,R2_prominent_medium_object|R4_low_light_caution,0
+IMG_19420,low_light,71.03,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a group of children running in a race,R3_cluttered_scene,0
+IMG_19438,clear,120.16,1,Manhole,0.9583,0.88,0.7,0.8446,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.845>=0.371,a manhole with water droplets on it,R1_high_risk_obstacle,1
+IMG_19440,clear,121.41,1,Manhole,0.9473,0.88,0.7,0.84,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.840>=0.371,manholes - manholes - manholes - manholes - manholes - manholes - manholes - manhole,R1_high_risk_obstacle,1
+IMG_19454,clear,108.96,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a street with a white crosswalk on it,R5_no_hazard_rule_fired,1
+IMG_19461,cluttered_occluded,120.46,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,three young children running down the sidewalk,R3_cluttered_scene,1
+IMG_19470,clear,135.22,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a street with a traffic light and a stop sign,R5_no_hazard_rule_fired,1
+IMG_19484,clear,151.75,1,Manhole,0.9374,0.88,0.7,0.8359,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.836>=0.371,a manhole with a manhole on the ground,R1_high_risk_obstacle,1
+IMG_19497,clear,184.55,0,none,0.1056,0.0,0.0,0.0442,0,0,NO_HAZARD_DETECTED,ensemble_score=0.044<0.371,the scene of the shooting at the intersection of the intersection of the intersection and the intersection of the intersection,R5_no_hazard_rule_fired,0
+IMG_19521,low_light,77.87,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a small tree in the middle of a green field,R5_no_hazard_rule_fired,0
+IMG_19527,clear,117.13,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a tree in the yard,R5_no_hazard_rule_fired,0
+IMG_19530,low_light,61.55,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a person walking across a crosswalk on a street,R5_no_hazard_rule_fired,1
+IMG_19540,low_light,25.54,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a piano keyboard in the dark,R5_no_hazard_rule_fired,0
+IMG_19553,clear,119.38,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a tree in a field with a cloudy sky,R5_no_hazard_rule_fired,0
+IMG_19565,clear,107.84,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a small tree in a field,R5_no_hazard_rule_fired,0
+IMG_19569,clear,116.69,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a small tree in the middle of a yard,R5_no_hazard_rule_fired,0
+IMG_19595,clear,146.73,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a field with a tree in the middle,R5_no_hazard_rule_fired,0
+IMG_19620,clear,147.83,0,none,0.0,0.55,0.2,0.1873,0,0,NO_HAZARD_DETECTED,ensemble_score=0.187<0.371,a street sign with a car and a truck in the background,R3_cluttered_scene,1
+IMG_19641,cluttered_occluded,162.51,1,Chair,0.9495,0.45,0.55,0.6969,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.697>=0.371,a pink chair with black legs and a black frame,R2_prominent_medium_object,0
+IMG_19645,clear,118.36,1,Truck,0.9156,0.45,0.55,0.6827,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.683>=0.371,a truck is driving down the street in a city,R2_prominent_medium_object,1
+IMG_19668,clear,102.65,1,Car,0.9442,0.45,0.75,0.7704,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.770>=0.371,a white car parked on the side of a street,R2_prominent_medium_object|R3_cluttered_scene,1
+IMG_19693,cluttered_occluded,138.17,1,Car,0.9245,0.45,0.55,0.6865,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.686>=0.371,a car parked on the side of a street,R2_prominent_medium_object,1
+IMG_19711,clear,197.73,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a man running in a tunnel,R5_no_hazard_rule_fired,0
+IMG_19726,clear,210.8,1,Bike,0.934,0.0,0.55,0.5992,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.599>=0.371,hero hero vxr 2019,R2_prominent_medium_object,0
+IMG_19773,clear,146.02,0,none,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a chair in a room with a door,R5_no_hazard_rule_fired,0
+IMG_19779,clear,147.13,1,Chair,0.9432,0.45,0.55,0.6943,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.694>=0.371,a chair in a room with a door,R2_prominent_medium_object,0
+IMG_19791,clear,154.69,1,Chair,0.9364,0.45,0.55,0.6914,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.691>=0.371,a chair in a room with a picture on the floor,R2_prominent_medium_object,0
+IMG_19824,clear,158.26,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a road sign on the side of a mountain,R5_no_hazard_rule_fired,1
+IMG_19858,clear,107.37,1,Dustbin,0.9252,0.8,0.7,0.8145,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.815>=0.371,a group of three plastic trash cans,R1_high_risk_obstacle,0
+IMG_19860,clear,142.01,1,Bench,0.8886,0.45,0.55,0.6714,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.671>=0.371,a bench in the snow,R2_prominent_medium_object,0
+IMG_19861,clear,138.28,1,Bench,0.5459,0.45,0.55,0.528,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.528>=0.371,a bench in the snow,R2_prominent_medium_object,0
+IMG_19864,clear,142.85,1,Bench,0.8597,0.45,0.55,0.6593,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.659>=0.371,a black metal bench in the snow,R2_prominent_medium_object,0
+IMG_19867,clear,135.5,1,Dustbin,0.938,0.8,1.0,0.9335,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.933>=0.371,a trash can be seen in the snow,R1_high_risk_obstacle|R2_prominent_medium_object,0
+IMG_19881,clear,142.38,1,Bench,0.9458,0.45,0.55,0.6954,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.695>=0.371,a bench in the snow,R2_prominent_medium_object,0
+IMG_19882,clear,143.7,1,Bench,0.9644,0.45,0.55,0.7032,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.703>=0.371,a bench in the snow,R2_prominent_medium_object,0
+IMG_19926,clear,124.95,1,Traffic Cone,0.9449,0.8,0.7,0.8228,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.823>=0.371,a traffic cone on the side of a road,R1_high_risk_obstacle,1
+IMG_19927,clear,118.9,1,Bicycle Rack,0.8046,0.45,0.7,0.6931,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.693>=0.371,a metal bench with a metal seat and a metal frame,R1_high_risk_obstacle,1
+IMG_19937,cluttered_occluded,144.8,1,Traffic Barrel,0.9645,0.8,0.7,0.831,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.831>=0.371,two traffic cones on the sidewalk,R1_high_risk_obstacle,1
+IMG_19938,clear,151.46,1,Traffic Barrel,0.9692,0.8,0.9,0.9087,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.909>=0.371,a traffic cone on the side of a road,R1_high_risk_obstacle|R3_cluttered_scene,1
+IMG_19947,clear,143.48,1,Bicycle Rack,0.8605,0.8,0.7,0.7875,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.787>=0.371,a metal chair with a broken seat,R1_high_risk_obstacle,1
+IMG_19948,clear,146.14,1,Bicycle Rack,0.9735,0.8,0.7,0.8348,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.835>=0.371,a metal pole on the sidewalk,R1_high_risk_obstacle,1
+IMG_19956,clear,149.41,1,Plant Pot,0.8535,0.45,0.55,0.6568,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.657>=0.371,a small plant in a pot on the floor,R2_prominent_medium_object,0
+IMG_19957,clear,148.58,1,Plant Pot,0.6519,0.45,0.55,0.5724,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.572>=0.371,a small plant with a white and black pot,R2_prominent_medium_object,0
+IMG_19958,clear,139.55,1,Plant Pot,0.9107,0.45,0.55,0.6807,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.681>=0.371,a small plant in a pot on the floor,R2_prominent_medium_object,0
+IMG_19961,clear,122.3,1,Fire hydrant,0.9461,0.8,0.7,0.8233,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.823>=0.371,a fire hydrant in the grass,R1_high_risk_obstacle,0
+IMG_19970,clear,135.12,1,Fire hydrant,0.9731,0.8,0.7,0.8346,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.835>=0.371,a fire hydrant sitting on the ground,R1_high_risk_obstacle,0
+IMG_19972,clear,128.4,1,Fire hydrant,0.9689,0.8,0.7,0.8328,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.833>=0.371,a fire hydrant in the middle of a field,R1_high_risk_obstacle,0
+IMG_19973,clear,130.01,1,Fire hydrant,0.951,0.8,0.7,0.8253,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.825>=0.371,a fire hydrant sitting on the side of a road,R1_high_risk_obstacle,1
+IMG_19980,clear,146.91,1,Fire hydrant,0.9651,0.8,0.7,0.8312,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.831>=0.371,a fire hydrant on the sidewalk,R1_high_risk_obstacle,1
+IMG_19995,clear,136.99,1,Plant Pot,0.8644,0.45,0.55,0.6613,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.661>=0.371,a small plant in a blue pot,R2_prominent_medium_object,0
+IMG_19998,clear,131.61,1,Plant Pot,0.9055,0.45,1.0,0.8489,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.849>=0.371,a pot of plants and a pot of plants,R1_high_risk_obstacle|R2_prominent_medium_object,0
+IMG_19999,clear,113.81,0,none,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a plant in a yellow pot on the ground,R5_no_hazard_rule_fired,0
+IMG_20001,clear,118.41,0,none,0.0,0.8,0.0,0.1623,0,0,NO_HAZARD_DETECTED,ensemble_score=0.162<0.371,two potted plants on the steps of a building,R5_no_hazard_rule_fired,1
+IMG_20012,clear,120.07,0,none,0.1743,0.45,0.2,0.2399,0,0,NO_HAZARD_DETECTED,ensemble_score=0.240<0.371,two small plants in pots on the ground,R3_cluttered_scene,0
+IMG_20016,clear,147.05,1,Electrical Box,0.9484,0.0,0.7,0.662,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.662>=0.371,a metal sculpture on a wooden platform,R1_high_risk_obstacle,0
+IMG_20017,clear,133.61,1,Electrical Box,0.949,0.0,0.7,0.6622,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.662>=0.371,a gas furnace sits on a wooden block in a yard,R1_high_risk_obstacle,0
+IMG_20027,clear,132.09,1,Bicycle Rack,0.963,0.0,0.7,0.6681,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.668>=0.371,two metal brackets on the ground,R1_high_risk_obstacle,0
+IMG_20029,clear,123.45,1,Electrical Box,0.9658,0.8,0.7,0.8315,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.832>=0.371,a black trash can on the sidewalk,R1_high_risk_obstacle,1
+IMG_20030,clear,137.59,1,Electrical Box,0.9461,0.8,0.7,0.8233,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.823>=0.371,a black trash can on the sidewalk,R1_high_risk_obstacle,1
+IMG_20043,clear,135.72,1,Electrical Box,0.9588,0.8,0.7,0.8286,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.829>=0.371,a green trash can sitting on the grass,R1_high_risk_obstacle,1
+IMG_20046,clear,124.22,1,Electrical Box,0.9394,0.0,0.7,0.6582,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.658>=0.371,a green box with a red and white logo on it,R1_high_risk_obstacle,0
+IMG_20050,cluttered_occluded,129.11,1,Stairs,0.9354,0.8,0.9,0.8945,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.895>=0.371,a concrete stair with a metal handrail,R1_high_risk_obstacle|R3_cluttered_scene,1
+IMG_20070,clear,121.83,1,Guard rail,0.7522,0.0,0.55,0.5231,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.523>=0.371,a metal rail with a metal handle on it,R2_prominent_medium_object,0
+IMG_20077,clear,109.05,1,Guard rail,0.8204,0.45,0.55,0.6429,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.643>=0.371,a metal fence with a metal post in the middle,R2_prominent_medium_object,1
+IMG_20088,clear,139.41,1,Electrical Pole,0.9468,0.8,0.7,0.8236,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.824>=0.371,a yellow and black sign on a pole,R1_high_risk_obstacle,1
+IMG_20095,clear,123.67,1,Electrical Pole,0.9064,0.8,0.7,0.8067,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.807>=0.371,a pole with a metal pole on it,R1_high_risk_obstacle,0
+IMG_20115,clear,121.02,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a young boy running to first base during a baseball game,R3_cluttered_scene,0
+IMG_20136,clear,164.52,1,Bike,0.9511,0.45,0.55,0.6976,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.698>=0.371,a green motorcycle is parked in a studio,R2_prominent_medium_object,1
+IMG_20154,clear,138.12,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a road sign on the side of a road,R5_no_hazard_rule_fired,1
+IMG_20189,cluttered_occluded,109.5,1,Bus,0.9566,0.45,0.75,0.7756,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.776>=0.371,a bus parked in a lot with a lot of other vehicles,R2_prominent_medium_object|R3_cluttered_scene,1
+IMG_20194,clear,143.88,1,Bus,0.9268,0.45,0.55,0.6874,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.687>=0.371,a bus parked in the middle of a street,R2_prominent_medium_object,1
+IMG_20197,clear,123.9,1,Bus,0.925,0.45,0.55,0.6867,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.687>=0.371,a bus parked in a garage,R2_prominent_medium_object,1
+IMG_20216,clear,131.91,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a red and white circle with the number 100 on it,R5_no_hazard_rule_fired,0
+IMG_20218,clear,136.71,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a red and white sign with the number 100,R5_no_hazard_rule_fired,0
+IMG_20222,clear,115.52,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a red and white sign with the number 100,R5_no_hazard_rule_fired,0
+IMG_20230,clear,87.25,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a stop sign with the word arrett,R5_no_hazard_rule_fired,0
+IMG_20231,clear,121.19,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a sign with the word stop police,R5_no_hazard_rule_fired,0
+IMG_20235,low_light,67.61,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a stop sign with the word stop on it,R5_no_hazard_rule_fired,0
+IMG_20236,low_light,75.37,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,stop sign clipart stop sign clipart stop sign clipart stop stop stop stop stop stop stop stop stop stop stop stop stop stop stop stop,R5_no_hazard_rule_fired,0
+IMG_20240,low_light,78.38,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a stop sign with the word stop in white,R5_no_hazard_rule_fired,0
+IMG_20241,clear,99.79,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,the logo for stop,R5_no_hazard_rule_fired,0
+IMG_20243,low_light,76.57,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,stop sign on a black background,R5_no_hazard_rule_fired,0
+IMG_20247,clear,187.84,1,Bike,0.9396,0.0,0.55,0.6015,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.602>=0.371,the new honda pcx150,R2_prominent_medium_object,0
+IMG_20256,clear,102.8,1,Truck,0.9011,0.45,0.55,0.6767,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.677>=0.371,a red truck driving down a highway,R2_prominent_medium_object,1
+IMG_20274,cluttered_occluded,164.13,0,none,0.0,0.45,0.2,0.167,0,0,NO_HAZARD_DETECTED,ensemble_score=0.167<0.371,a group of people sitting in chairs,R3_cluttered_scene,1
+IMG_20292,clear,119.26,1,Manhole,0.9467,0.88,0.7,0.8398,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.840>=0.371,a manhole with flowers on it,R1_high_risk_obstacle,1
+IMG_20296,clear,225.84,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a puppy sitting on a table with its tongue out,R5_no_hazard_rule_fired,0
+IMG_20303,clear,89.91,1,Guard rail,0.8367,0.45,0.55,0.6497,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.650>=0.371,a car driving down a road with trees in the background,R2_prominent_medium_object,1
+IMG_20305,clear,200.42,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a beagle puppy sitting on a white surface,R5_no_hazard_rule_fired,0
+IMG_20307,clear,143.54,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a woman playing with a dog in a field,R5_no_hazard_rule_fired,0
+IMG_20324,clear,197.44,0,none,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a bus parked in front of a building,R5_no_hazard_rule_fired,1
+IMG_20326,cluttered_occluded,104.37,1,Bus,0.8459,0.45,0.55,0.6536,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.654>=0.371,a yellow bus parked in front of a building,R2_prominent_medium_object,1
+IMG_20329,low_light,55.16,0,none,0.6782,0.45,0.7,0.8115,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.811>=0.371,a bus drives through the rain,R2_prominent_medium_object|R4_low_light_caution,0
+IMG_20333,clear,124.89,1,Bus,0.942,0.45,0.55,0.6938,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.694>=0.371,a double decker bus in the middle of the road,R2_prominent_medium_object,1
+IMG_20335,clear,127.57,1,Bus,0.8694,0.45,0.55,0.6634,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.663>=0.371,a bus is parked in a parking lot,R2_prominent_medium_object,0
+IMG_20372,clear,125.29,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a dog laying on the floor next to a dog crate,R5_no_hazard_rule_fired,0
+IMG_20373,clear,125.05,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a small dog with a brown background,R5_no_hazard_rule_fired,0
+IMG_20374,clear,165.83,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a small dog sitting on a couch,R5_no_hazard_rule_fired,0
+IMG_20377,clear,236.44,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a dog with a toy in its mouth,R5_no_hazard_rule_fired,0
+IMG_20388,clear,159.23,1,Bike,0.954,0.45,0.55,0.6988,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.699>=0.371,a black bike is leaning against a wall,R2_prominent_medium_object,1
+IMG_20408,cluttered_occluded,150.47,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a man holding the hand of a small child,R5_no_hazard_rule_fired,0
+IMG_20415,clear,119.61,1,Electrical Pole,0.9121,0.45,0.7,0.7381,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.738>=0.371,a street with a fence and a street light,R1_high_risk_obstacle,1
+IMG_20418,clear,122.15,1,Electrical Pole,0.8837,0.55,0.7,0.7465,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.746>=0.371,a street with cars and motorcycles parked on it,R1_high_risk_obstacle,1
+IMG_20421,clear,127.45,1,Electrical Pole,0.8784,0.45,0.7,0.724,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.724>=0.371,a street with cars parked on the side,R1_high_risk_obstacle,1
+IMG_20422,clear,115.9,1,Electrical Pole,0.8356,0.45,0.7,0.7061,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.706>=0.371,a street with cars parked on the side,R1_high_risk_obstacle,1
+IMG_20423,clear,121.61,1,Electrical Pole,0.873,0.45,0.7,0.7217,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.722>=0.371,a street with cars parked on the side,R1_high_risk_obstacle,1
+IMG_20424,clear,142.76,1,Electrical Pole,0.6442,0.0,0.7,0.5347,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.535>=0.371,a power line is seen in the fore of a utility line,R1_high_risk_obstacle,0
+IMG_20430,clear,139.17,1,Electrical Pole,0.8208,0.0,0.7,0.6086,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.609>=0.371,the road in front of the hotel,R1_high_risk_obstacle,1
+IMG_20438,clear,135.68,0,none,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a house with a car parked in front of it,R5_no_hazard_rule_fired,1
+IMG_20441,clear,180.87,0,none,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a yellow building with a yellow fence in front of it,R5_no_hazard_rule_fired,1
+IMG_20444,clear,106.61,0,none,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a pink house with a fence in front,R5_no_hazard_rule_fired,1
+IMG_20446,clear,184.2,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a white building with windows and a blue sky,R5_no_hazard_rule_fired,0
+IMG_20448,clear,101.33,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,the building where the apartment is located,R5_no_hazard_rule_fired,0
+IMG_20453,clear,113.57,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a building with a balcony and bals,R5_no_hazard_rule_fired,0
+IMG_20462,clear,127.87,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a brick building with a red brick wall,R5_no_hazard_rule_fired,0
+IMG_20464,clear,97.97,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,the building where the apartment is located,R5_no_hazard_rule_fired,0
+IMG_20466,clear,122.58,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,the building where the hotel is located,R5_no_hazard_rule_fired,0
+IMG_20470,clear,176.12,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,the building where the apartment is located,R5_no_hazard_rule_fired,0
+IMG_20472,clear,105.88,0,none,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a building with a car parked in front of it,R5_no_hazard_rule_fired,1
+IMG_20475,clear,217.53,1,Bike,0.9741,0.45,0.55,0.7072,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.707>=0.371,a green bike with a black rim and a white background,R2_prominent_medium_object,0
+IMG_20477,clear,226.68,1,Bike,0.9766,0.45,0.55,0.7083,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.708>=0.371,a bicycle with a white background,R2_prominent_medium_object,0
+IMG_20482,clear,152.41,1,Guard rail,0.721,0.0,0.55,0.51,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.510>=0.371,a road with a sign on it and a road sign on the side,R2_prominent_medium_object,1
+IMG_20519,clear,85.72,1,Car,0.9204,0.45,0.55,0.6848,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.685>=0.371,a white car parked in a parking lot,R2_prominent_medium_object,0
+IMG_20528,clear,235.93,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a man walking with a backpack,R5_no_hazard_rule_fired,0
+IMG_20529,clear,89.09,1,Traffic Cone,0.8816,0.8,0.7,0.7963,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.796>=0.371,a car is parked in a parking lot with orange cones,R1_high_risk_obstacle,1
+IMG_20530,clear,109.87,1,Traffic Cone,0.5557,0.0,0.9,0.5733,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.573>=0.371,a street sign with a man holding a shovel,R1_high_risk_obstacle|R3_cluttered_scene,1
+IMG_20536,clear,98.64,1,Traffic Cone,0.9155,0.8,0.7,0.8105,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.810>=0.371,a traffic cone on a road,R1_high_risk_obstacle,1
+IMG_20545,clear,99.42,1,Traffic Cone,0.8733,0.8,0.7,0.7928,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.793>=0.371,a car parked next to a traffic cone,R1_high_risk_obstacle,1
+IMG_20552,clear,104.75,1,Traffic Cone,0.8595,0.8,0.7,0.787,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.787>=0.371,a traffic cone on the side of a road,R1_high_risk_obstacle,1
+IMG_20567,clear,87.06,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a mother and child walking down a street,R5_no_hazard_rule_fired,1
+IMG_20573,clear,208.97,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a husky dog peeking over a wall,R5_no_hazard_rule_fired,1
+IMG_20578,clear,191.08,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,two women standing next to each other women,R5_no_hazard_rule_fired,0
+IMG_20585,cluttered_occluded,119.37,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a street with a brick wall and trees,R3_cluttered_scene,1
+IMG_20591,cluttered_occluded,128.15,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a building with a tree in the middle,R3_cluttered_scene,0
+IMG_20592,cluttered_occluded,129.99,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a building with a lot of windows and a lot of windows,R3_cluttered_scene,0
+IMG_20596,cluttered_occluded,92.06,1,Motorcycle,0.7402,0.45,0.75,0.6851,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.685>=0.371,a man walking down the street with his feet on a motorcycle,R2_prominent_medium_object|R3_cluttered_scene,1
+IMG_20599,cluttered_occluded,136.45,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a street sign in the middle of a town,R3_cluttered_scene,0
+IMG_20600,clear,118.32,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a sign that says parking is on the side of a road,R3_cluttered_scene,0
+IMG_20602,cluttered_occluded,85.73,1,Motorcycle,0.6762,0.45,0.75,0.6583,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.658>=0.371,a motorcycle parked on the side of a road,R2_prominent_medium_object|R3_cluttered_scene,1
+IMG_20603,cluttered_occluded,109.48,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a white building with green shutters and a green door,R3_cluttered_scene,0
+IMG_20604,cluttered_occluded,122.27,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a white building with green shutters and a tree in front,R3_cluttered_scene,0
+IMG_20605,clear,93.8,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,"the angel oak tree in charleston, sc",R5_no_hazard_rule_fired,0
+IMG_20607,clear,140.2,1,Chair,0.9152,0.45,0.55,0.6826,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.683>=0.371,"a living room with a couch, chair and table",R2_prominent_medium_object,0
+IMG_20611,cluttered_occluded,145.18,0,none,0.0,0.0,0.2,0.0757,0,0,NO_HAZARD_DETECTED,ensemble_score=0.076<0.371,a group of kids running down a path,R3_cluttered_scene,0
+IMG_20622,clear,148.71,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a white and brown building with a green lawn,R5_no_hazard_rule_fired,0
+IMG_20626,clear,157.46,1,Electrical Pole,0.9759,0.8,0.7,0.8358,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.836>=0.371,a yellow and white sign on a pole,R1_high_risk_obstacle,1
+IMG_20627,clear,156.96,1,Fire hydrant,0.9678,0.8,0.7,0.8324,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.832>=0.371,a yellow fire hydrant on the sidewalk,R1_high_risk_obstacle,1
+IMG_20632,clear,228.31,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a dog with its tongue out,R5_no_hazard_rule_fired,0
+IMG_20634,clear,159.74,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a pug dog looking at the camera,R5_no_hazard_rule_fired,0
+IMG_20636,clear,105.42,1,Truck,0.8098,0.45,0.55,0.6385,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.638>=0.371,a truck is seen in the middle of a flooded street,R2_prominent_medium_object,1
+IMG_20642,clear,91.73,1,Truck,0.8995,0.45,0.55,0.676,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.676>=0.371,a yellow truck driving down a road next to a forest,R2_prominent_medium_object,1
+IMG_20644,clear,112.38,1,Truck,0.917,0.45,0.55,0.6833,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.683>=0.371,a truck driving down a road with a blue and yellow truck,R2_prominent_medium_object,1
+IMG_20645,clear,219.56,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a man in a sweater and brown pants is pointing at something,R5_no_hazard_rule_fired,0
+IMG_20655,clear,233.08,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a dog standing up and reaching its paw to the side,R5_no_hazard_rule_fired,0
+IMG_20709,clear,125.96,1,Stairs,0.9574,0.8,0.7,0.828,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.828>=0.371,a dog is walking up some steps,R1_high_risk_obstacle,1
+IMG_20718,clear,121.78,1,Stairs,0.9207,0.8,0.7,0.8127,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.813>=0.371,a set of concrete steps,R1_high_risk_obstacle,0
+IMG_20745,clear,113.12,1,Stairs,0.9225,0.8,0.7,0.8134,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.813>=0.371,a close up of a concrete staircase,R1_high_risk_obstacle,0
+IMG_20769,clear,212.79,1,Dustbin,0.7092,0.8,0.7,0.7241,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.724>=0.371,a blue trash can with a red handle,R1_high_risk_obstacle,0
+IMG_20773,clear,214.09,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a dog ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya,R5_no_hazard_rule_fired,0
+IMG_20774,clear,123.02,0,none,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a car driving down a tunnel on a highway,R5_no_hazard_rule_fired,1
+IMG_20781,clear,114.33,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a street with buildings and a clock tower,R5_no_hazard_rule_fired,1
+IMG_20796,clear,98.33,0,none,0.107,0.45,0.0,0.1361,0,0,NO_HAZARD_DETECTED,ensemble_score=0.136<0.371,a car driving down a street next to a tree,R5_no_hazard_rule_fired,1
+IMG_20797,clear,110.02,0,none,0.1104,0.0,0.0,0.0462,0,0,NO_HAZARD_DETECTED,ensemble_score=0.046<0.371,a view of a street with houses and trees,R5_no_hazard_rule_fired,1
+IMG_20804,clear,161.41,0,none,0.1169,0.0,0.0,0.0489,0,0,NO_HAZARD_DETECTED,ensemble_score=0.049<0.371,a dog sitting on the floor next to a bowl of food,R5_no_hazard_rule_fired,0
+IMG_20806,low_light,83.94,1,Car,0.9428,0.45,0.7,0.9222,1,0,FLAG_HAZARD_HUMAN_CONFIRM,ensemble_score=0.922>=0.371,a white car parked in a garage,R2_prominent_medium_object|R4_low_light_caution,1
+IMG_20808,clear,180.1,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,three children walking across a wooden bridge,R5_no_hazard_rule_fired,0
+IMG_20809,clear,163.14,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a small dog sitting on the floor with a towel,R5_no_hazard_rule_fired,0
+IMG_20810,clear,199.05,0,none,0.0,0.0,0.0,0.0,0,0,NO_HAZARD_DETECTED,ensemble_score=0.000<0.371,a dog with its tongue out,R5_no_hazard_rule_fired,0
+IMG_20815,clear,110.89,0,none,0.0,0.45,0.0,0.0913,0,0,NO_HAZARD_DETECTED,ensemble_score=0.091<0.371,a car is smoking a lot of smoke,R5_no_hazard_rule_fired,0

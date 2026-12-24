@@ -1,0 +1,26 @@
+{
+  "model": "yolov8s",
+  "weights": "yolov8s.pt",
+  "dataset_split_used": "large",
+  "epochs": 15,
+  "imgsz": 416,
+  "batch": 8,
+  "gpu": "Quadro T1000",
+  "train_time_sec": 2815.8,
+  "best_weights_path": "D:\\7th Semester\\Artificial Intelligence\\AI CEP\\output\\04_best_model\\best.pt",
+  "val_metrics": {
+    "precision": 0.8474,
+    "recall": 0.8547,
+    "f1": 0.851,
+    "mAP50": 0.8913,
+    "mAP50_95": 0.7137
+  },
+  "test_metrics": {
+    "precision": 0.8681,
+    "recall": 0.8678,
+    "f1": 0.8679,
+    "mAP50": 0.8969,
+    "mAP50_95": 0.7202,
+    "inference_ms": 8.01
+  }
+}

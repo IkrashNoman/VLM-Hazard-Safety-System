@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Artificial Intelligence CEP Report</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 16mm 18mm 16mm;
+      @bottom-right {
+        content: "Page " counter(page) " of " counter(pages);
+        font-family: "Times New Roman", Georgia, serif;
+        font-size: 9pt;
+        color: #000000;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Times New Roman", Georgia, serif;
+      font-size: 10.2pt;
+      line-height: 1.42;
+      color: #000000;
+      background: #ffffff;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      font-size: 15pt;
+      margin: 0 0 4px 0;
+      padding-bottom: 5px;
+      border-bottom: 1.5px solid #000000;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      color: #000000;
+    }
+
+    .doc-meta {
+      font-size: 9.2pt;
+      margin: 0 0 14px 0;
+      color: #000000;
+    }
+
+    h2 {
+      font-size: 12pt;
+      margin: 16px 0 6px 0;
+      padding-bottom: 2px;
+      border-bottom: 1px solid #000000;
+      color: #000000;
+      page-break-after: avoid;
+    }
+
+    h3 {
+      font-size: 10.6pt;
+      margin: 11px 0 4px 0;
+      color: #000000;
+      page-break-after: avoid;
+    }
+
+    p {
+      margin: 0 0 7px 0;
+      text-align: justify;
+    }
+
+    ul, ol {
+      margin: 3px 0 8px 0;
+      padding-left: 19px;
+    }
+
+    li {
+      margin-bottom: 3px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 8px 0 11px 0;
+      font-size: 8.8pt;
+      page-break-inside: avoid;
+    }
+
+    th, td {
+      border: 0.75px solid #000000;
+      padding: 4.5px 6px;
+      text-align: left;
+      vertical-align: top;
+      color: #000000;
+    }
+
+    th {
+      font-weight: bold;
+      background: #efefef;
+    }
+
+    .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .figure {
+      margin: 9px 0 11px 0;
+      text-align: center;
+      page-break-inside: avoid;
+    }
+
+    .figure img {
+      max-width: 100%;
+      border: 0.75px solid #000000;
+      filter: grayscale(100%) contrast(1.08);
+      display: block;
+      margin: 0 auto;
+    }
+
+    .fig-wide img {
+      width: 98%;
+    }
+
+    .fig-row {
+      display: flex;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: stretch;
+      margin: 8px 0 4px 0;
+      page-break-inside: avoid;
+    }
+
+    .fig-cell {
+      flex: 1;
+      text-align: center;
+    }
+
+    .fig-cell img {
+      width: 100%;
+      height: 148px;
+      object-fit: cover;
+      border: 0.75px solid #000000;
+      filter: grayscale(100%) contrast(1.08);
+      display: block;
+    }
+
+    .fig-cell-tall img {
+      height: 165px;
+      object-fit: contain;
+      background: #ffffff;
+    }
+
+    .caption {
+      font-size: 8.4pt;
+      font-style: italic;
+      margin-top: 3px;
+      color: #000000;
+      text-align: center;
+    }
+
+    .note-box {
+      border: 0.9px solid #000000;
+      padding: 6px 9px;
+      margin: 8px 0 10px 0;
+      font-size: 9.1pt;
+      background: #fafafa;
+      page-break-inside: avoid;
+    }
+
+    .code-inline {
+      font-family: "Courier New", monospace;
+      font-size: 8.6pt;
+    }
+
+    .small {
+      font-size: 8.4pt;
+    }
+
+    .page-break {
+      page-break-before: always;
+    }
+  </style>
+</head>
+<body>
+  <h1>Responsible Vision-Language Model for Public Safety</h1>
+  <p class="doc-meta">
+    <strong>Course:</strong> Artificial Intelligence — Complex Engineering Problem (CEP) &nbsp;|&nbsp;
+    <strong>Total Marks:</strong> 36 (CLO-3: 16, CLO-4: 20) &nbsp;|&nbsp;
+    <strong>Repository:</strong> <span class="code-inline">VLM-Hazard-Safety-System</span>
+  </p>
+
+  <!-- SECTION 1 -->
+  <h2>1. Problem Formulation and Requirements (CLO-3, Task 1)</h2>
+  <p>
+    Public environments such as university corridors, sidewalks, transit zones, and building entrances frequently develop
+    temporary safety hazards — including open manholes, stairs, traffic cones, dustbins, electrical boxes, misplaced
+    furniture, and encroaching vehicles. Manually monitoring CCTV streams continuously is error-prone and expensive.
+    This project designs and evaluates a <strong>decision-support vision-language system</strong> that inspects images of
+    public spaces, detects potential hazards, explains its reasoning in plain language, and escalates uncertain or
+    low-light cases to a human reviewer rather than acting autonomously.
+  </p>
+
+  <h3>1.1 Stakeholders, Operating Assumptions, and Hazard Scope</h3>
+  <ul>
+    <li><strong>Primary Users:</strong> Campus/municipal safety officers, facilities supervisors, and accessibility coordinators who review flagged frames before taking physical action.</li>
+    <li><strong>Affected Public:</strong> Pedestrians, visually impaired individuals, wheelchair users, and commuters passing through monitored spaces.</li>
+    <li><strong>Operating Assumptions:</strong> Input images are captured from street/pedestrian-level or fixed cameras under variable lighting (clear daylight, shadows, night/rain, clutter). The system operates offline/locally on modest hardware (4 GB VRAM GPU) and serves strictly as <em>advisory decision support</em>.</li>
+    <li><strong>Hazard Ontology (ROD-Dataset, 25 Classes):</strong> We group classes into three public-safety risk tiers:
+      <ul>
+        <li><em>High-Risk Obstacles (9):</em> Manhole, Stairs, Traffic Cone, Traffic Barrel, Electrical Box, Electrical Pole, Fire hydrant, Dustbin, Bicycle Rack.</li>
+        <li><em>Medium-Risk Objects (9):</em> Chair, Plant Pot, Bench, Guard rail, Car, Truck, Bus, Motorcycle, Bike (counted as active hazards when prominent, bounding-box area &ge; 8% of frame).</li>
+        <li><em>Low-Risk / Contextual (7):</em> Building, Road, Tree, Pedestrian crosswalk, Traffic sign, Person, Dog (not standalone walkway hazards).</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>1.2 Failure Consequences and Conflicting Constraints (WP2)</h3>
+  <p>
+    Two error types carry asymmetric real-world harm. A <strong>false negative (missed hazard)</strong> leaves a pedestrian
+    exposed to trips, falls, or collisions, making it the more severe safety risk. Conversely, excessive
+    <strong>false positives (false alarms)</strong> create alert fatigue and waste staff time, while autonomous enforcement
+    risks unfair or disruptive interventions. The engineering design therefore balances six conflicting constraints:
+    (1) high detection recall vs. low false-alarm rate, (2) accuracy vs. real-time latency, (3) neural performance vs.
+    symbolic interpretability, (4) visual utility vs. pedestrian privacy, (5) consistent performance across lighting conditions
+    (fairness), and (6) automation efficiency vs. human oversight.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:24%;">Success Criterion</th>
+        <th style="width:20%;">Target</th>
+        <th style="width:18%;">Achieved</th>
+        <th style="width:38%;">Engineering Rationale</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>25-Class Detection Quality</td>
+        <td>mAP@50 &ge; 0.80</td>
+        <td><strong>0.8969</strong></td>
+        <td>Strong localization of diverse obstacles on held-out test set (<span class="code-inline">n=1,000</span>).</td>
+      </tr>
+      <tr>
+        <td>Hazard Recall (Safety Priority)</td>
+        <td>Recall &ge; 0.90</td>
+        <td><strong>0.9900</strong></td>
+        <td>Minimizes missed hazards on shared CEP test set (<span class="code-inline">n=200</span>).</td>
+      </tr>
+      <tr>
+        <td>Detector Latency (4 GB GPU)</td>
+        <td>&le; 50 ms / image</td>
+        <td><strong>8.0–14.3 ms</strong></td>
+        <td>YOLOv8s enables near-real-time screening on Quadro T1000.</td>
+      </tr>
+      <tr>
+        <td>Interpretability &amp; Auditability</td>
+        <td>100% logged</td>
+        <td><strong>100%</strong></td>
+        <td>Every output records rules fired, scores, caption, and human action.</td>
+      </tr>
+      <tr>
+        <td>Safe Uncertainty Handling</td>
+        <td>Abstain on conflict</td>
+        <td><strong>Active</strong></td>
+        <td>Auto-abstains when score is borderline or low-light models disagree.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>1.3 Dataset Provenance and Critical Data-Quality Fix</h3>
+  <p>
+    We used the openly published <strong>ROD-Dataset (Real-Time Obstacle Detection)</strong> from Kaggle
+    (<span class="code-inline">abtinzandi/obstacle-detection-dataset</span>), containing 24,326 annotated images across 25
+    urban/indoor-outdoor classes. Our stdlib validation script (<span class="code-inline">Scripts/01_checking_dataset.py</span>)
+    verified zero missing image-label pairs, zero corrupt files, and zero out-of-range class IDs — but uncovered a critical
+    annotation issue: although <span class="code-inline">class_distribution.csv</span> reported <strong>40,195</strong> boxes,
+    only <strong>35,057</strong> were standard 5-column YOLO bounding boxes. The remaining <strong>5,138</strong> lines were
+    polygon segmentation coordinates (e.g., <span class="code-inline">Manhole</span> dropped from 2,501 to 118 boxes if left
+    unconverted). In <span class="code-inline">Scripts/02_prepare_dataset.py</span>, we converted all 5,138 polygons into
+    tight YOLO bounding boxes (recovering <strong>100% — 40,195/40,195 boxes</strong>), fixed the class typo
+    <em>&ldquo;Teraffic Barrel&rdquo; &rarr; &ldquo;Traffic Barrel&rdquo;</em>, and constructed: (a) a balanced
+    <span class="code-inline">subset</span> (2,500 train / 500 val / 500 test) for fast architecture comparison,
+    (b) a balanced <span class="code-inline">large</span> split (6,000 train / 1,000 val / 1,000 test) for final detector
+    training, and (c) a shared 400-image CEP evaluation manifest (200 <span class="code-inline">valid</span>, 200
+    <span class="code-inline">test</span>, evenly balanced 50% hazard / 50% safe across <span class="code-inline">clear</span>,
+    <span class="code-inline">cluttered_occluded</span>, and <span class="code-inline">low_light</span> conditions).
+  </p>
+
+  <!-- SECTION 2 -->
+  <h2>2. Hybrid Architecture and Design Justification (CLO-3, Task 3)</h2>
+  <p>
+    Following the CEP reference pipeline, our system combines fast object detection, vision-language captioning, explicit
+    symbolic rules, validation-only evolutionary tuning, and a mandatory human-in-the-loop safeguard layer.
+    Figure 1 illustrates the implemented architecture and data flow.
+  </p>
+
+  <div class="figure fig-wide">
+    <img src="10_architecture_diagram.png" alt="System Architecture Diagram" />
+    <div class="caption">Figure 1: Implemented hybrid responsible vision-language architecture with GA-tuned weights (validation only), neuro-symbolic rule coupling, and three-way human-in-the-loop decision routing.</div>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:22%;">Component</th>
+        <th style="width:26%;">Selected Choice</th>
+        <th style="width:52%;">Justification Against Alternatives &amp; Constraints</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Privacy Gate</td>
+        <td>Gaussian blur on <span class="code-inline">Person</span> boxes</td>
+        <td>Lightweight local anonymization reduces identifiable data exposure without requiring face-recognition models (which would add privacy risk).</td>
+      </tr>
+      <tr>
+        <td>Neural Detector</td>
+        <td>Fine-tuned <strong>YOLOv8s</strong> (416 px, AMP)</td>
+        <td>Selected over <span class="code-inline">YOLOv8n</span> and <span class="code-inline">YOLO11n</span> because it achieved the highest Recall (+3.6%), F1, mAP@50, and mAP@50-95 while fitting comfortably inside 4 GB VRAM (1.95 GB peak).</td>
+      </tr>
+      <tr>
+        <td>Vision-Language Model</td>
+        <td><strong>BLIP-base</strong> (FP16, zero-shot)</td>
+        <td>Compact (&lt;1 GB VRAM in FP16) compared to 7B+ LLaVA models that exceed 4 GB VRAM. Produces human-readable scene descriptions without requiring large-scale VLM training.</td>
+      </tr>
+      <tr>
+        <td>Symbolic Engine</td>
+        <td>4 interpretable <span class="code-inline">IF–THEN</span> rules</td>
+        <td>Encodes domain knowledge (risk tier, box proximity &ge;8%, clutter &ge;4 objects, low-light brightness &lt;85) and emits exact audit strings (<span class="code-inline">R1</span>–<span class="code-inline">R5</span>) for every prediction.</td>
+      </tr>
+      <tr>
+        <td>Parameter Optimizer</td>
+        <td>Genetic Algorithm (valid only)</td>
+        <td>Derivative-free search tunes continuous ensemble weights, decision threshold, low-light boost, and abstention margin jointly on a non-differentiable safety fitness function.</td>
+      </tr>
+      <tr>
+        <td>Safeguard Layer</td>
+        <td>Abstention + human escalation</td>
+        <td>Triggers <span class="code-inline">ABSTAIN_HUMAN_REVIEW</span> when final score falls within &plusmn;0.0653 of threshold (0.3708) or when <span class="code-inline">low_light</span> AND YOLO–BLIP disagree by &ge;0.55.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>
+    <strong>End-to-End Prototype (<span class="code-inline">web/server.py</span> &amp; <span class="code-inline">Scripts/09_predict_hazard.py</span>):</strong>
+    To demonstrate real-world usability, we built a local browser dashboard (<span class="code-inline">web/index.html</span>)
+    backed by a zero-dependency Python server (<span class="code-inline">web/server.py</span>). It supports live laptop webcam
+    capture (both full hybrid and fast auto-scan modes), photo uploads, 8 curated <span class="code-inline">valid/test</span>
+    demo images, and an interactive GA decision simulator whose sliders auto-sync to real GPU predictions.
+  </p>
+
+  <!-- SECTION 3 -->
+  <h2>3. Comparative Analysis of Four AI Paradigms (CLO-3, Task 2)</h2>
+  <p>
+    Before building the final ensemble, we first benchmarked three lightweight pretrained YOLO detectors on the identical
+    <span class="code-inline">subset</span> split (10 epochs, <span class="code-inline">imgsz=416</span>, <span class="code-inline">batch=8</span>,
+    AMP enabled on Quadro T1000). Table 2 and Figure 2 summarize the results.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Model</th>
+        <th class="num">Params (M)</th>
+        <th class="num">Precision</th>
+        <th class="num">Recall</th>
+        <th class="num">F1</th>
+        <th class="num">mAP@50</th>
+        <th class="num">mAP@50-95</th>
+        <th class="num">Latency (ms)</th>
+        <th class="num">Train Time (s)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>YOLOv8n</td>
+        <td class="num">3.14</td>
+        <td class="num">0.8489</td>
+        <td class="num">0.7931</td>
+        <td class="num">0.8200</td>
+        <td class="num">0.8585</td>
+        <td class="num">0.6542</td>
+        <td class="num">3.40</td>
+        <td class="num">413.2</td>
+      </tr>
+      <tr>
+        <td>YOLO11n</td>
+        <td class="num">2.61</td>
+        <td class="num"><strong>0.8635</strong></td>
+        <td class="num">0.7981</td>
+        <td class="num">0.8295</td>
+        <td class="num">0.8586</td>
+        <td class="num">0.6559</td>
+        <td class="num"><strong>3.27</strong></td>
+        <td class="num">429.2</td>
+      </tr>
+      <tr>
+        <td><strong>YOLOv8s (Selected)</strong></td>
+        <td class="num">11.15</td>
+        <td class="num">0.8331</td>
+        <td class="num"><strong>0.8343</strong></td>
+        <td class="num"><strong>0.8337</strong></td>
+        <td class="num"><strong>0.8702</strong></td>
+        <td class="num"><strong>0.6658</strong></td>
+        <td class="num">8.28</td>
+        <td class="num">804.4</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="small"><em>Table 2: Detector comparison on balanced subset (2,500 train / 500 valid). YOLO11n is 2.5&times; faster with highest Precision, while YOLOv8s wins on Recall (+3.6%), F1, mAP@50, and mAP@50-95 — critical when missed hazards are costlier than false alarms.</em></p>
+
+  <p>
+    Training the winning <strong>YOLOv8s</strong> longer (15 epochs, cosine LR, low-light HSV augmentation) on the
+    <span class="code-inline">large</span> split (6,000 train / 1,000 val / 1,000 test) improved detection further:
+    <strong>Val mAP@50 = 0.8913</strong> (mAP@50-95 = 0.7137, F1 = 0.8510) and
+    <strong>Held-Out Test mAP@50 = 0.8969</strong> (mAP@50-95 = 0.7202, P = 0.868, R = 0.868, F1 = 0.8679, 8.0 ms/img).
+  </p>
+
+  <h3>3.1 Genetic Algorithm Optimization (Validation Split Only)</h3>
+  <p>
+    A Genetic Algorithm (<span class="code-inline">Scripts/07_genetic_optimization.py</span>; population 60, 50 generations,
+    elitism 6, tournament size 4, mutation rate 0.25) tuned 7 continuous genes strictly on <span class="code-inline">split == "valid"</span>
+    (<span class="code-inline">n=200</span>) using the safety-oriented fitness function:
+  </p>
+  <p style="text-align:center;font-weight:bold;margin:5px 0 8px 0;">
+    Fitness = F1 + 0.15 &times; Recall &minus; 0.50 &times; max(0, abstain_rate &minus; 0.20)
+  </p>
+  <p>
+    The GA converged to fitness <strong>1.1221</strong> (validation F1 = 0.9751, Recall = 0.9800), producing normalized weights
+    <strong>YOLOv8s = 0.4186</strong>, <strong>Symbolic Rules = 0.3786</strong>, <strong>BLIP VLM = 0.2028</strong>,
+    decision threshold = <strong>0.3708</strong>, low-light caution boost = <strong>+0.1713</strong>, and abstention margin =
+    <strong>&plusmn;0.0653</strong> (plus standalone GA-tuned YOLO threshold <strong>0.24</strong>).
+  </p>
+
+  <div class="fig-row">
+    <div class="fig-cell fig-cell-tall">
+      <img src="03_detector_comparison.png" alt="Detector comparison chart" />
+      <div class="caption">Figure 2: Detector benchmark on subset split.</div>
+    </div>
+    <div class="fig-cell fig-cell-tall">
+      <img src="07_ga_convergence.png" alt="GA convergence curve" />
+      <div class="caption">Figure 3: GA fitness convergence (valid only).</div>
+    </div>
+  </div>
+
+  <h3>3.2 Shared Held-Out Test Comparison Across All Four Paradigms</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Paradigm / System</th>
+        <th class="num">Precision</th>
+        <th class="num">Recall</th>
+        <th class="num">F1</th>
+        <th class="num">Accuracy</th>
+        <th class="num">Abstain</th>
+        <th class="num">Proxy Halluc.</th>
+        <th class="num">Latency (ms)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Symbolic Rules (IF–THEN)</td>
+        <td class="num">0.9802</td>
+        <td class="num">0.9900</td>
+        <td class="num">0.9851</td>
+        <td class="num">0.9850</td>
+        <td class="num">0.00%</td>
+        <td class="num">0.00%</td>
+        <td class="num">0.00</td>
+      </tr>
+      <tr>
+        <td>Pretrained VLM (BLIP zero-shot)</td>
+        <td class="num">0.9167</td>
+        <td class="num">0.3300</td>
+        <td class="num">0.4853</td>
+        <td class="num">0.6500</td>
+        <td class="num">0.00%</td>
+        <td class="num">48.00%</td>
+        <td class="num">774.96</td>
+      </tr>
+      <tr>
+        <td>Neural Detector (YOLOv8s, t=0.35)</td>
+        <td class="num">0.9802</td>
+        <td class="num">0.9900</td>
+        <td class="num">0.9851</td>
+        <td class="num">0.9850</td>
+        <td class="num">0.00%</td>
+        <td class="num">0.00%</td>
+        <td class="num">14.34</td>
+      </tr>
+      <tr>
+        <td>GA-Tuned Detector (YOLOv8s, t=0.24)</td>
+        <td class="num">0.9612</td>
+        <td class="num">0.9900</td>
+        <td class="num">0.9754</td>
+        <td class="num">0.9750</td>
+        <td class="num">0.00%</td>
+        <td class="num">0.00%</td>
+        <td class="num">14.34</td>
+      </tr>
+      <tr>
+        <td><strong>Hybrid Ensemble (all test, n=200)</strong></td>
+        <td class="num"><strong>0.9802</strong></td>
+        <td class="num"><strong>0.9900</strong></td>
+        <td class="num"><strong>0.9851</strong></td>
+        <td class="num"><strong>0.9850</strong></td>
+        <td class="num"><strong>0.50%</strong></td>
+        <td class="num">48.00%</td>
+        <td class="num">789.30</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="small"><em>Table 3: Shared held-out test set results (n=200: 100 hazard, 100 safe). Non-abstained ensemble accuracy (n=199) is 0.9849 with F1 = 0.9851.</em></p>
+
+  <div class="note-box">
+    <strong>Honest Methodological Note on Neuro-Symbolic Coupling &amp; BLIP Hallucinations:</strong>
+    Symbolic Rules achieved the same binary F1 (0.9851) as YOLOv8s because they operate as a <em>neuro-symbolic</em> layer
+    consuming fine-tuned YOLOv8s detections rather than raw pixels, and the binary hazard ontology shares those risk tiers.
+    Their distinct contribution is <strong>human-readable justification</strong> (<span class="code-inline">R1</span>–<span class="code-inline">R5</span>).
+    Similarly, BLIP&rsquo;s <strong>48.00% proxy hallucination rate</strong> reflects both genuine misdescriptions and unannotated
+    background objects, because ROD-Dataset only labels 25 classes.
+  </div>
+
+  <!-- SECTION 4 -->
+  <h2>4. Experimental Evaluation, Errors, and Trade-Offs (CLO-3, Task 4)</h2>
+  <p>
+    Figure 4 compares all paradigms visually across Precision, Recall, and F1. Key trade-offs emerged:
+  </p>
+  <ul>
+    <li><strong>Speed vs. Explainability:</strong> YOLOv8s + Symbolic rules run in <strong>14.3 ms/image</strong> (~70 FPS), whereas adding BLIP raises latency to <strong>789.3 ms/image</strong>. In production, a two-stage cascade (YOLOv8s + Rules for screening; BLIP invoked only on flagged/uncertain frames) preserves speed while keeping grounded explanations.</li>
+    <li><strong>Precision vs. Recall:</strong> Zero-shot BLIP has high Precision (0.9167) but poor Recall (0.3300) because generic captions omit small obstacles. Conversely, lowering YOLOv8s&rsquo;s threshold to the GA-tuned 0.24 kept Recall at 0.9900 but slightly reduced Precision (0.9802 &rarr; 0.9612).</li>
+    <li><strong>Strength of Hybrid Fusion:</strong> Even when binary F1 ties with standalone YOLOv8s, the Hybrid Ensemble uniquely adds <em>natural-language grounding</em>, <em>low-light conflict detection</em>, and <em>automatic abstention</em> (0.50% overall, 5.0% in low light).</li>
+  </ul>
+
+  <div class="figure fig-wide">
+    <img src="08_paradigm_comparison.png" alt="Paradigm comparison bar chart" />
+    <div class="caption">Figure 4: Precision, Recall, and F1 of all four paradigms and the Hybrid Ensemble on the shared held-out test set (n=200).</div>
+  </div>
+
+  <h3>4.1 Complete Failure Case Analysis (All 3 Test-Set Errors)</h3>
+  <p>
+    Remarkably, <strong>all 3 errors out of 200 held-out test images occurred in <span class="code-inline">low_light</span>
+    conditions</strong> (brightness &lt; 85), confirming lighting as the dominant vulnerability:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Image ID</th>
+        <th>Error Type</th>
+        <th class="num">Bright.</th>
+        <th>GT Hazard</th>
+        <th class="num">Score</th>
+        <th>BLIP Caption &amp; Root Cause</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="code-inline">IMG_19384</span></td>
+        <td>False negative</td>
+        <td class="num">83.91</td>
+        <td>Guard rail</td>
+        <td class="num">0.0913</td>
+        <td><em>&ldquo;a car driving down a road with a shadow on the road.&rdquo;</em> In heavy shadow, YOLOv8s only detected Road (0.40) &rarr; missed Guard rail. BLIP saw a car (0.45), but its 0.2028 weight kept score below 0.3708.</td>
+      </tr>
+      <tr>
+        <td><span class="code-inline">IMG_19386</span></td>
+        <td>False positive</td>
+        <td class="num">84.90</td>
+        <td>none</td>
+        <td class="num">0.7575</td>
+        <td><em>&ldquo;a car driving down a road with a shadow on the ground.&rdquo;</em> Low-light shadow caused a spurious Guard rail (0.37, area 0.136); 4 boxes fired <span class="code-inline">R3</span> + <span class="code-inline">R4</span> + GA low-light boost (+0.1713).</td>
+      </tr>
+      <tr>
+        <td><span class="code-inline">IMG_20329</span></td>
+        <td>False positive</td>
+        <td class="num">55.16</td>
+        <td>none</td>
+        <td class="num">0.8115</td>
+        <td><em>&ldquo;a bus drives through the rain.&rdquo;</em> Dark rain scene had an unlabeled/close-up Bus (0.68, area 0.689) triggering <span class="code-inline">R2</span> + <span class="code-inline">R4</span> + low-light boost. Reflects label noise / safety bias.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>4.2 Hardware, Software Versions, and Reproducibility Disclosure</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:26%;">Item</th>
+        <th style="width:74%;">Exact Specification</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Hardware &amp; OS</td>
+        <td>NVIDIA Quadro T1000 (4.0 GB VRAM, CUDA 12.4), Windows 11, 16 CPU threads, Python 3.12.10</td>
+      </tr>
+      <tr>
+        <td>Key Libraries</td>
+        <td><span class="code-inline">torch 2.6.0+cu124</span>, <span class="code-inline">ultralytics 8.4.254</span>, <span class="code-inline">transformers 5.27.1</span>, <span class="code-inline">pillow 13.0.0</span>, <span class="code-inline">numpy 2.5.5</span>, <span class="code-inline">scikit-learn 1.10.0</span>, <span class="code-inline">matplotlib 3.11.2</span></td>
+      </tr>
+      <tr>
+        <td>Model Artifacts</td>
+        <td>YOLOv8s fine-tuned weights: <span class="code-inline">output/04_best_model/best.pt</span> (21.46 MB, SHA-256: <span class="code-inline">e1d9edb169c25975c2ab378117fcb8fa...</span>); BLIP: <span class="code-inline">Salesforce/blip-image-captioning-base</span> (FP16)</td>
+      </tr>
+      <tr>
+        <td>Known Limitations</td>
+        <td>Modest <span class="code-inline">low_light</span> test sample (<span class="code-inline">n=20</span>); 25-class scope excludes spills/wet floors; neuro-symbolic coupling; binary hazard metric depends on our risk-tier ontology; BLIP proxy hallucination rate inflated by unannotated background classes.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- SECTION 5 -->
+  <h2 class="page-break">5. Responsible AI, Ethics, and Stakeholder Review (CLO-4, Task 5)</h2>
+
+  <h3>5.1 Privacy and Consent Controls (4 marks)</h3>
+  <p>
+    Public-safety cameras inherently capture bystanders who did not individually consent to monitoring. We prioritized
+    <strong>privacy over raw data collection</strong> in four concrete ways: (1) we used the openly published Kaggle
+    <strong>ROD-Dataset</strong> with full attribution rather than recording identifiable campus individuals; (2) we
+    explicitly rejected video fall-detection datasets featuring close-up human subjects; (3) our automated privacy audit
+    (<span class="code-inline">Scripts/11_privacy_and_fairness_audit.py</span>) identified <strong>38/400 manifest images (9.5%,
+    117 <span class="code-inline">Person</span> bounding boxes)</strong> and applied <strong>Gaussian blur (radius 18)</strong>
+    over person regions prior to human viewing or reporting (Figure 5); and (4) <strong>data minimization &amp; retention
+    controls</strong> keep all inference 100% local on the workstation with zero cloud uploads, zero facial recognition, and
+    no persistent PII database.
+  </p>
+
+  <div class="fig-row">
+    <div class="fig-cell">
+      <img src="11_blurred_demo/IMG_23792_anonymized.jpg" alt="Anonymized sample IMG_23792" />
+      <div class="caption">IMG_23792: 2 Person regions blurred</div>
+    </div>
+    <div class="fig-cell">
+      <img src="11_blurred_demo/IMG_23784_anonymized.jpg" alt="Anonymized sample IMG_23784" />
+      <div class="caption">IMG_23784: 1 Person region blurred</div>
+    </div>
+    <div class="fig-cell">
+      <img src="11_blurred_demo/IMG_23786_anonymized.jpg" alt="Anonymized sample IMG_23786" />
+      <div class="caption">IMG_23786: 1 Person region blurred</div>
+    </div>
+  </div>
+  <p class="small"><em>Figure 5: Automated privacy anonymization previews generated locally by <span class="code-inline">11_privacy_and_fairness_audit.py</span>. Identifiable human regions are blurred before sharing images for review.</em></p>
+
+  <h3>5.2 Fairness and Inclusion Audit (4 marks)</h3>
+  <p>
+    Deploying a hazard detector that works well in bright lobbies but fails silently in poorly lit stairwells or outdoor
+    corridors creates unequal safety outcomes. We evaluated all paradigms across three visual conditions
+    (Table 5 and Figure 6) as well as all 18 hazard classes present in the test split.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Visual Condition</th>
+        <th class="num">Count</th>
+        <th class="num">YOLOv8s F1</th>
+        <th class="num">BLIP VLM F1</th>
+        <th class="num">Symbolic F1</th>
+        <th class="num">Ensemble F1</th>
+        <th class="num">Ens. Recall</th>
+        <th class="num">Abstain Rate</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Clear</td>
+        <td class="num">159</td>
+        <td class="num">1.0000</td>
+        <td class="num">0.5299</td>
+        <td class="num">1.0000</td>
+        <td class="num">1.0000</td>
+        <td class="num">1.0000</td>
+        <td class="num">0.0%</td>
+      </tr>
+      <tr>
+        <td>Cluttered / Occluded</td>
+        <td class="num">21</td>
+        <td class="num">1.0000</td>
+        <td class="num">0.4000</td>
+        <td class="num">1.0000</td>
+        <td class="num">1.0000</td>
+        <td class="num">1.0000</td>
+        <td class="num">0.0%</td>
+      </tr>
+      <tr>
+        <td><strong>Low Light (brightness &lt; 85)</strong></td>
+        <td class="num"><strong>20</strong></td>
+        <td class="num"><strong>0.8235</strong></td>
+        <td class="num"><strong>0.0000</strong></td>
+        <td class="num"><strong>0.8235</strong></td>
+        <td class="num"><strong>0.8235</strong></td>
+        <td class="num"><strong>0.8750</strong></td>
+        <td class="num"><strong>5.0%</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="figure fig-wide">
+    <img src="08_fairness_by_condition.png" alt="Fairness by visual condition chart" />
+    <div class="caption">Figure 6: Condition-wise F1 breakdown showing a 0.1765 F1 parity gap between clear/cluttered (1.0000) and low_light (0.8235). Zero-shot BLIP drops completely to 0.0000 in low light.</div>
+  </div>
+
+  <p>
+    <strong>Hazard-Type Inclusion Check:</strong> Across the 18 hazard types in the held-out test set
+    (<span class="code-inline">output/11_fairness_by_hazard_type.csv</span>), 17 classes achieved <strong>100% recall</strong>
+    (including Manhole 4/4, Stairs 4/4, Traffic Cone 6/6, Electrical Pole 10/10, Electrical Box 6/6, Fire hydrant 6/6,
+    Dustbin 3/3, Traffic Barrel 2/2). Only <strong>Guard rail</strong> had one miss (8/9 = 0.8889 recall, <span class="code-inline">IMG_19384</span>
+    in low light). To reconcile fairness and performance, we applied (1) HSV brightness augmentation during training,
+    (2) a GA-tuned low-light caution boost (+0.1713), and (3) mandatory human abstention on conflicting low-light frames —
+    acknowledging that collecting a larger low-light dataset remains the top future improvement.
+  </p>
+
+  <h3>5.3 Safety, Reliability, and Prototype Outputs (4 marks)</h3>
+  <p>
+    To resolve safety–efficiency conflicts without allowing unsafe automation, the system <strong>never issues punitive or
+    autonomous safety-critical commands</strong>. Instead, every prediction routes to one of three controlled outcomes:
+    <span class="code-inline">NO_HAZARD_DETECTED</span>, <span class="code-inline">FLAG_HAZARD_HUMAN_CONFIRM</span>, or
+    <span class="code-inline">ABSTAIN_HUMAN_REVIEW</span>. Figure 7 displays real annotated outputs from our winning hybrid
+    prototype (<span class="code-inline">Scripts/09_predict_hazard.py --demo</span>), highlighting <span class="code-inline">IMG_19258</span>:
+    in extreme low light (brightness 20.95), BLIP described a <em>&ldquo;stairway&rdquo;</em> (0.80) while YOLOv8s detected
+    only a crosswalk (0.00). Because this triggered the low-light conflict rule (|0.00 &minus; 0.80| &ge; 0.55), the system
+    <strong>safely abstained and escalated to a Safety Officer</strong>.
+  </p>
+
+  <div class="fig-row">
+    <div class="fig-cell">
+      <img src="09_predictions/IMG_19258_annotated.jpg" alt="IMG_19258 abstention example" />
+      <div class="caption">IMG_19258 (low_light, 20.95) &rarr; <strong>ABSTAIN</strong><br/>BLIP: &ldquo;stairway&rdquo; | Score: 0.334</div>
+    </div>
+    <div class="fig-cell">
+      <img src="09_predictions/IMG_19229_annotated.jpg" alt="IMG_19229 low-light hazard" />
+      <div class="caption">IMG_19229 (low_light, 50.73) &rarr; <strong>FLAG</strong><br/>Motorcycle (0.92) | Score: 0.914</div>
+    </div>
+  </div>
+  <div class="fig-row">
+    <div class="fig-cell">
+      <img src="09_predictions/IMG_19194_annotated.jpg" alt="IMG_19194 clear hazard" />
+      <div class="caption">IMG_19194 (clear, 142.88) &rarr; <strong>FLAG</strong><br/>Plant Pot + Dustbin | Score: 0.686</div>
+    </div>
+    <div class="fig-cell">
+      <img src="09_predictions/IMG_19209_annotated.jpg" alt="IMG_19209 safe cluttered" />
+      <div class="caption">IMG_19209 (cluttered, 128.19) &rarr; <strong>NO HAZARD</strong><br/>Persons only (R3 clutter) | Score: 0.076</div>
+    </div>
+  </div>
+  <p class="small"><em>Figure 7: Real annotated outputs from the Hybrid Responsible AI Pipeline across low-light, clear, and cluttered test images.</em></p>
+
+  <p>
+    Operational escalation is exported automatically to <span class="code-inline">output/12_human_review_queue.csv</span>
+    (<strong>102 review items</strong> from the 200-image test set): <strong>P1_URGENT</strong> (abstained frames &rarr; Safety
+    Officer, 15 min SLA), <strong>P1_HIGH</strong> (low-light hazards &rarr; Safety Officer, 30 min SLA), and
+    <strong>P2_STANDARD</strong> (clear/cluttered hazards &rarr; Facilities Supervisor, 2 hr SLA).
+  </p>
+
+  <h3>5.4 Transparency and Accountability (4 marks)</h3>
+  <p>
+    Every inference generates a traceable record in <span class="code-inline">output/08_decision_audit_log.csv</span> containing
+    image ID, brightness, condition tag, all three paradigm scores, ensemble score, exact decision, reason string, BLIP caption,
+    hallucination proxy flag, and symbolic rules fired. Clear human accountability is assigned as follows:
+  </p>
+  <ul>
+    <li><strong>Safety Officer:</strong> Holds final authority over all P1 urgent/low-light alerts and abstained frames; may override any automated flag.</li>
+    <li><strong>Facilities Supervisor:</strong> Verifies P2 standard walkway obstacles and coordinates physical remediation.</li>
+    <li><strong>ML Engineering Team:</strong> Maintains model version disclosures (<span class="code-inline">12_system_disclosure.json</span>), SHA-256 weight checksums, and re-audits condition fairness after any retraining.</li>
+    <li><strong>Privacy Steward:</strong> Audits local retention policies and ensures Person-box anonymization stays active before any image leaves the edge device.</li>
+  </ul>
+
+  <h3 class="page-break">5.5 Social Responsibility and Ethical Decision Log (4 marks)</h3>
+  <p>
+    Rather than treating ethics as an afterthought, Table 6 documents how competing stakeholder values were explicitly
+    reconciled into our deployed policy, along with accepted residual risks.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:16%;">Decision</th>
+        <th style="width:22%;">Values in Tension</th>
+        <th style="width:36%;">Policy Chosen &amp; Justification</th>
+        <th style="width:26%;">Residual Risk &amp; Mitigation</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>D1: Public dataset only</td>
+        <td>Realism vs. consent/privacy</td>
+        <td>Used openly published ROD-Dataset; excluded identifiable human fall videos.</td>
+        <td>Domain gap (e.g., spills absent); mitigated by clear scope disclosure.</td>
+      </tr>
+      <tr>
+        <td>D2: Person-box blurring</td>
+        <td>Context clarity vs. bystander anonymity</td>
+        <td>Gaussian blur (r=18) applied locally to all Person regions prior to review sharing.</td>
+        <td>Blur may hide fine posture cues; reviewers keep unblurred access strictly when urgent.</td>
+      </tr>
+      <tr>
+        <td>D3: Choose YOLOv8s</td>
+        <td>Latency (YOLO11n) vs. safety recall</td>
+        <td>Selected YOLOv8s (+3.6% recall, 8.0 ms) because missed hazards harm pedestrians most.</td>
+        <td>Higher compute footprint (11.15M params); fits within 4 GB VRAM.</td>
+      </tr>
+      <tr>
+        <td>D4: Recall-weighted GA fitness</td>
+        <td>Precision vs. missed-hazard safety</td>
+        <td>Fitness = F1 + 0.15&times;Recall &minus; abstain penalty; added +0.1713 low-light boost.</td>
+        <td>Slightly more false alarms in dark rain (<span class="code-inline">IMG_20329</span>); resolved by human review.</td>
+      </tr>
+      <tr>
+        <td>D5: Mandatory abstention band</td>
+        <td>Automation efficiency vs. reliability</td>
+        <td>Abstain if score within &plusmn;0.0653 of 0.3708 or low-light YOLO–BLIP conflict &ge;0.55.</td>
+        <td>5% extra manual load in low light; acceptable to prevent silent errors.</td>
+      </tr>
+      <tr>
+        <td>D6: Advisory-only alerts</td>
+        <td>Speed of action vs. accountability</td>
+        <td>Zero autonomous alarms or punitive triggers; Safety Officer owns final decision.</td>
+        <td>Human response delay (15–120 min SLA); prioritized P1 queue reduces wait.</td>
+      </tr>
+      <tr>
+        <td>D7: Disclose BLIP limitations</td>
+        <td>Confidence vs. honesty/transparency</td>
+        <td>Published 48% proxy hallucination &amp; 0.00 low-light F1 rather than hiding weak metrics.</td>
+        <td>Users may distrust captions; labeled explicitly as secondary explanation only.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>6. Conclusion and References</h2>
+  <p>
+    This CEP demonstrates that a modest, openly licensed dataset and a 4 GB laptop GPU can support a responsible,
+    interpretable, and high-recall public-safety hazard prototype. Combining fine-tuned <strong>YOLOv8s</strong>
+    (<span class="code-inline">mAP@50 = 0.8969</span>), zero-shot <strong>BLIP</strong> grounding, explicit
+    <strong>IF–THEN symbolic rules</strong>, and validation-only <strong>Genetic Algorithm tuning</strong> delivered
+    <strong>F1 = 0.9851 / Recall = 0.9900</strong> on the shared held-out test set while surfacing a real
+    <strong>0.1765 low-light fairness gap</strong> and triggering automatic human-review abstention when evidence conflicts.
+    Future work should expand low-light and spill/blocked-exit imagery, replace zero-shot BLIP with a lightweight fine-tuned
+    VLM, and deploy the two-stage speed-optimized cascade.
+  </p>
+  <ol class="small">
+    <li>Zandi, A. et al., <em>Obstacle Detection Dataset (ROD-Dataset)</em>, Kaggle. <span class="code-inline">https://www.kaggle.com/datasets/abtinzandi/obstacle-detection-dataset</span></li>
+    <li>Ultralytics, <em>YOLOv8 &amp; YOLO11 Object Detection Documentation</em> (version 8.4.254).</li>
+    <li>Li, J. et al., <em>BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation</em>, ICML 2022 (<span class="code-inline">Salesforce/blip-image-captioning-base</span>).</li>
+  </ol>
+</body>
+</html>

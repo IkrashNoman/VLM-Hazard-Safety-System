@@ -1,2 +1,9 @@
-
+ROD-Dataset/
+citation_kaggle.md
+citations.txt
 venv/
+runs/
+output/03_compare_runs/
+output/04_best_run/
+*.pt
+__pycache__/

@@ -1,0 +1,401 @@
+image_id,split,condition,hazard_present,yolo_hazard_score,yolo_high_risk_conf,yolo_med_prom_conf,yolo_num_detections,yolo_high_count,yolo_med_count,yolo_max_area,yolo_latency_ms,yolo_detections
+IMG_23281,valid,clear,1,0.9115,0.9115,0.0,1,1,0,0.6581,130.78,Dustbin:0.91:0.658
+IMG_23460,valid,clear,1,0.7998,0.7998,0.0,1,1,0,0.0752,21.27,Electrical Pole:0.80:0.075
+IMG_22441,valid,clear,1,0.9448,0.9448,0.0,1,1,0,0.1566,25.63,Manhole:0.94:0.157
+IMG_22524,valid,clear,1,0.9552,0.9552,0.0,1,1,0,0.2199,26.4,Fire hydrant:0.96:0.220
+IMG_23382,valid,clear,1,0.9216,0.0,0.9216,5,0,5,0.4142,16.94,Car:0.92:0.414|Car:0.27:0.002|Car:0.19:0.004|Car:0.12:0.049|Car:0.11:0.010
+IMG_21324,valid,low_light,1,0.9491,0.0,0.9491,1,0,1,0.1891,17.21,Bench:0.95:0.189
+IMG_22597,valid,clear,1,0.9522,0.9522,0.0,1,1,0,0.7885,15.13,Electrical Box:0.95:0.789
+IMG_21733,valid,clear,1,0.7254,0.0,0.7254,1,0,1,0.7127,16.14,Bike:0.73:0.713
+IMG_22589,valid,clear,1,0.9637,0.9637,0.0,1,1,0,0.8194,13.75,Electrical Box:0.96:0.819
+IMG_22514,valid,clear,1,0.9339,0.0,0.9339,1,0,1,0.2183,13.9,Plant Pot:0.93:0.218
+IMG_22600,valid,clear,1,0.7342,0.0,0.7342,1,0,1,0.1968,13.56,Plant Pot:0.73:0.197
+IMG_22560,valid,clear,1,0.9568,0.0,0.9568,1,0,1,0.1444,14.15,Plant Pot:0.96:0.144
+IMG_24176,valid,clear,1,0.9039,0.9039,0.0,2,2,0,0.1824,14.11,Dustbin:0.90:0.182|Dustbin:0.16:0.140
+IMG_23038,valid,low_light,1,0.3465,0.0,0.3465,1,0,1,0.3602,14.67,Chair:0.35:0.360
+IMG_23797,valid,cluttered_occluded,1,0.7185,0.7185,0.0,5,3,0,0.5594,42.23,Tree:0.93:0.309|Building:0.91:0.559|Electrical Pole:0.72:0.116|Electrical Pole:0.24:0.051|Electrical Pole:0.14:0.039
+IMG_22623,valid,clear,1,0.7355,0.0,0.7355,1,0,1,0.4208,16.85,Bench:0.74:0.421
+IMG_22536,valid,clear,1,0.9571,0.9571,0.0,1,1,0,0.1683,14.41,Fire hydrant:0.96:0.168
+IMG_22210,valid,clear,1,0.8672,0.0,0.8672,1,0,1,0.3167,14.43,Chair:0.87:0.317
+IMG_21326,valid,low_light,1,0.9736,0.0,0.9736,1,0,1,0.2942,13.85,Bench:0.97:0.294
+IMG_22835,valid,cluttered_occluded,1,0.6808,0.0,0.6808,1,0,1,0.6035,12.79,Truck:0.68:0.604
+IMG_21322,valid,low_light,1,0.9761,0.0,0.9761,1,0,1,0.2317,14.61,Bench:0.98:0.232
+IMG_24035,valid,clear,1,0.8973,0.8973,0.0,1,1,0,0.9021,14.48,Stairs:0.90:0.902
+IMG_23792,valid,cluttered_occluded,1,0.7136,0.5578,0.7136,11,1,3,0.2228,14.44,Tree:0.91:0.195|Motorcycle:0.90:0.061|Tree:0.80:0.223|Motorcycle:0.71:0.127|Person:0.71:0.028|Person:0.66:0.038|Motorcycle:0.62:0.020|Electrical Pole:0.56:0.041|Person:0.55:0.018|Tree:0.52:0.034|Building:0.45:0.054
+IMG_22668,valid,clear,1,0.9198,0.9198,0.0,1,1,0,0.3973,16.54,Bicycle Rack:0.92:0.397
+IMG_23795,valid,cluttered_occluded,1,0.8851,0.8585,0.8851,8,2,1,0.4547,14.06,Motorcycle:0.89:0.099|Road:0.88:0.455|Dustbin:0.86:0.009|Tree:0.86:0.108|Tree:0.71:0.077|Tree:0.60:0.023|Electrical Pole:0.38:0.037|Building:0.19:0.120
+IMG_22937,valid,clear,1,0.8876,0.0,0.8876,4,0,4,0.6973,13.75,Truck:0.89:0.697|Truck:0.26:0.096|Car:0.15:0.009|Truck:0.10:0.012
+IMG_23692,valid,clear,1,0.9134,0.9134,0.5404,3,2,1,0.2674,14.33,Traffic Cone:0.91:0.267|Traffic Cone:0.73:0.028|Car:0.54:0.185
+IMG_23784,valid,cluttered_occluded,1,0.0,0.0,0.0,7,0,1,0.2105,12.93,Road:0.89:0.202|Tree:0.86:0.185|Person:0.84:0.170|Tree:0.74:0.210|Tree:0.56:0.093|Building:0.35:0.158|Motorcycle:0.14:0.051
+IMG_22481,valid,clear,1,0.9728,0.9728,0.0,1,1,0,0.398,16.11,Traffic Barrel:0.97:0.398
+IMG_22006,valid,clear,1,0.9206,0.0,0.9206,1,0,1,0.532,13.95,Bike:0.92:0.532
+IMG_22582,valid,clear,1,0.943,0.943,0.0,1,1,0,0.6643,13.52,Electrical Box:0.94:0.664
+IMG_21607,valid,clear,1,0.8356,0.8356,0.2615,2,1,1,0.1701,14.1,Manhole:0.84:0.170|Car:0.26:0.083
+IMG_23136,valid,cluttered_occluded,1,0.9307,0.0,0.9307,4,0,4,0.5494,12.57,Bus:0.93:0.549|Bus:0.83:0.090|Car:0.31:0.017|Car:0.26:0.003
+IMG_22120,valid,clear,1,0.9145,0.0,0.9145,1,0,1,0.6452,12.29,Car:0.91:0.645
+IMG_24046,valid,clear,1,0.9648,0.9648,0.0,1,1,0,0.9998,13.97,Stairs:0.96:1.000
+IMG_22580,valid,clear,1,0.9503,0.9503,0.0,1,1,0,0.3106,13.52,Electrical Box:0.95:0.311
+IMG_23462,valid,clear,1,0.9699,0.0,0.9699,1,0,1,0.9507,12.37,Bike:0.97:0.951
+IMG_22494,valid,clear,1,0.9819,0.9819,0.0,1,1,0,0.258,14.31,Bicycle Rack:0.98:0.258
+IMG_23434,valid,clear,1,0.7126,0.7126,0.0,3,3,0,0.2472,12.53,Electrical Pole:0.71:0.247|Electrical Pole:0.54:0.110|Electrical Pole:0.12:0.058
+IMG_23320,valid,clear,1,0.9471,0.9471,0.0,3,3,0,0.2798,13.93,Dustbin:0.95:0.278|Dustbin:0.94:0.280|Dustbin:0.93:0.203
+IMG_22552,valid,clear,1,0.8316,0.0,0.8316,2,0,1,0.4012,14.53,Guard rail:0.83:0.255|Tree:0.12:0.401
+IMG_22648,valid,clear,1,0.6732,0.0,0.6732,1,0,1,0.4633,14.51,Guard rail:0.67:0.463
+IMG_24018,valid,clear,1,0.8506,0.8506,0.0,1,1,0,0.8768,13.98,Stairs:0.85:0.877
+IMG_20936,valid,clear,1,0.921,0.0,0.921,1,0,1,0.7785,35.56,Motorcycle:0.92:0.779
+IMG_22475,valid,clear,1,0.9297,0.9297,0.0,2,2,0,0.0388,15.56,Bicycle Rack:0.93:0.039|Bicycle Rack:0.92:0.033
+IMG_22518,valid,clear,1,0.9733,0.9733,0.0,1,1,0,0.4791,14.8,Fire hydrant:0.97:0.479
+IMG_20927,valid,clear,1,0.9609,0.0,0.9609,1,0,1,0.7743,12.65,Motorcycle:0.96:0.774
+IMG_22483,valid,clear,1,0.9795,0.9795,0.0,2,2,0,0.3165,15.39,Traffic Barrel:0.98:0.317|Traffic Barrel:0.95:0.190
+IMG_22601,valid,cluttered_occluded,1,0.9191,0.0,0.9191,3,0,3,0.3716,13.19,Plant Pot:0.92:0.372|Plant Pot:0.86:0.091|Plant Pot:0.12:0.053
+IMG_22507,valid,clear,1,0.9191,0.0,0.9191,1,0,1,0.1668,13.32,Plant Pot:0.92:0.167
+IMG_22011,valid,clear,1,0.9421,0.0,0.9421,1,0,1,0.7862,13.64,Bike:0.94:0.786
+IMG_22531,valid,clear,1,0.9561,0.9561,0.0,1,1,0,0.2563,14.18,Fire hydrant:0.96:0.256
+IMG_22993,valid,clear,1,0.9623,0.0,0.9623,3,0,3,0.8835,12.4,Truck:0.96:0.884|Car:0.29:0.003|Bus:0.21:0.111
+IMG_22522,valid,clear,1,0.9389,0.9389,0.0,1,1,0,0.0853,14.66,Fire hydrant:0.94:0.085
+IMG_24057,valid,clear,1,0.9332,0.9332,0.0,1,1,0,0.9999,13.93,Stairs:0.93:1.000
+IMG_22986,valid,clear,1,0.9274,0.0,0.9274,2,0,2,0.81,12.44,Truck:0.93:0.810|Bus:0.71:0.062
+IMG_23786,valid,cluttered_occluded,1,0.854,0.0,0.854,7,0,4,0.5115,13.16,Building:0.91:0.512|Road:0.90:0.258|Motorcycle:0.85:0.117|Motorcycle:0.59:0.278|Motorcycle:0.36:0.038|Motorcycle:0.27:0.043|Person:0.24:0.002
+IMG_22669,valid,clear,1,0.9174,0.9174,0.0,1,1,0,0.5124,18.23,Bicycle Rack:0.92:0.512
+IMG_21931,valid,clear,1,0.9426,0.0,0.9426,1,0,1,0.4847,13.15,Car:0.94:0.485
+IMG_23580,valid,low_light,1,0.8683,0.412,0.8683,2,1,1,0.5231,14.9,Guard rail:0.87:0.523|Stairs:0.41:0.058
+IMG_22490,valid,clear,1,0.9698,0.9698,0.0,1,1,0,0.352,14.71,Traffic Barrel:0.97:0.352
+IMG_23453,valid,clear,1,0.8858,0.8858,0.0,1,1,0,0.4705,12.69,Electrical Pole:0.89:0.471
+IMG_21329,valid,low_light,1,0.9605,0.0,0.9605,1,0,1,0.2041,14.57,Bench:0.96:0.204
+IMG_22672,valid,clear,1,0.8908,0.8908,0.0,1,1,0,0.4998,15.12,Bicycle Rack:0.89:0.500
+IMG_23672,valid,clear,1,0.8474,0.8474,0.0,1,1,0,0.1347,14.55,Traffic Cone:0.85:0.135
+IMG_22681,valid,clear,1,0.9101,0.9101,0.0,1,1,0,0.453,14.34,Electrical Pole:0.91:0.453
+IMG_23468,valid,clear,1,0.8564,0.8564,0.0,1,1,0,0.1062,12.45,Electrical Pole:0.86:0.106
+IMG_21591,valid,clear,1,0.6704,0.6704,0.0,1,1,0,0.6078,13.92,Manhole:0.67:0.608
+IMG_22613,valid,clear,1,0.9603,0.9603,0.0,1,1,0,0.1973,14.24,Traffic Cone:0.96:0.197
+IMG_24181,valid,clear,1,0.9491,0.9491,0.0,2,2,0,0.5594,13.98,Dustbin:0.95:0.559|Dustbin:0.11:0.309
+IMG_23669,valid,clear,1,0.7983,0.7983,0.0,1,1,0,0.2251,14.08,Traffic Cone:0.80:0.225
+IMG_22534,valid,clear,1,0.9758,0.9758,0.0,1,1,0,0.2897,14.4,Fire hydrant:0.98:0.290
+IMG_23151,valid,cluttered_occluded,1,0.7974,0.0,0.7974,7,0,4,0.6442,12.46,Bus:0.80:0.644|Person:0.54:0.055|Person:0.42:0.031|Person:0.32:0.026|Car:0.25:0.010|Car:0.19:0.018|Bus:0.15:0.117
+IMG_22503,valid,clear,1,0.8575,0.8575,0.0,1,1,0,0.538,14.45,Bicycle Rack:0.86:0.538
+IMG_22515,valid,clear,1,0.9449,0.9449,0.0,1,1,0,0.0281,15.07,Fire hydrant:0.94:0.028
+IMG_22501,valid,clear,1,0.8974,0.8974,0.0,1,1,0,0.6177,14.28,Bicycle Rack:0.90:0.618
+IMG_23342,valid,clear,1,0.9527,0.9527,0.0,1,1,0,0.8235,14.11,Dustbin:0.95:0.823
+IMG_20832,valid,clear,1,0.8665,0.0,0.8665,1,0,1,0.2233,14.23,Plant Pot:0.87:0.223
+IMG_23767,valid,cluttered_occluded,1,0.7462,0.0,0.7462,10,0,3,0.3566,13.16,Car:0.85:0.045|Tree:0.82:0.142|Road:0.82:0.357|Tree:0.80:0.054|Motorcycle:0.75:0.166|Tree:0.74:0.092|Building:0.63:0.134|Road:0.24:0.203|Motorcycle:0.23:0.037|Road:0.11:0.034
+IMG_22629,valid,clear,1,0.9478,0.9478,0.0,1,1,0,0.3607,15.78,Dustbin:0.95:0.361
+IMG_22963,valid,low_light,1,0.7949,0.0,0.7949,1,0,1,0.2424,12.46,Truck:0.79:0.242
+IMG_22508,valid,clear,1,0.93,0.0,0.93,1,0,1,0.1999,13.2,Plant Pot:0.93:0.200
+IMG_21311,valid,low_light,1,0.9437,0.0,0.9437,1,0,1,0.1819,14.17,Bench:0.94:0.182
+IMG_22417,valid,cluttered_occluded,1,0.9389,0.9389,0.0,7,7,0,0.8162,13.44,Stairs:0.94:0.123|Stairs:0.92:0.071|Stairs:0.79:0.037|Stairs:0.75:0.046|Stairs:0.68:0.816|Stairs:0.58:0.307|Stairs:0.46:0.266
+IMG_22622,valid,clear,1,0.1324,0.1324,0.0,1,1,0,0.0728,13.41,Stairs:0.13:0.073
+IMG_20929,valid,clear,1,0.9382,0.0,0.9382,1,0,1,0.5845,13.22,Motorcycle:0.94:0.584
+IMG_21934,valid,clear,1,0.9362,0.0,0.9362,1,0,1,0.6623,13.64,Car:0.94:0.662
+IMG_23968,valid,clear,1,0.7021,0.7021,0.0,1,1,0,0.4438,13.96,Traffic Cone:0.70:0.444
+IMG_23687,valid,clear,1,0.7892,0.7892,0.0,1,1,0,0.3132,14.01,Traffic Cone:0.79:0.313
+IMG_22976,valid,clear,1,0.9309,0.0,0.9309,1,0,1,0.2657,12.45,Truck:0.93:0.266
+IMG_20921,valid,clear,1,0.9756,0.0,0.9756,1,0,1,0.9425,12.35,Motorcycle:0.98:0.943
+IMG_22696,valid,clear,1,0.945,0.945,0.0,1,1,0,0.5521,15.54,Manhole:0.95:0.552
+IMG_22553,valid,clear,1,0.7772,0.0,0.7772,1,0,1,0.6823,15.02,Guard rail:0.78:0.682
+IMG_22602,valid,clear,1,0.8602,0.3256,0.8602,2,1,1,0.1817,13.54,Plant Pot:0.86:0.182|Traffic Barrel:0.33:0.047
+IMG_23577,valid,clear,1,0.8152,0.0,0.8152,1,0,1,0.7324,14.11,Guard rail:0.82:0.732
+IMG_22631,valid,clear,1,0.9356,0.9356,0.0,1,1,0,0.7584,14.59,Dustbin:0.94:0.758
+IMG_23123,valid,cluttered_occluded,1,0.876,0.0,0.876,2,0,2,0.3248,12.62,Bus:0.88:0.325|Bus:0.77:0.104
+IMG_22842,valid,cluttered_occluded,1,0.8829,0.0,0.8829,2,0,2,0.4275,12.36,Bus:0.88:0.428|Car:0.41:0.004
+IMG_23467,valid,clear,1,0.8574,0.8574,0.0,1,1,0,0.1057,12.39,Electrical Pole:0.86:0.106
+IMG_22471,valid,clear,1,0.9396,0.9396,0.0,1,1,0,0.0989,14.37,Traffic Cone:0.94:0.099
+IMG_23240,valid,clear,0,0.0,0.0,0.0,1,0,0,0.2918,13.74,Dog:0.92:0.292
+IMG_23847,valid,clear,0,0.0,0.0,0.0,1,0,0,0.0359,14.33,Person:0.44:0.036
+IMG_24295,valid,clear,0,0.0,0.0,0.0,1,0,0,0.6574,13.93,Dog:0.89:0.657
+IMG_21011,valid,clear,0,0.0,0.0,0.0,1,0,0,0.0746,14.94,Pedestrian crosswalk:0.68:0.075
+IMG_24270,valid,clear,0,0.0,0.0,0.0,2,0,0,0.2361,14.22,Person:0.89:0.231|Person:0.87:0.236
+IMG_22883,valid,clear,0,0.0,0.0,0.0,1,0,0,0.3408,13.94,Traffic sign:0.78:0.341
+IMG_21693,valid,clear,0,0.0,0.0,0.0,2,0,0,0.9316,12.51,Tree:0.76:0.932|Tree:0.34:0.350
+IMG_24312,valid,clear,0,0.0,0.0,0.0,1,0,0,0.3316,13.68,Dog:0.94:0.332
+IMG_23801,valid,cluttered_occluded,0,0.0,0.0,0.0,8,0,0,0.481,13.2,Building:0.93:0.481|Tree:0.87:0.087|Road:0.83:0.268|Traffic sign:0.82:0.085|Tree:0.66:0.052|Tree:0.25:0.024|Tree:0.13:0.048|Building:0.11:0.114
+IMG_23262,valid,clear,0,0.0,0.0,0.0,1,0,0,0.352,14.79,Dog:0.94:0.352
+IMG_21264,valid,clear,0,0.0,0.0,0.0,1,0,0,0.523,13.94,Road:0.38:0.523
+IMG_24161,valid,clear,0,0.0,0.0,0.0,1,0,0,0.1957,13.94,Person:0.88:0.196
+IMG_22894,valid,clear,0,0.6851,0.6851,0.0,3,1,0,0.404,14.21,Manhole:0.69:0.108|Traffic sign:0.12:0.117|Traffic sign:0.12:0.404
+IMG_23096,valid,clear,0,0.0,0.0,0.0,1,0,0,0.2664,13.62,Dog:0.93:0.266
+IMG_23802,valid,cluttered_occluded,0,0.0,0.0,0.0,7,0,0,0.599,13.35,Building:0.90:0.599|Traffic sign:0.88:0.075|Road:0.83:0.176|Tree:0.82:0.087|Tree:0.59:0.052|Tree:0.49:0.033|Tree:0.24:0.066
+IMG_21761,valid,clear,0,0.0,0.0,0.0,1,0,0,0.7394,13.68,Tree:0.89:0.739
+IMG_21254,valid,clear,0,0.0,0.0,0.0,3,0,0,0.5622,14.04,Road:0.32:0.562|Road:0.13:0.267|Pedestrian crosswalk:0.11:0.049
+IMG_21041,valid,clear,0,0.0,0.0,0.0,1,0,0,0.7877,15.03,Pedestrian crosswalk:0.78:0.788
+IMG_21483,valid,low_light,0,0.0,0.0,0.0,1,0,0,0.8352,15.36,Pedestrian crosswalk:0.87:0.835
+IMG_23970,valid,clear,0,0.0,0.0,0.0,1,0,0,0.487,14.43,Dog:0.87:0.487
+IMG_23236,valid,clear,0,0.0,0.0,0.0,1,0,0,0.2609,14.09,Person:0.86:0.261
+IMG_22361,valid,low_light,0,0.2327,0.2327,0.0,2,1,0,0.7787,15.33,Dog:0.40:0.088|Electrical Pole:0.23:0.779
+IMG_22327,valid,low_light,0,0.0,0.0,0.0,2,0,0,0.1507,15.97,Traffic sign:0.88:0.151|Pedestrian crosswalk:0.37:0.045
+IMG_23489,valid,clear,0,0.0,0.0,0.0,1,0,0,0.9314,22.17,Building:0.93:0.931
+IMG_23091,valid,clear,0,0.0,0.0,0.0,2,0,0,0.2671,16.37,Dog:0.81:0.267|Dog:0.46:0.192
+IMG_23104,valid,clear,0,0.0,0.0,0.0,1,0,0,0.2932,14.11,Dog:0.91:0.293
+IMG_23874,valid,clear,0,0.0,0.0,0.0,1,0,0,0.1873,14.11,Person:0.89:0.187
+IMG_21471,valid,low_light,0,0.0,0.0,0.0,6,0,0,0.1516,15.13,Pedestrian crosswalk:0.84:0.068|Pedestrian crosswalk:0.71:0.078|Pedestrian crosswalk:0.32:0.144|Pedestrian crosswalk:0.20:0.015|Pedestrian crosswalk:0.16:0.015|Pedestrian crosswalk:0.12:0.152
+IMG_23528,valid,clear,0,0.0,0.0,0.0,1,0,0,0.9965,14.04,Building:0.93:0.996
+IMG_21304,valid,clear,0,0.0,0.0,0.0,2,0,0,0.5427,14.03,Road:0.36:0.543|Road:0.13:0.262
+IMG_21635,valid,clear,0,0.0,0.0,0.0,1,0,0,0.6353,12.65,Tree:0.92:0.635
+IMG_20964,valid,clear,0,0.0,0.0,0.0,1,0,0,0.912,12.72,Tree:0.85:0.912
+IMG_23110,valid,cluttered_occluded,0,0.0,0.0,0.0,8,0,1,0.3733,14.16,Person:0.83:0.155|Person:0.76:0.373|Person:0.74:0.045|Person:0.66:0.098|Person:0.64:0.061|Plant Pot:0.56:0.010|Person:0.14:0.040|Person:0.11:0.128
+IMG_21262,valid,low_light,0,0.0,0.0,0.0,2,0,0,0.5242,13.88,Road:0.34:0.524|Road:0.13:0.273
+IMG_21102,valid,clear,0,0.0,0.0,0.0,2,0,0,0.5335,14.59,Pedestrian crosswalk:0.83:0.533|Pedestrian crosswalk:0.12:0.100
+IMG_23598,valid,cluttered_occluded,0,0.6247,0.0,0.6247,12,0,12,0.0845,15.71,Car:0.92:0.072|Car:0.91:0.059|Car:0.90:0.060|Car:0.87:0.069|Car:0.87:0.045|Car:0.85:0.067|Car:0.82:0.067|Car:0.81:0.075|Car:0.81:0.077|Car:0.68:0.053|Car:0.62:0.084|Car:0.58:0.047
+IMG_22889,valid,clear,0,0.0,0.0,0.0,1,0,0,0.4509,16.05,Traffic sign:0.76:0.451
+IMG_21740,valid,clear,0,0.0,0.0,0.0,3,0,0,0.8847,12.94,Tree:0.81:0.885|Tree:0.18:0.450|Tree:0.13:0.405
+IMG_23511,valid,clear,0,0.0,0.0,0.0,2,0,1,0.9876,13.74,Building:0.94:0.988|Car:0.16:0.030
+IMG_21288,valid,clear,0,0.0,0.0,0.0,2,0,0,0.5263,13.81,Road:0.41:0.526|Road:0.11:0.252
+IMG_21240,valid,clear,0,0.0,0.0,0.0,1,0,0,0.4371,13.93,Road:0.31:0.437
+IMG_23523,valid,clear,0,0.0,0.0,0.0,1,0,0,0.9482,13.97,Building:0.96:0.948
+IMG_21617,valid,clear,0,0.0,0.0,0.0,1,0,0,0.3329,14.85,Pedestrian crosswalk:0.84:0.333
+IMG_22903,valid,clear,0,0.0,0.0,0.0,1,0,0,0.9892,13.75,Traffic sign:0.79:0.989
+IMG_23810,valid,cluttered_occluded,0,0.0,0.0,0.0,6,0,0,0.8073,13.19,Building:0.89:0.807|Road:0.85:0.181|Traffic sign:0.41:0.009|Tree:0.24:0.015|Tree:0.16:0.041|Building:0.12:0.165
+IMG_23693,valid,clear,0,0.0,0.0,0.0,1,0,0,0.1742,14.83,Person:0.83:0.174
+IMG_24311,valid,cluttered_occluded,0,0.0,0.0,0.0,3,0,0,0.5425,13.8,Person:0.67:0.294|Dog:0.65:0.197|Person:0.12:0.542
+IMG_21286,valid,low_light,0,0.0,0.0,0.0,2,0,0,0.5404,13.71,Road:0.30:0.540|Road:0.13:0.271
+IMG_22753,valid,low_light,0,0.0,0.0,0.0,1,0,0,0.2726,13.99,Traffic sign:0.94:0.273
+IMG_23908,valid,clear,0,0.0,0.0,0.0,1,0,0,0.864,17.73,Person:0.80:0.864
+IMG_23806,valid,cluttered_occluded,0,0.0,0.0,0.0,10,0,0,0.3099,14.25,Tree:0.78:0.257|Road:0.74:0.310|Tree:0.73:0.136|Person:0.67:0.012|Person:0.66:0.015|Traffic sign:0.65:0.004|Traffic sign:0.59:0.018|Building:0.38:0.199|Traffic sign:0.34:0.018|Traffic sign:0.14:0.002
+IMG_21468,valid,clear,0,0.0,0.0,0.0,3,0,0,0.9433,13.71,Tree:0.79:0.943|Tree:0.25:0.213|Tree:0.14:0.433
+IMG_21488,valid,clear,0,0.0,0.0,0.0,2,0,0,0.8815,12.5,Tree:0.87:0.881|Building:0.25:0.296
+IMG_21663,valid,clear,0,0.0,0.0,0.0,2,0,0,0.7824,12.4,Tree:0.85:0.782|Tree:0.34:0.208
+IMG_21242,valid,clear,0,0.0,0.0,0.0,2,0,0,0.5493,13.83,Road:0.32:0.549|Road:0.13:0.275
+IMG_23952,valid,clear,0,0.0,0.0,0.0,2,0,1,0.5495,14.31,Building:0.94:0.549|Car:0.11:0.003
+IMG_23495,valid,clear,0,0.0,0.0,0.0,1,0,0,0.8403,13.94,Building:0.95:0.840
+IMG_23260,valid,cluttered_occluded,0,0.0,0.0,0.0,6,0,0,0.145,14.19,Person:0.90:0.145|Person:0.88:0.130|Person:0.87:0.137|Person:0.75:0.054|Person:0.44:0.018|Person:0.11:0.038
+IMG_24004,valid,clear,0,0.0,0.0,0.0,1,0,0,0.56,13.73,Dog:0.90:0.560
+IMG_23809,valid,cluttered_occluded,0,0.0,0.0,0.0,5,0,0,0.8127,16.65,Road:0.90:0.196|Building:0.84:0.813|Building:0.56:0.154|Traffic sign:0.52:0.008|Traffic sign:0.48:0.010
+IMG_20891,valid,cluttered_occluded,0,0.0,0.0,0.0,17,0,0,0.5452,19.93,Person:0.92:0.307|Person:0.91:0.545|Person:0.75:0.006|Person:0.54:0.004|Person:0.47:0.003|Person:0.44:0.003|Person:0.38:0.005|Person:0.35:0.003|Person:0.32:0.003|Person:0.31:0.002|Person:0.31:0.005|Person:0.29:0.001|Person:0.19:0.002|Person:0.18:0.007|Person:0.17:0.002|Person:0.16:0.004|Person:0.14:0.004
+IMG_23741,valid,clear,0,0.0,0.0,0.0,1,0,0,0.6071,14.12,Dog:0.77:0.607
+IMG_23494,valid,clear,0,0.0,0.0,0.0,1,0,0,0.9957,14.29,Building:0.97:0.996
+IMG_22760,valid,low_light,0,0.8738,0.0,0.8738,2,0,2,0.2199,14.9,Car:0.87:0.180|Car:0.61:0.220
+IMG_23509,valid,clear,0,0.0,0.0,0.0,1,0,0,0.998,14.94,Building:0.98:0.998
+IMG_22913,valid,clear,0,0.0,0.0,0.0,1,0,0,0.8975,15.17,Traffic sign:0.79:0.897
+IMG_21007,valid,clear,0,0.0,0.0,0.0,1,0,0,0.9997,14.25,Pedestrian crosswalk:0.97:1.000
+IMG_23080,valid,clear,0,0.0,0.0,0.0,1,0,0,0.3036,14.33,Dog:0.94:0.304
+IMG_22886,valid,clear,0,0.0,0.0,0.0,1,0,0,0.4791,13.69,Traffic sign:0.73:0.479
+IMG_23896,valid,clear,0,0.0,0.0,0.0,4,0,0,0.5785,14.24,Person:0.81:0.579|Person:0.61:0.102|Person:0.14:0.031|Person:0.13:0.138
+IMG_23781,valid,clear,0,0.0,0.0,0.0,1,0,0,0.606,13.4,Road:0.84:0.606
+IMG_23071,valid,clear,0,0.0,0.0,0.0,1,0,0,0.2277,15.21,Traffic sign:0.84:0.228
+IMG_21084,valid,clear,0,0.0,0.0,0.0,1,0,0,0.7278,14.95,Pedestrian crosswalk:0.90:0.728
+IMG_23518,valid,clear,0,0.0,0.0,0.0,1,0,0,0.999,14.25,Building:0.97:0.999
+IMG_22365,valid,clear,0,0.0,0.0,0.0,2,0,0,0.2169,14.07,Person:0.22:0.217|Person:0.12:0.008
+IMG_23764,valid,cluttered_occluded,0,0.0,0.0,0.0,13,0,3,0.4186,13.78,Tree:0.86:0.419|Tree:0.84:0.132|Person:0.76:0.044|Person:0.73:0.033|Person:0.63:0.026|Person:0.62:0.012|Person:0.58:0.013|Motorcycle:0.49:0.054|Tree:0.47:0.023|Road:0.35:0.065|Motorcycle:0.16:0.020|Motorcycle:0.16:0.024|Person:0.11:0.002
+IMG_22565,valid,clear,0,0.0,0.0,0.0,3,0,3,0.0732,14.57,Plant Pot:0.96:0.073|Plant Pot:0.92:0.027|Plant Pot:0.90:0.034
+IMG_21491,valid,clear,0,0.0,0.0,0.0,1,0,0,0.7549,14.39,Tree:0.81:0.755
+IMG_21744,valid,clear,0,0.0,0.0,0.0,2,0,0,0.9479,14.16,Pedestrian crosswalk:0.47:0.948|Pedestrian crosswalk:0.11:0.485
+IMG_23419,valid,clear,0,0.0,0.0,0.0,1,0,0,0.4588,13.77,Dog:0.93:0.459
+IMG_21659,valid,low_light,0,0.1119,0.0,0.1119,2,0,1,0.9973,12.42,Pedestrian crosswalk:0.20:0.995|Bike:0.11:0.997
+IMG_23093,valid,clear,0,0.0,0.0,0.0,1,0,0,0.2754,13.62,Dog:0.92:0.275
+IMG_23748,valid,clear,0,0.0,0.0,0.0,1,0,0,0.467,13.83,Dog:0.88:0.467
+IMG_21441,valid,clear,0,0.0,0.0,0.0,1,0,0,0.969,14.94,Pedestrian crosswalk:0.49:0.969
+IMG_22899,valid,clear,0,0.0,0.0,0.0,2,0,0,0.1032,14.3,Traffic sign:0.91:0.103|Traffic sign:0.13:0.027
+IMG_22911,valid,clear,0,0.0,0.0,0.0,1,0,0,0.9026,13.8,Traffic sign:0.70:0.903
+IMG_23477,valid,clear,0,0.0,0.0,0.0,1,0,0,0.9078,13.56,Building:0.95:0.908
+IMG_24213,valid,cluttered_occluded,0,0.0,0.0,0.0,7,0,2,0.023,13.86,Pedestrian crosswalk:0.96:0.001|Person:0.31:0.004|Pedestrian crosswalk:0.31:0.018|Car:0.19:0.005|Pedestrian crosswalk:0.14:0.015|Pedestrian crosswalk:0.14:0.023|Bus:0.10:0.018
+IMG_23860,valid,clear,0,0.0,0.0,0.0,4,0,0,0.3564,14.05,Person:0.91:0.273|Person:0.33:0.356|Person:0.23:0.012|Person:0.16:0.228
+IMG_23493,valid,clear,0,0.0,0.0,0.0,2,0,0,0.9809,14.08,Building:0.97:0.981|Pedestrian crosswalk:0.19:0.002
+IMG_21073,valid,clear,0,0.0,0.0,0.0,2,0,0,0.5321,14.8,Pedestrian crosswalk:0.85:0.532|Pedestrian crosswalk:0.53:0.256
+IMG_23769,valid,cluttered_occluded,0,0.0,0.0,0.0,9,0,0,0.4647,14.0,Road:0.87:0.465|Tree:0.83:0.091|Tree:0.43:0.051|Person:0.42:0.005|Building:0.41:0.228|Person:0.37:0.005|Tree:0.29:0.130|Building:0.24:0.033|Person:0.13:0.003
+IMG_23965,valid,clear,0,0.0,0.0,0.0,1,0,0,0.2834,15.17,Dog:0.96:0.283
+IMG_23486,valid,clear,0,0.0,0.0,0.0,1,0,0,0.9883,14.76,Building:0.96:0.988
+IMG_21657,valid,clear,0,0.0,0.0,0.0,1,0,0,0.9983,15.46,Pedestrian crosswalk:0.97:0.998
+IMG_23497,valid,clear,0,0.0,0.0,0.0,1,0,0,0.8483,15.58,Building:0.96:0.848
+IMG_22895,valid,low_light,0,0.0,0.0,0.0,1,0,0,0.8751,16.19,Traffic sign:0.79:0.875
+IMG_23783,valid,cluttered_occluded,0,0.0,0.0,0.0,11,0,3,0.3173,17.91,Motorcycle:0.83:0.021|Person:0.83:0.100|Road:0.79:0.317|Motorcycle:0.77:0.061|Person:0.76:0.085|Person:0.76:0.068|Person:0.74:0.080|Motorcycle:0.69:0.029|Building:0.57:0.241|Building:0.28:0.216|Tree:0.12:0.017
+IMG_21181,valid,clear,0,0.0,0.0,0.0,1,0,0,0.2957,16.83,Tree:0.92:0.296
+IMG_21752,valid,clear,0,0.0,0.0,0.0,1,0,0,0.6916,14.59,Tree:0.84:0.692
+IMG_20046,test,clear,1,0.9394,0.9394,0.0,1,1,0,0.6122,15.89,Electrical Box:0.94:0.612
+IMG_20536,test,clear,1,0.9155,0.9155,0.1117,2,1,1,0.3481,18.97,Traffic Cone:0.92:0.348|Guard rail:0.11:0.121
+IMG_19861,test,clear,1,0.5459,0.0,0.5459,2,0,2,0.4984,18.82,Bench:0.55:0.498|Bench:0.20:0.255
+IMG_19957,test,clear,1,0.6519,0.0,0.6519,2,0,2,0.434,13.45,Plant Pot:0.65:0.139|Plant Pot:0.24:0.434
+IMG_20636,test,clear,1,0.8098,0.0,0.8098,1,0,1,0.5147,13.92,Truck:0.81:0.515
+IMG_19726,test,clear,1,0.934,0.0,0.934,1,0,1,0.591,13.5,Bike:0.93:0.591
+IMG_19404,test,low_light,1,0.9617,0.0,0.9617,1,0,1,0.2238,14.14,Bench:0.96:0.224
+IMG_20030,test,clear,1,0.9461,0.9461,0.0,1,1,0,0.6781,13.12,Electrical Box:0.95:0.678
+IMG_20627,test,clear,1,0.9678,0.9678,0.0,1,1,0,0.2083,14.27,Fire hydrant:0.97:0.208
+IMG_19234,test,clear,1,0.921,0.0,0.921,2,0,1,0.8141,15.49,Motorcycle:0.92:0.814|Person:0.25:0.090
+IMG_20519,test,clear,1,0.9204,0.0,0.9204,1,0,1,0.5722,13.75,Car:0.92:0.572
+IMG_20596,test,cluttered_occluded,1,0.7402,0.0,0.7402,5,0,3,0.646,13.3,Motorcycle:0.74:0.178|Road:0.49:0.646|Person:0.30:0.179|Motorcycle:0.22:0.159|Motorcycle:0.13:0.518
+IMG_20027,test,clear,1,0.963,0.963,0.0,3,3,0,0.1915,15.9,Bicycle Rack:0.96:0.191|Bicycle Rack:0.95:0.142|Bicycle Rack:0.28:0.018
+IMG_19882,test,clear,1,0.9644,0.0,0.9644,1,0,1,0.2657,14.41,Bench:0.96:0.266
+IMG_20415,test,clear,1,0.9121,0.9121,0.0,1,1,0,0.1498,12.4,Electrical Pole:0.91:0.150
+IMG_20545,test,clear,1,0.8733,0.8733,0.3077,2,1,1,0.2288,13.92,Traffic Cone:0.87:0.229|Bus:0.31:0.221
+IMG_19961,test,clear,1,0.9461,0.9461,0.0,1,1,0,0.1793,15.3,Fire hydrant:0.95:0.179
+IMG_20050,test,cluttered_occluded,1,0.9354,0.9354,0.0,7,7,0,0.9864,13.48,Stairs:0.94:0.986|Stairs:0.50:0.019|Stairs:0.36:0.105|Stairs:0.34:0.049|Bicycle Rack:0.11:0.024|Stairs:0.11:0.065|Stairs:0.11:0.099
+IMG_20709,test,clear,1,0.9574,0.9574,0.0,1,1,0,0.9926,14.08,Stairs:0.96:0.993
+IMG_19645,test,clear,1,0.9156,0.0,0.9156,3,0,3,0.6901,14.07,Truck:0.92:0.690|Truck:0.24:0.012|Car:0.14:0.010
+IMG_19226,test,clear,1,0.9366,0.0,0.9366,1,0,1,0.3383,13.68,Motorcycle:0.94:0.338
+IMG_20189,test,cluttered_occluded,1,0.9566,0.0,0.9566,4,0,4,0.79,15.04,Bus:0.96:0.790|Bus:0.41:0.007|Bus:0.30:0.014|Bus:0.11:0.003
+IMG_19937,test,cluttered_occluded,1,0.9645,0.9645,0.0,2,2,0,0.371,13.95,Traffic Barrel:0.96:0.371|Traffic Barrel:0.95:0.205
+IMG_20422,test,clear,1,0.8356,0.8356,0.0,1,1,0,0.1649,12.18,Electrical Pole:0.84:0.165
+IMG_19693,test,cluttered_occluded,1,0.9245,0.0,0.9245,2,0,2,0.558,12.17,Car:0.92:0.558|Car:0.67:0.009
+IMG_19972,test,clear,1,0.9689,0.9689,0.0,1,1,0,0.0654,14.33,Fire hydrant:0.97:0.065
+IMG_19958,test,clear,1,0.9107,0.0,0.9107,1,0,1,0.2022,13.07,Plant Pot:0.91:0.202
+IMG_20136,test,clear,1,0.9511,0.0,0.9511,1,0,1,0.4643,13.83,Bike:0.95:0.464
+IMG_19239,test,clear,1,0.8662,0.0,0.8662,2,0,1,0.6443,12.3,Bike:0.87:0.644|Person:0.14:0.066
+IMG_19324,test,low_light,1,0.8572,0.0,0.8572,1,0,1,0.5507,13.82,Guard rail:0.86:0.551
+IMG_20197,test,clear,1,0.925,0.0,0.925,1,0,1,0.6496,12.75,Bus:0.93:0.650
+IMG_20430,test,clear,1,0.8208,0.8208,0.0,2,2,0,0.1765,12.24,Electrical Pole:0.82:0.177|Electrical Pole:0.15:0.051
+IMG_19927,test,clear,1,0.8046,0.8046,0.0,1,1,0,0.3527,13.96,Bicycle Rack:0.80:0.353
+IMG_20424,test,clear,1,0.6442,0.6442,0.0,2,2,0,0.3897,12.29,Electrical Pole:0.64:0.070|Electrical Pole:0.31:0.390
+IMG_20303,test,clear,1,0.8367,0.0,0.8367,1,0,1,0.4489,13.56,Guard rail:0.84:0.449
+IMG_19779,test,clear,1,0.9432,0.0,0.9432,1,0,1,0.099,13.7,Chair:0.94:0.099
+IMG_20077,test,clear,1,0.8204,0.0,0.8204,2,0,2,0.5389,14.72,Guard rail:0.82:0.539|Guard rail:0.28:0.033
+IMG_19641,test,cluttered_occluded,1,0.9495,0.0,0.9495,2,0,2,0.9045,13.69,Chair:0.95:0.905|Chair:0.14:0.443
+IMG_20644,test,clear,1,0.917,0.0,0.917,1,0,1,0.7399,13.87,Truck:0.92:0.740
+IMG_20095,test,clear,1,0.9064,0.9064,0.0,1,1,0,0.552,13.8,Electrical Pole:0.91:0.552
+IMG_19881,test,clear,1,0.9458,0.0,0.9458,1,0,1,0.2678,14.16,Bench:0.95:0.268
+IMG_20423,test,clear,1,0.873,0.873,0.0,1,1,0,0.1967,12.29,Electrical Pole:0.87:0.197
+IMG_20477,test,clear,1,0.9766,0.0,0.9766,1,0,1,0.9982,12.09,Bike:0.98:0.998
+IMG_19858,test,clear,1,0.9252,0.9252,0.0,2,2,0,0.7119,13.84,Dustbin:0.93:0.712|Dustbin:0.47:0.156
+IMG_20256,test,clear,1,0.9011,0.0,0.9011,1,0,1,0.8732,13.27,Truck:0.90:0.873
+IMG_20718,test,clear,1,0.9207,0.9207,0.0,1,1,0,0.9994,17.31,Stairs:0.92:0.999
+IMG_19408,test,low_light,1,0.9668,0.0,0.9668,1,0,1,0.4232,16.81,Bench:0.97:0.423
+IMG_19860,test,clear,1,0.8886,0.0,0.8886,2,0,2,0.4422,17.24,Bench:0.89:0.442|Bench:0.10:0.212
+IMG_20070,test,clear,1,0.7522,0.0,0.7522,1,0,1,0.3852,16.72,Guard rail:0.75:0.385
+IMG_19310,test,clear,1,0.8853,0.0,0.8853,1,0,1,0.8362,16.53,Guard rail:0.89:0.836
+IMG_19973,test,clear,1,0.951,0.951,0.0,1,1,0,0.1094,17.59,Fire hydrant:0.95:0.109
+IMG_19970,test,clear,1,0.9731,0.9731,0.0,1,1,0,0.3046,17.62,Fire hydrant:0.97:0.305
+IMG_20029,test,clear,1,0.9658,0.9658,0.0,1,1,0,0.4676,15.82,Electrical Box:0.97:0.468
+IMG_19668,test,clear,1,0.9442,0.0,0.9442,4,0,3,0.7491,14.56,Car:0.94:0.749|Car:0.22:0.033|Car:0.20:0.005|Pedestrian crosswalk:0.14:0.002
+IMG_20326,test,cluttered_occluded,1,0.8459,0.0,0.8459,3,0,3,0.5804,14.31,Bus:0.85:0.580|Car:0.44:0.007|Bus:0.17:0.272
+IMG_20806,test,low_light,1,0.9428,0.0,0.9428,2,0,2,0.8262,12.47,Car:0.94:0.826|Car:0.42:0.140
+IMG_20530,test,clear,1,0.5557,0.5557,0.0,5,3,0,0.3741,13.88,Traffic sign:0.85:0.374|Traffic Cone:0.56:0.091|Traffic sign:0.34:0.076|Traffic Cone:0.22:0.034|Traffic Cone:0.12:0.043
+IMG_20626,test,clear,1,0.9759,0.9759,0.0,1,1,0,0.409,14.29,Electrical Pole:0.98:0.409
+IMG_20016,test,clear,1,0.9484,0.9484,0.0,3,3,0,0.2267,14.17,Electrical Box:0.95:0.227|Electrical Box:0.93:0.164|Electrical Box:0.13:0.011
+IMG_20482,test,clear,1,0.721,0.0,0.721,3,0,3,0.3654,19.08,Guard rail:0.72:0.163|Car:0.27:0.009|Guard rail:0.16:0.365
+IMG_20529,test,clear,1,0.8816,0.8816,0.0,3,3,0,0.2595,14.14,Traffic Cone:0.88:0.171|Traffic Cone:0.87:0.259|Traffic Cone:0.36:0.053
+IMG_19995,test,clear,1,0.8644,0.0,0.8644,1,0,1,0.2705,13.07,Plant Pot:0.86:0.270
+IMG_20043,test,clear,1,0.9588,0.9588,0.0,1,1,0,0.3348,13.12,Electrical Box:0.96:0.335
+IMG_20421,test,clear,1,0.8784,0.8784,0.0,1,1,0,0.2287,12.16,Electrical Pole:0.88:0.229
+IMG_20333,test,clear,1,0.942,0.0,0.942,2,0,1,0.5155,13.89,Bus:0.94:0.516|Pedestrian crosswalk:0.19:0.106
+IMG_19229,test,low_light,1,0.9221,0.0,0.9221,1,0,1,0.4624,14.7,Motorcycle:0.92:0.462
+IMG_19484,test,clear,1,0.9374,0.9374,0.0,1,1,0,0.5562,15.5,Manhole:0.94:0.556
+IMG_20602,test,cluttered_occluded,1,0.6762,0.0,0.6762,7,0,3,0.3976,13.92,Motorcycle:0.68:0.203|Tree:0.64:0.398|Motorcycle:0.57:0.127|Motorcycle:0.50:0.027|Road:0.15:0.068|Tree:0.13:0.169|Traffic sign:0.13:0.124
+IMG_19440,test,clear,1,0.9473,0.9473,0.0,1,1,0,0.6918,15.47,Manhole:0.95:0.692
+IMG_20194,test,clear,1,0.9268,0.0,0.9268,1,0,1,0.5081,12.42,Bus:0.93:0.508
+IMG_19956,test,clear,1,0.8535,0.0,0.8535,1,0,1,0.1115,13.3,Plant Pot:0.85:0.112
+IMG_19947,test,clear,1,0.8605,0.8605,0.0,1,1,0,0.5788,14.48,Bicycle Rack:0.86:0.579
+IMG_20247,test,clear,1,0.9396,0.0,0.9396,1,0,1,0.5986,14.11,Bike:0.94:0.599
+IMG_19938,test,clear,1,0.9692,0.9692,0.0,4,4,0,0.2358,14.6,Traffic Barrel:0.97:0.236|Traffic Cone:0.61:0.005|Traffic Cone:0.46:0.004|Traffic Cone:0.12:0.003
+IMG_19329,test,clear,1,0.8483,0.0,0.8483,1,0,1,0.4429,13.84,Guard rail:0.85:0.443
+IMG_20769,test,clear,1,0.7092,0.7092,0.0,2,2,0,0.1519,13.83,Dustbin:0.71:0.152|Dustbin:0.47:0.062
+IMG_20017,test,clear,1,0.949,0.949,0.0,1,1,0,0.31,13.4,Electrical Box:0.95:0.310
+IMG_19791,test,clear,1,0.9364,0.0,0.9364,1,0,1,0.2266,13.86,Chair:0.94:0.227
+IMG_19392,test,clear,1,0.7584,0.0,0.7584,2,0,1,0.4729,13.98,Guard rail:0.76:0.473|Road:0.12:0.221
+IMG_19230,test,low_light,1,0.9282,0.0,0.9282,1,0,1,0.3566,14.94,Motorcycle:0.93:0.357
+IMG_20607,test,clear,1,0.9152,0.0,0.9152,1,0,1,0.1175,15.24,Chair:0.92:0.118
+IMG_20552,test,clear,1,0.8595,0.8595,0.0,1,1,0,0.1871,14.35,Traffic Cone:0.86:0.187
+IMG_19948,test,clear,1,0.9735,0.9735,0.0,1,1,0,0.2515,18.16,Bicycle Rack:0.97:0.251
+IMG_19384,test,low_light,1,0.0,0.0,0.0,1,0,0,0.5396,15.14,Road:0.40:0.540
+IMG_19438,test,clear,1,0.9583,0.9583,0.0,1,1,0,0.9814,14.35,Manhole:0.96:0.981
+IMG_20292,test,clear,1,0.9467,0.9467,0.0,1,1,0,0.9928,14.59,Manhole:0.95:0.993
+IMG_20475,test,clear,1,0.9741,0.0,0.9741,1,0,1,0.996,12.29,Bike:0.97:0.996
+IMG_19406,test,low_light,1,0.9771,0.0,0.9771,1,0,1,0.2529,13.82,Bench:0.98:0.253
+IMG_20642,test,clear,1,0.8995,0.0,0.8995,2,0,2,0.5767,14.05,Truck:0.90:0.577|Guard rail:0.18:0.082
+IMG_20335,test,clear,1,0.8694,0.0,0.8694,2,0,1,0.3717,14.43,Bus:0.87:0.354|Road:0.36:0.372
+IMG_19926,test,clear,1,0.9449,0.9449,0.0,1,1,0,0.1412,15.32,Traffic Cone:0.94:0.141
+IMG_19864,test,clear,1,0.8597,0.0,0.8597,1,0,1,0.7344,16.29,Bench:0.86:0.734
+IMG_20418,test,clear,1,0.8837,0.8837,0.1203,2,1,1,0.16,15.15,Electrical Pole:0.88:0.160|Motorcycle:0.12:0.081
+IMG_19998,test,clear,1,0.9055,0.7431,0.9055,2,1,1,0.1738,15.71,Plant Pot:0.91:0.086|Bicycle Rack:0.74:0.174
+IMG_19980,test,clear,1,0.9651,0.9651,0.0,1,1,0,0.3559,16.78,Fire hydrant:0.97:0.356
+IMG_19194,test,clear,1,0.5154,0.4023,0.5154,2,1,1,0.9499,16.32,Plant Pot:0.52:0.950|Dustbin:0.40:0.916
+IMG_20388,test,clear,1,0.954,0.0,0.954,1,0,1,0.626,16.6,Bike:0.95:0.626
+IMG_20088,test,clear,1,0.9468,0.9468,0.0,1,1,0,0.4276,15.76,Electrical Pole:0.95:0.428
+IMG_20745,test,clear,1,0.9225,0.9225,0.0,1,1,0,0.9499,14.02,Stairs:0.92:0.950
+IMG_19867,test,clear,1,0.938,0.938,0.3906,3,1,2,0.4916,14.25,Dustbin:0.94:0.492|Bench:0.39:0.196|Chair:0.10:0.143
+IMG_20774,test,clear,0,0.0,0.0,0.0,3,0,3,0.0232,12.33,Car:0.92:0.007|Car:0.90:0.023|Car:0.86:0.003
+IMG_20810,test,clear,0,0.0,0.0,0.0,1,0,0,0.2702,13.46,Dog:0.93:0.270
+IMG_19391,test,clear,0,0.2809,0.0,0.2809,2,0,1,0.4018,14.0,Road:0.29:0.402|Guard rail:0.28:0.136
+IMG_20305,test,clear,0,0.0,0.0,0.0,1,0,0,0.2977,13.51,Dog:0.89:0.298
+IMG_20274,test,cluttered_occluded,0,0.0,0.0,0.0,42,0,0,0.2353,13.93,Person:0.78:0.052|Person:0.76:0.047|Person:0.66:0.041|Person:0.65:0.035|Person:0.62:0.027|Person:0.62:0.030|Person:0.58:0.048|Person:0.54:0.064|Person:0.53:0.044|Person:0.51:0.030|Person:0.49:0.038|Person:0.47:0.038|Person:0.42:0.010|Person:0.41:0.054|Road:0.39:0.235|Person:0.36:0.016|Person:0.35:0.010|Person:0.32:0.050|Person:0.32:0.009|Person:0.31:0.016|Person:0.30:0.017|Person:0.29:0.019|Person:0.26:0.026|Person:0.25:0.018|Person:0.25:0.028|Person:0.24:0.005|Person:0.23:0.014|Person:0.20:0.020|Person:0.19:0.010|Person:0.18:0.032|Person:0.18:0.050|Person:0.16:0.022|Person:0.16:0.011|Person:0.16:0.020|Person:0.13:0.015|Person:0.13:0.006|Person:0.12:0.007|Person:0.12:0.054|Person:0.12:0.043|Person:0.12:0.011|Person:0.12:0.008|Person:0.11:0.015
+IMG_20441,test,clear,0,0.0,0.0,0.0,1,0,0,0.9933,14.13,Building:0.96:0.993
+IMG_20634,test,clear,0,0.0,0.0,0.0,1,0,0,0.7942,14.03,Dog:0.67:0.794
+IMG_20307,test,clear,0,0.0,0.0,0.0,2,0,0,0.0767,14.18,Dog:0.94:0.061|Person:0.75:0.077
+IMG_19274,test,clear,0,0.0,0.0,0.0,1,0,0,0.7024,14.58,Pedestrian crosswalk:0.92:0.702
+IMG_19470,test,clear,0,0.0,0.0,0.0,1,0,0,0.186,14.07,Pedestrian crosswalk:0.19:0.186
+IMG_20591,test,cluttered_occluded,0,0.0,0.0,0.0,6,0,0,0.5247,13.52,Road:0.83:0.525|Tree:0.72:0.045|Building:0.71:0.386|Tree:0.41:0.041|Tree:0.31:0.050|Tree:0.11:0.042
+IMG_19316,test,clear,0,0.0,0.0,0.0,1,0,0,0.4185,16.32,Pedestrian crosswalk:0.83:0.419
+IMG_19461,test,cluttered_occluded,0,0.0,0.0,0.0,4,0,0,0.112,13.99,Person:0.88:0.109|Person:0.85:0.108|Person:0.84:0.112|Person:0.80:0.074
+IMG_19246,test,cluttered_occluded,0,0.0,0.0,0.0,3,0,0,0.9872,12.74,Tree:0.74:0.987|Tree:0.27:0.417|Tree:0.19:0.310
+IMG_20230,test,clear,0,0.0,0.0,0.0,1,0,0,0.9725,13.67,Traffic sign:0.89:0.972
+IMG_20329,test,low_light,0,0.6782,0.0,0.6782,2,0,2,0.6888,12.36,Bus:0.94:0.070|Bus:0.68:0.689
+IMG_19595,test,clear,0,0.0,0.0,0.0,1,0,0,0.7707,12.48,Tree:0.82:0.771
+IMG_20216,test,clear,0,0.0,0.0,0.0,1,0,0,0.8682,13.75,Traffic sign:0.68:0.868
+IMG_20446,test,clear,0,0.0,0.0,0.0,1,0,0,0.9979,14.04,Building:0.96:0.998
+IMG_20528,test,clear,0,0.0,0.0,0.0,1,0,0,0.3606,13.57,Person:0.91:0.361
+IMG_20243,test,low_light,0,0.0,0.0,0.0,1,0,0,0.8937,13.9,Traffic sign:0.83:0.894
+IMG_19530,test,low_light,0,0.0,0.0,0.0,1,0,0,0.9976,15.01,Pedestrian crosswalk:0.93:0.998
+IMG_20585,test,cluttered_occluded,0,0.0,0.0,0.0,10,0,0,0.4649,13.66,Road:0.88:0.465|Tree:0.85:0.078|Tree:0.57:0.047|Building:0.56:0.202|Tree:0.54:0.045|Person:0.51:0.004|Person:0.40:0.004|Tree:0.34:0.151|Building:0.24:0.033|Tree:0.20:0.016
+IMG_19337,test,clear,0,0.0,0.0,0.0,4,0,0,0.7283,13.88,Tree:0.87:0.310|Tree:0.67:0.318|Tree:0.31:0.051|Tree:0.27:0.728
+IMG_19565,test,clear,0,0.0,0.0,0.0,1,0,0,0.9739,12.5,Tree:0.65:0.974
+IMG_20604,test,cluttered_occluded,0,0.0,0.0,0.0,7,0,0,0.5716,13.26,Road:0.85:0.246|Building:0.80:0.572|Tree:0.72:0.140|Traffic sign:0.50:0.006|Traffic sign:0.45:0.005|Traffic sign:0.15:0.011|Building:0.15:0.232
+IMG_19824,test,clear,0,0.0,0.0,0.0,1,0,0,0.2385,15.85,Traffic sign:0.94:0.238
+IMG_20296,test,clear,0,0.0,0.0,0.0,1,0,0,0.4362,13.68,Dog:0.90:0.436
+IMG_20611,test,cluttered_occluded,0,0.0,0.0,0.0,5,0,0,0.1146,14.57,Person:0.82:0.036|Person:0.68:0.038|Person:0.63:0.115|Person:0.44:0.023|Person:0.35:0.021
+IMG_19258,test,low_light,0,0.0,0.0,0.0,1,0,0,0.9495,14.93,Pedestrian crosswalk:0.93:0.949
+IMG_19527,test,clear,0,0.0,0.0,0.0,1,0,0,0.7213,12.68,Tree:0.89:0.721
+IMG_19381,test,clear,0,0.0,0.0,0.0,1,0,0,0.4975,13.86,Road:0.37:0.498
+IMG_20453,test,clear,0,0.0,0.0,0.0,1,0,0,0.9997,14.07,Building:0.96:1.000
+IMG_20324,test,clear,0,0.0,0.0,0.0,3,0,2,0.4731,12.41,Bus:0.89:0.061|Bus:0.30:0.003|Building:0.27:0.473
+IMG_20001,test,clear,0,0.0,0.0,0.0,2,0,2,0.0627,13.23,Plant Pot:0.95:0.063|Plant Pot:0.86:0.036
+IMG_20012,test,clear,0,0.1743,0.0,0.1743,6,0,6,0.1185,13.39,Plant Pot:0.87:0.042|Plant Pot:0.79:0.043|Plant Pot:0.22:0.012|Plant Pot:0.17:0.119|Plant Pot:0.16:0.038|Plant Pot:0.16:0.022
+IMG_20377,test,clear,0,0.0,0.0,0.0,1,0,0,0.2084,13.62,Dog:0.94:0.208
+IMG_19620,test,clear,0,0.0,0.0,0.0,7,0,4,0.1801,14.41,Traffic sign:0.90:0.090|Traffic sign:0.86:0.180|Car:0.24:0.008|Bus:0.17:0.026|Bus:0.17:0.070|Traffic sign:0.12:0.063|Car:0.10:0.003
+IMG_19387,test,clear,0,0.0,0.0,0.0,3,0,0,0.3043,13.96,Pedestrian crosswalk:0.47:0.179|Road:0.35:0.304|Road:0.14:0.151
+IMG_20655,test,clear,0,0.0,0.0,0.0,1,0,0,0.3911,13.6,Dog:0.93:0.391
+IMG_20605,test,clear,0,0.0,0.0,0.0,1,0,0,0.9782,14.83,Tree:0.94:0.978
+IMG_20462,test,clear,0,0.0,0.0,0.0,1,0,0,0.9624,14.29,Building:0.91:0.962
+IMG_20444,test,clear,0,0.0,0.0,0.0,1,0,0,0.9974,13.94,Building:0.97:0.997
+IMG_19211,test,cluttered_occluded,0,0.0,0.0,0.0,13,0,0,0.5516,14.1,Person:0.93:0.426|Person:0.89:0.552|Person:0.56:0.014|Person:0.53:0.003|Person:0.44:0.004|Person:0.41:0.003|Person:0.39:0.003|Person:0.36:0.003|Person:0.31:0.002|Person:0.28:0.004|Person:0.22:0.003|Person:0.22:0.003|Person:0.13:0.004
+IMG_20235,test,low_light,0,0.0,0.0,0.0,1,0,0,0.8948,13.7,Traffic sign:0.76:0.895
+IMG_19379,test,clear,0,0.0,0.0,0.0,1,0,0,0.386,14.18,Road:0.31:0.386
+IMG_19497,test,clear,0,0.1056,0.1056,0.0,3,1,0,0.2332,14.55,Pedestrian crosswalk:0.57:0.041|Pedestrian crosswalk:0.35:0.233|Stairs:0.11:0.215
+IMG_20573,test,clear,0,0.0,0.0,0.0,1,0,0,0.2669,13.66,Dog:0.91:0.267
+IMG_19373,test,clear,0,0.2431,0.0,0.2431,2,0,1,0.5175,13.87,Road:0.38:0.517|Guard rail:0.24:0.229
+IMG_20645,test,clear,0,0.0,0.0,0.0,1,0,0,0.5973,13.57,Person:0.89:0.597
+IMG_20796,test,clear,0,0.107,0.107,0.0,3,1,0,0.1628,14.25,Pedestrian crosswalk:0.38:0.002|Tree:0.15:0.163|Electrical Pole:0.11:0.015
+IMG_19398,test,clear,0,0.0,0.0,0.0,2,0,0,0.5153,13.95,Road:0.40:0.515|Road:0.17:0.255
+IMG_19540,test,low_light,0,0.0,0.0,0.0,1,0,0,0.7163,14.64,Pedestrian crosswalk:0.91:0.716
+IMG_20632,test,clear,0,0.0,0.0,0.0,1,0,0,0.5367,13.86,Dog:0.91:0.537
+IMG_20236,test,low_light,0,0.0,0.0,0.0,1,0,0,0.9609,15.78,Traffic sign:0.83:0.961
+IMG_20374,test,clear,0,0.0,0.0,0.0,1,0,0,0.4051,14.36,Dog:0.94:0.405
+IMG_20592,test,cluttered_occluded,0,0.0,0.0,0.0,8,0,0,0.4419,14.45,Road:0.83:0.442|Tree:0.67:0.098|Tree:0.60:0.097|Tree:0.50:0.091|Building:0.49:0.410|Tree:0.39:0.042|Tree:0.36:0.081|Tree:0.11:0.052
+IMG_20578,test,clear,0,0.0,0.0,0.0,3,0,0,0.184,15.44,Person:0.90:0.184|Person:0.88:0.163|Person:0.85:0.145
+IMG_19773,test,clear,0,0.0,0.0,0.0,1,0,1,0.0674,14.16,Chair:0.92:0.067
+IMG_20600,test,clear,0,0.0,0.0,0.0,11,0,0,0.3682,14.27,Tree:0.87:0.368|Traffic sign:0.86:0.109|Road:0.82:0.256|Tree:0.73:0.020|Tree:0.28:0.041|Tree:0.28:0.015|Traffic sign:0.20:0.026|Tree:0.19:0.122|Building:0.18:0.210|Tree:0.15:0.013|Tree:0.14:0.007
+IMG_20781,test,clear,0,0.0,0.0,0.0,2,0,0,0.6548,16.27,Building:0.28:0.259|Building:0.14:0.655
+IMG_20408,test,cluttered_occluded,0,0.0,0.0,0.0,3,0,0,0.3391,17.91,Person:0.90:0.244|Person:0.80:0.339|Person:0.11:0.086
+IMG_20815,test,clear,0,0.0,0.0,0.0,0,0,0,0.0,20.37,
+IMG_20222,test,clear,0,0.0,0.0,0.0,1,0,0,0.4646,17.51,Traffic sign:0.80:0.465
+IMG_20603,test,cluttered_occluded,0,0.0,0.0,0.0,6,0,0,0.4071,15.66,Building:0.81:0.331|Tree:0.81:0.281|Road:0.77:0.407|Traffic sign:0.52:0.003|Traffic sign:0.43:0.003|Tree:0.18:0.120
+IMG_19386,test,low_light,0,0.3684,0.0,0.3684,4,0,1,0.3773,15.33,Pedestrian crosswalk:0.39:0.134|Guard rail:0.37:0.136|Road:0.34:0.377|Road:0.17:0.172
+IMG_20599,test,cluttered_occluded,0,0.0,0.0,0.0,11,0,0,0.3981,12.82,Building:0.93:0.147|Tree:0.90:0.370|Road:0.73:0.398|Tree:0.43:0.021|Traffic sign:0.36:0.009|Tree:0.34:0.039|Traffic sign:0.32:0.093|Tree:0.21:0.014|Road:0.16:0.142|Tree:0.13:0.010|Traffic sign:0.13:0.005
+IMG_20773,test,clear,0,0.0,0.0,0.0,1,0,0,0.4547,14.91,Dog:0.94:0.455
+IMG_19569,test,clear,0,0.0,0.0,0.0,2,0,0,0.8207,12.68,Tree:0.50:0.821|Tree:0.22:0.206
+IMG_20372,test,clear,0,0.0,0.0,0.0,1,0,0,0.746,14.28,Dog:0.74:0.746
+IMG_19395,test,clear,0,0.0,0.0,0.0,5,0,0,0.44,14.37,Road:0.45:0.440|Pedestrian crosswalk:0.30:0.078|Pedestrian crosswalk:0.24:0.053|Road:0.15:0.202|Person:0.14:0.007
+IMG_19209,test,cluttered_occluded,0,0.0,0.0,0.0,13,0,0,0.5445,14.41,Person:0.94:0.439|Person:0.91:0.544|Person:0.46:0.031|Person:0.35:0.009|Person:0.32:0.003|Person:0.26:0.004|Person:0.23:0.009|Person:0.22:0.006|Person:0.14:0.002|Person:0.14:0.015|Person:0.14:0.010|Person:0.13:0.003|Person:0.11:0.006
+IMG_19521,test,low_light,0,0.0,0.0,0.0,1,0,0,0.8749,12.78,Tree:0.83:0.875
+IMG_20438,test,clear,0,0.0,0.0,0.0,1,0,0,0.9901,14.08,Building:0.96:0.990
+IMG_20809,test,clear,0,0.0,0.0,0.0,1,0,0,0.5286,14.02,Dog:0.89:0.529
+IMG_20373,test,clear,0,0.0,0.0,0.0,1,0,0,0.2719,13.65,Dog:0.90:0.272
+IMG_20448,test,clear,0,0.0,0.0,0.0,1,0,0,0.9262,14.11,Building:0.95:0.926
+IMG_20470,test,clear,0,0.0,0.0,0.0,1,0,0,0.9992,14.22,Building:0.94:0.999
+IMG_20797,test,clear,0,0.1104,0.1104,0.0,1,1,0,0.099,14.12,Electrical Pole:0.11:0.099
+IMG_19454,test,clear,0,0.0,0.0,0.0,1,0,0,0.6977,15.63,Pedestrian crosswalk:0.92:0.698
+IMG_20231,test,clear,0,0.0,0.0,0.0,1,0,0,0.9969,18.24,Traffic sign:0.93:0.997
+IMG_20464,test,clear,0,0.0,0.0,0.0,1,0,0,0.9501,15.81,Building:0.96:0.950
+IMG_20115,test,clear,0,0.0,0.0,0.0,12,0,0,0.0799,18.33,Person:0.75:0.080|Person:0.51:0.007|Person:0.45:0.013|Person:0.39:0.013|Person:0.19:0.007|Person:0.19:0.008|Person:0.19:0.003|Person:0.14:0.006|Person:0.14:0.007|Person:0.11:0.002|Person:0.11:0.002|Person:0.11:0.008
+IMG_19999,test,clear,0,0.0,0.0,0.0,1,0,1,0.0645,13.37,Plant Pot:0.94:0.064
+IMG_20622,test,clear,0,0.0,0.0,0.0,1,0,0,0.8183,13.79,Building:0.92:0.818
+IMG_20567,test,clear,0,0.0,0.0,0.0,2,0,0,0.2227,13.86,Person:0.90:0.220|Person:0.88:0.223
+IMG_19420,test,low_light,0,0.0,0.0,0.0,4,0,0,0.1747,13.74,Person:0.91:0.175|Person:0.88:0.168|Person:0.84:0.123|Person:0.69:0.124
+IMG_20472,test,clear,0,0.0,0.0,0.0,2,0,1,0.9196,13.71,Building:0.95:0.920|Car:0.26:0.014
+IMG_19335,test,clear,0,0.0,0.0,0.0,1,0,0,0.9164,13.95,Pedestrian crosswalk:0.96:0.916
+IMG_20808,test,clear,0,0.0,0.0,0.0,3,0,0,0.0844,13.81,Person:0.70:0.084|Person:0.68:0.074|Person:0.68:0.060
+IMG_20804,test,clear,0,0.1169,0.1169,0.0,2,1,0,0.5072,13.71,Dog:0.92:0.507|Manhole:0.12:0.032
+IMG_19553,test,clear,0,0.0,0.0,0.0,1,0,0,0.5004,12.41,Tree:0.88:0.500
+IMG_19711,test,clear,0,0.0,0.0,0.0,1,0,0,0.2422,13.63,Person:0.87:0.242
+IMG_20466,test,clear,0,0.0,0.0,0.0,1,0,0,0.9724,14.02,Building:0.97:0.972
+IMG_20218,test,clear,0,0.0,0.0,0.0,1,0,0,0.4159,13.52,Traffic sign:0.72:0.416
+IMG_20154,test,clear,0,0.0,0.0,0.0,1,0,0,0.141,13.98,Traffic sign:0.92:0.141
+IMG_19385,test,low_light,0,0.0,0.0,0.0,2,0,0,0.212,13.76,Pedestrian crosswalk:0.41:0.115|Road:0.13:0.212
+IMG_20241,test,clear,0,0.0,0.0,0.0,1,0,0,0.9853,13.6,Traffic sign:0.82:0.985
+IMG_19374,test,clear,0,0.0,0.0,0.0,3,0,0,0.4262,13.87,Road:0.48:0.426|Pedestrian crosswalk:0.21:0.055|Road:0.16:0.204
+IMG_20240,test,low_light,0,0.0,0.0,0.0,1,0,0,0.9359,13.56,Traffic sign:0.87:0.936

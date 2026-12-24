@@ -1,0 +1,42 @@
+{
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "cpu_count": 16,
+    "cuda_available": true,
+    "gpu_name": "Quadro T1000",
+    "gpu_vram_gb": 4.0,
+    "cuda_version": "12.4"
+  },
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "torchvision": "0.21.0+cu124",
+    "ultralytics": "8.4.254",
+    "transformers": "5.27.1",
+    "pillow": "13.0.0",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2"
+  },
+  "models": {
+    "detector_winner": "yolov8s (pretrained YOLOv8s fine-tuned on ROD-Dataset prepared/large, 15 epochs, imgsz=416, AMP)",
+    "detector_weights_path": "output/04_best_model/best.pt",
+    "detector_weights_sha256": "e1d9edb169c25975c2ab378117fcb8fa20bb9e8cea5153bca46f0de854a34ff1",
+    "detector_weights_size_mb": 21.46,
+    "vlm_model_id": "Salesforce/blip-image-captioning-base (FP16 zero-shot)"
+  },
+  "dataset_provenance": {
+    "name": "ROD-Dataset (Obstacle Detection Dataset)",
+    "source": "https://www.kaggle.com/datasets/abtinzandi/obstacle-detection-dataset",
+    "total_original_images": 24326,
+    "polygons_converted_to_bbox": 5138,
+    "cep_eval_manifest": "400 balanced images (200 valid, 200 test)"
+  },
+  "known_limitations": [
+    "Neuro-symbolic coupling: symbolic rules consume fine-tuned YOLOv8s outputs rather than raw pixels.",
+    "BLIP proxy hallucination rate (48%) is inflated because ROD-Dataset only annotates 25 classes.",
+    "Low-light test subgroup is modest (n=20) and shows the largest F1 drop (0.8235 vs 1.0000 clear; BLIP 0.0000).",
+    "Binary hazard evaluation depends on the documented risk-tier ontology; 25-class object detection mAP is reported separately (mAP@50=0.8969).",
+    "System is strictly decision-support with human-in-the-loop review and never triggers autonomous punitive or safety-critical actions."
+  ]
+}

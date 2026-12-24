@@ -1,1 +1,10 @@
-
+# Directly imported packages across Scripts/01_*.py - Scripts/08_*.py
+# For CUDA GPU support, install PyTorch with:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+torch
+ultralytics
+transformers
+pillow
+numpy
+scikit-learn
+matplotlib

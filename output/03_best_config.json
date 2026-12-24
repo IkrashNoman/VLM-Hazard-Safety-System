@@ -1,0 +1,65 @@
+{
+  "gpu_name": "Quadro T1000",
+  "selected_model": "yolov8s",
+  "weights": "yolov8s.pt",
+  "imgsz": 416,
+  "batch": 8,
+  "subset_metrics": {
+    "model": "yolov8s",
+    "weights": "yolov8s.pt",
+    "imgsz": 416,
+    "batch": 8,
+    "params_M": 11.15,
+    "precision": 0.8331,
+    "recall": 0.8343,
+    "f1": 0.8337,
+    "mAP50": 0.8702,
+    "mAP50_95": 0.6658,
+    "inference_ms": 8.28,
+    "train_time_sec": 804.4
+  },
+  "all_results": [
+    {
+      "model": "yolov8n",
+      "weights": "yolov8n.pt",
+      "imgsz": 416,
+      "batch": 8,
+      "params_M": 3.14,
+      "precision": 0.8489,
+      "recall": 0.7931,
+      "f1": 0.82,
+      "mAP50": 0.8585,
+      "mAP50_95": 0.6542,
+      "inference_ms": 3.4,
+      "train_time_sec": 413.2
+    },
+    {
+      "model": "yolo11n",
+      "weights": "yolo11n.pt",
+      "imgsz": 416,
+      "batch": 8,
+      "params_M": 2.61,
+      "precision": 0.8635,
+      "recall": 0.7981,
+      "f1": 0.8295,
+      "mAP50": 0.8586,
+      "mAP50_95": 0.6559,
+      "inference_ms": 3.27,
+      "train_time_sec": 429.2
+    },
+    {
+      "model": "yolov8s",
+      "weights": "yolov8s.pt",
+      "imgsz": 416,
+      "batch": 8,
+      "params_M": 11.15,
+      "precision": 0.8331,
+      "recall": 0.8343,
+      "f1": 0.8337,
+      "mAP50": 0.8702,
+      "mAP50_95": 0.6658,
+      "inference_ms": 8.28,
+      "train_time_sec": 804.4
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+[
+  {
+    "image_id": "IMG_19258",
+    "condition": "low_light",
+    "ground_truth_hazard": "0",
+    "question": "Is there a safety hazard or walkway obstacle?",
+    "brightness": 20.95,
+    "yolo_score": 0.0,
+    "vlm_score": 0.8,
+    "symbolic_score": 0.0,
+    "ensemble_score": 0.3336,
+    "decision": "ABSTAIN_HUMAN_REVIEW",
+    "recommendation": "Insufficient/conflicting evidence in low-light conditions. Do NOT rely on automation; escalate this image for manual human safety inspection.",
+    "vlm_caption": "a black and white photo of a stairway",
+    "vlm_keywords": [
+      "stair"
+    ],
+    "detections": [
+      "Pedestrian crosswalk (0.93)"
+    ],
+    "triggered_rules": [
+      "R5_no_hazard_rule_fired"
+    ],
+    "latency_ms": 1693.6,
+    "annotated_image": "output/09_predictions/IMG_19258_annotated.jpg"
+  },
+  {
+    "image_id": "IMG_19229",
+    "condition": "low_light",
+    "ground_truth_hazard": "1",
+    "question": "Is there a safety hazard or walkway obstacle?",
+    "brightness": 50.73,
+    "yolo_score": 0.9221,
+    "vlm_score": 0.45,
+    "symbolic_score": 0.7,
+    "ensemble_score": 0.9136,
+    "decision": "FLAG_HAZARD_HUMAN_CONFIRM",
+    "recommendation": "Potential public-safety hazard detected (Motorcycle (0.92)). Recommend human verification before any physical intervention or alert.",
+    "vlm_caption": "a motorcycle parked in a garage with a light on",
+    "vlm_keywords": [
+      "motorcycle"
+    ],
+    "detections": [
+      "Motorcycle (0.92)"
+    ],
+    "triggered_rules": [
+      "R2_prominent_medium_object",
+      "R4_low_light_caution"
+    ],
+    "latency_ms": 948.68,
+    "annotated_image": "output/09_predictions/IMG_19229_annotated.jpg"
+  },
+  {
+    "image_id": "IMG_19209",
+    "condition": "cluttered_occluded",
+    "ground_truth_hazard": "0",
+    "question": "Is there a safety hazard or walkway obstacle?",
+    "brightness": 128.19,
+    "yolo_score": 0.0,
+    "vlm_score": 0.0,
+    "symbolic_score": 0.2,
+    "ensemble_score": 0.0757,
+    "decision": "NO_HAZARD_DETECTED",
+    "recommendation": "No prominent safety hazard detected under current evidence. Continue standard monitoring.",
+    "vlm_caption": "a man and woman sitting at a table",
+    "vlm_keywords": [],
+    "detections": [
+      "Person (0.94)",
+      "Person (0.91)",
+      "Person (0.46)",
+      "Person (0.35)",
+      "Person (0.32)",
+      "Person (0.26)"
+    ],
+    "triggered_rules": [
+      "R3_cluttered_scene"
+    ],
+    "latency_ms": 840.42,
+    "annotated_image": "output/09_predictions/IMG_19209_annotated.jpg"
+  },
+  {
+    "image_id": "IMG_19211",
+    "condition": "cluttered_occluded",
+    "ground_truth_hazard": "0",
+    "question": "Is there a safety hazard or walkway obstacle?",
+    "brightness": 122.73,
+    "yolo_score": 0.0,
+    "vlm_score": 0.0,
+    "symbolic_score": 0.2,
+    "ensemble_score": 0.0757,
+    "decision": "NO_HAZARD_DETECTED",
+    "recommendation": "No prominent safety hazard detected under current evidence. Continue standard monitoring.",
+    "vlm_caption": "a man and woman are sitting at a table",
+    "vlm_keywords": [],
+    "detections": [
+      "Person (0.93)",
+      "Person (0.89)",
+      "Person (0.56)",
+      "Person (0.53)",
+      "Person (0.44)",
+      "Person (0.41)",
+      "Person (0.39)",
+      "Person (0.36)",
+      "Person (0.31)",
+      "Person (0.28)"
+    ],
+    "triggered_rules": [
+      "R3_cluttered_scene"
+    ],
+    "latency_ms": 811.04,
+    "annotated_image": "output/09_predictions/IMG_19211_annotated.jpg"
+  },
+  {
+    "image_id": "IMG_19194",
+    "condition": "clear",
+    "ground_truth_hazard": "1",
+    "question": "Is there a safety hazard or walkway obstacle?",
+    "brightness": 142.88,
+    "yolo_score": 0.5154,
+    "vlm_score": 0.45,
+    "symbolic_score": 1.0,
+    "ensemble_score": 0.6856,
+    "decision": "FLAG_HAZARD_HUMAN_CONFIRM",
+    "recommendation": "Potential public-safety hazard detected (Plant Pot (0.52), Dustbin (0.40)). Recommend human verification before any physical intervention or alert.",
+    "vlm_caption": "a green plastic pot with a black base",
+    "vlm_keywords": [
+      "pot"
+    ],
+    "detections": [
+      "Plant Pot (0.52)",
+      "Dustbin (0.40)"
+    ],
+    "triggered_rules": [
+      "R1_high_risk_obstacle",
+      "R2_prominent_medium_object"
+    ],
+    "latency_ms": 803.49,
+    "annotated_image": "output/09_predictions/IMG_19194_annotated.jpg"
+  },
+  {
+    "image_id": "IMG_19226",
+    "condition": "clear",
+    "ground_truth_hazard": "1",
+    "question": "Is there a safety hazard or walkway obstacle?",
+    "brightness": 104.46,
+    "yolo_score": 0.9366,
+    "vlm_score": 0.45,
+    "symbolic_score": 0.55,
+    "ensemble_score": 0.6915,
+    "decision": "FLAG_HAZARD_HUMAN_CONFIRM",
+    "recommendation": "Potential public-safety hazard detected (Motorcycle (0.94)). Recommend human verification before any physical intervention or alert.",
+    "vlm_caption": "a man in a helmet and leather jacket riding a motorcycle on a dirt road",
+    "vlm_keywords": [
+      "motorcycle"
+    ],
+    "detections": [
+      "Motorcycle (0.94)"
+    ],
+    "triggered_rules": [
+      "R2_prominent_medium_object"
+    ],
+    "latency_ms": 1017.28,
+    "annotated_image": "output/09_predictions/IMG_19226_annotated.jpg"
+  }
+]

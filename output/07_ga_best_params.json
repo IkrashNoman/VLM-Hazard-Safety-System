@@ -1,0 +1,26 @@
+{
+  "pop_size": 60,
+  "generations": 50,
+  "fitness_formula": "F1 + 0.15 * Recall - 0.50 * max(0, abstain_rate - 0.20)",
+  "best_fitness": 1.1221,
+  "best_params": {
+    "w_yolo": 0.7586,
+    "w_vlm": 0.3676,
+    "w_symbolic": 0.6862,
+    "yolo_thresh": 0.24,
+    "decision_thresh": 0.3708,
+    "low_light_boost": 0.1713,
+    "abstain_margin": 0.0653
+  },
+  "normalized_weights": {
+    "yolo": 0.4186,
+    "vlm": 0.2028,
+    "symbolic": 0.3786
+  },
+  "valid_metrics": {
+    "precision": 0.9703,
+    "recall": 0.98,
+    "f1": 0.9751,
+    "abstain_rate": 0.02
+  }
+}

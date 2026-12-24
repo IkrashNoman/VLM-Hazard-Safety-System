@@ -1,0 +1,19 @@
+hazard_type,test_count,detected_tp,missed_fn,recall,abstain_count
+Electrical Pole,10,10,0,1.0,0
+Guard rail,9,8,1,0.8889,0
+Bench,8,8,0,1.0,0
+Bike,7,7,0,1.0,0
+Bus,6,6,0,1.0,0
+Electrical Box,6,6,0,1.0,0
+Fire hydrant,6,6,0,1.0,0
+Motorcycle,6,6,0,1.0,0
+Plant Pot,6,6,0,1.0,0
+Traffic Cone,6,6,0,1.0,0
+Truck,5,5,0,1.0,0
+Bicycle Rack,4,4,0,1.0,0
+Car,4,4,0,1.0,0
+Chair,4,4,0,1.0,0
+Manhole,4,4,0,1.0,0
+Stairs,4,4,0,1.0,0
+Dustbin,3,3,0,1.0,0
+Traffic Barrel,2,2,0,1.0,0

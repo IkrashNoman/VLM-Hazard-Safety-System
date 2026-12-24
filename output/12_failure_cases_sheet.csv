@@ -1,0 +1,4 @@
+image_id,error_type,likely_cause,condition,brightness,primary_hazard_type,yolo_score,vlm_score,symbolic_score,ensemble_score,abstained,vlm_caption,triggered_rules
+IMG_19384,false_negative,low_light_degradation,low_light,83.91,Guard rail,0.0,0.45,0.0,0.0913,0,a car driving down a road with a shadow on the road,R5_no_hazard_rule_fired
+IMG_19386,false_positive,low_light_degradation,low_light,84.9,none,0.3684,0.45,0.9,0.7575,0,a car driving down a road with a shadow on the ground,R2_prominent_medium_object|R3_cluttered_scene|R4_low_light_caution
+IMG_20329,false_positive,low_light_degradation,low_light,55.16,none,0.6782,0.45,0.7,0.8115,0,a bus drives through the rain,R2_prominent_medium_object|R4_low_light_caution

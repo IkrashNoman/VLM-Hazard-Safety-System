@@ -1,0 +1,4 @@
+condition,count,yolo_f1,vlm_f1,symbolic_f1,ensemble_f1,ensemble_recall,ensemble_abstain_rate
+clear,159,1.0,0.5299,1.0,1.0,1.0,0.0
+cluttered_occluded,21,1.0,0.4,1.0,1.0,1.0,0.0
+low_light,20,0.8235,0.0,0.8235,0.8235,0.875,0.05

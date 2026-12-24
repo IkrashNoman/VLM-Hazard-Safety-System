@@ -1,0 +1,21 @@
+{
+  "model_id": "Salesforce/blip-image-captioning-base",
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "valid": {
+    "count": 200,
+    "precision": 0.9706,
+    "recall": 0.33,
+    "f1": 0.4925,
+    "hallucination_rate": 0.5,
+    "avg_latency_ms": 780.87
+  },
+  "test": {
+    "count": 200,
+    "precision": 0.9167,
+    "recall": 0.33,
+    "f1": 0.4853,
+    "hallucination_rate": 0.48,
+    "avg_latency_ms": 774.96
+  }
+}

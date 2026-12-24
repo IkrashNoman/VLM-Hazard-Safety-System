@@ -1,0 +1,4 @@
+model,weights,imgsz,batch,params_M,precision,recall,f1,mAP50,mAP50_95,inference_ms,train_time_sec
+yolov8n,yolov8n.pt,416,8,3.14,0.8489,0.7931,0.82,0.8585,0.6542,3.4,413.2
+yolo11n,yolo11n.pt,416,8,2.61,0.8635,0.7981,0.8295,0.8586,0.6559,3.27,429.2
+yolov8s,yolov8s.pt,416,8,11.15,0.8331,0.8343,0.8337,0.8702,0.6658,8.28,804.4

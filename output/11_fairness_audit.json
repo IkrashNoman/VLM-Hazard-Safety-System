@@ -1,0 +1,179 @@
+{
+  "condition_metrics": {
+    "clear": {
+      "count": 159,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "abstain_count": 0
+    },
+    "cluttered_occluded": {
+      "count": 21,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positives": 0,
+      "false_negatives": 0,
+      "abstain_count": 0
+    },
+    "low_light": {
+      "count": 20,
+      "precision": 0.7778,
+      "recall": 0.875,
+      "f1": 0.8235,
+      "false_positives": 2,
+      "false_negatives": 1,
+      "abstain_count": 1
+    }
+  },
+  "f1_parity_gap_max_minus_min": 0.1765,
+  "note": "Largest disparity is low_light (n=20) vs clear/cluttered_occluded; low_light triggers automatic caution boost + abstention review.",
+  "hazard_type_breakdown": [
+    {
+      "hazard_type": "Electrical Pole",
+      "test_count": 10,
+      "detected_tp": 10,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Guard rail",
+      "test_count": 9,
+      "detected_tp": 8,
+      "missed_fn": 1,
+      "recall": 0.8889,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Bench",
+      "test_count": 8,
+      "detected_tp": 8,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Bike",
+      "test_count": 7,
+      "detected_tp": 7,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Bus",
+      "test_count": 6,
+      "detected_tp": 6,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Electrical Box",
+      "test_count": 6,
+      "detected_tp": 6,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Fire hydrant",
+      "test_count": 6,
+      "detected_tp": 6,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Motorcycle",
+      "test_count": 6,
+      "detected_tp": 6,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Plant Pot",
+      "test_count": 6,
+      "detected_tp": 6,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Traffic Cone",
+      "test_count": 6,
+      "detected_tp": 6,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Truck",
+      "test_count": 5,
+      "detected_tp": 5,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Bicycle Rack",
+      "test_count": 4,
+      "detected_tp": 4,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Car",
+      "test_count": 4,
+      "detected_tp": 4,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Chair",
+      "test_count": 4,
+      "detected_tp": 4,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Manhole",
+      "test_count": 4,
+      "detected_tp": 4,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Stairs",
+      "test_count": 4,
+      "detected_tp": 4,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Dustbin",
+      "test_count": 3,
+      "detected_tp": 3,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    },
+    {
+      "hazard_type": "Traffic Barrel",
+      "test_count": 2,
+      "detected_tp": 2,
+      "missed_fn": 0,
+      "recall": 1.0,
+      "abstain_count": 0
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "total_images_full": 24326,
+  "total_bbox_kept": 35057,
+  "total_polygon_converted": 5138,
+  "subset_counts": {
+    "train": 2500,
+    "valid": 500,
+    "test": 500
+  },
+  "large_counts": {
+    "train": 6000,
+    "valid": 1000,
+    "test": 1000
+  },
+  "cep_manifest_total": 400,
+  "cep_manifest_valid_balance": {
+    "hazard_1": 100,
+    "hazard_0": 100
+  },
+  "cep_manifest_test_balance": {
+    "hazard_1": 100,
+    "hazard_0": 100
+  },
+  "cep_manifest_conditions": {
+    "valid_clear": 155,
+    "valid_low_light": 18,
+    "valid_cluttered_occluded": 27,
+    "test_clear": 159,
+    "test_low_light": 20,
+    "test_cluttered_occluded": 21
+  },
+  "clean_classes": [
+    "Bike",
+    "Building",
+    "Car",
+    "Person",
+    "Stairs",
+    "Traffic sign",
+    "Electrical Pole",
+    "Road",
+    "Motorcycle",
+    "Dustbin",
+    "Dog",
+    "Manhole",
+    "Tree",
+    "Guard rail",
+    "Pedestrian crosswalk",
+    "Truck",
+    "Bus",
+    "Bench",
+    "Traffic Cone",
+    "Fire hydrant",
+    "Traffic Barrel",
+    "Plant Pot",
+    "Electrical Box",
+    "Chair",
+    "Bicycle Rack"
+  ]
+}

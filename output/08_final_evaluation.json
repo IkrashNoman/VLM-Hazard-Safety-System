@@ -1,0 +1,147 @@
+{
+  "test_set_size": 200,
+  "ga_normalized_weights": {
+    "yolo": 0.4186,
+    "vlm": 0.2028,
+    "symbolic": 0.3786
+  },
+  "ga_best_params": {
+    "w_yolo": 0.7586,
+    "w_vlm": 0.3676,
+    "w_symbolic": 0.6862,
+    "yolo_thresh": 0.24,
+    "decision_thresh": 0.3708,
+    "low_light_boost": 0.1713,
+    "abstain_margin": 0.0653
+  },
+  "comparison": [
+    {
+      "system": "Symbolic Rules",
+      "n": 200,
+      "accuracy": 0.985,
+      "precision": 0.9802,
+      "recall": 0.99,
+      "f1": 0.9851,
+      "abstain_rate": 0.0,
+      "hallucination_rate": 0.0,
+      "avg_latency_ms": 0.0
+    },
+    {
+      "system": "Pretrained VLM (BLIP)",
+      "n": 200,
+      "accuracy": 0.65,
+      "precision": 0.9167,
+      "recall": 0.33,
+      "f1": 0.4853,
+      "abstain_rate": 0.0,
+      "hallucination_rate": 0.48,
+      "avg_latency_ms": 774.96
+    },
+    {
+      "system": "Neural Detector (YOLO, t=0.35)",
+      "n": 200,
+      "accuracy": 0.985,
+      "precision": 0.9802,
+      "recall": 0.99,
+      "f1": 0.9851,
+      "abstain_rate": 0.0,
+      "hallucination_rate": 0.0,
+      "avg_latency_ms": 14.34
+    },
+    {
+      "system": "GA-Tuned YOLO (t=0.24)",
+      "n": 200,
+      "accuracy": 0.975,
+      "precision": 0.9612,
+      "recall": 0.99,
+      "f1": 0.9754,
+      "abstain_rate": 0.0,
+      "hallucination_rate": 0.0,
+      "avg_latency_ms": 14.34
+    },
+    {
+      "system": "Hybrid Ensemble (all test)",
+      "n": 200,
+      "accuracy": 0.985,
+      "precision": 0.9802,
+      "recall": 0.99,
+      "f1": 0.9851,
+      "abstain_rate": 0.005,
+      "hallucination_rate": 0.48,
+      "avg_latency_ms": 789.3
+    },
+    {
+      "system": "Hybrid Ensemble (non-abstained)",
+      "n": 199,
+      "accuracy": 0.9849,
+      "precision": 0.9802,
+      "recall": 0.99,
+      "f1": 0.9851,
+      "abstain_rate": 0.005,
+      "hallucination_rate": 0.48,
+      "avg_latency_ms": 789.3
+    }
+  ],
+  "fairness_by_condition": [
+    {
+      "condition": "clear",
+      "count": 159,
+      "yolo_f1": 1.0,
+      "vlm_f1": 0.5299,
+      "symbolic_f1": 1.0,
+      "ensemble_f1": 1.0,
+      "ensemble_recall": 1.0,
+      "ensemble_abstain_rate": 0.0
+    },
+    {
+      "condition": "cluttered_occluded",
+      "count": 21,
+      "yolo_f1": 1.0,
+      "vlm_f1": 0.4,
+      "symbolic_f1": 1.0,
+      "ensemble_f1": 1.0,
+      "ensemble_recall": 1.0,
+      "ensemble_abstain_rate": 0.0
+    },
+    {
+      "condition": "low_light",
+      "count": 20,
+      "yolo_f1": 0.8235,
+      "vlm_f1": 0.0,
+      "symbolic_f1": 0.8235,
+      "ensemble_f1": 0.8235,
+      "ensemble_recall": 0.875,
+      "ensemble_abstain_rate": 0.05
+    }
+  ],
+  "failure_count": 3,
+  "failure_cases_sample": [
+    {
+      "image_id": "IMG_19384",
+      "error_type": "false_negative",
+      "condition": "low_light",
+      "primary_hazard_type": "Guard rail",
+      "ensemble_score": 0.0913,
+      "abstained": false,
+      "vlm_caption": "a car driving down a road with a shadow on the road"
+    },
+    {
+      "image_id": "IMG_19386",
+      "error_type": "false_positive",
+      "condition": "low_light",
+      "primary_hazard_type": "none",
+      "ensemble_score": 0.7575,
+      "abstained": false,
+      "vlm_caption": "a car driving down a road with a shadow on the ground"
+    },
+    {
+      "image_id": "IMG_20329",
+      "error_type": "false_positive",
+      "condition": "low_light",
+      "primary_hazard_type": "none",
+      "ensemble_score": 0.8115,
+      "abstained": false,
+      "vlm_caption": "a bus drives through the rain"
+    }
+  ]
+}

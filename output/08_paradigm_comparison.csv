@@ -1,0 +1,7 @@
+system,n,accuracy,precision,recall,f1,abstain_rate,hallucination_rate,avg_latency_ms
+Symbolic Rules,200,0.985,0.9802,0.99,0.9851,0.0,0.0,0.0
+Pretrained VLM (BLIP),200,0.65,0.9167,0.33,0.4853,0.0,0.48,774.96
+"Neural Detector (YOLO, t=0.35)",200,0.985,0.9802,0.99,0.9851,0.0,0.0,14.34
+GA-Tuned YOLO (t=0.24),200,0.975,0.9612,0.99,0.9754,0.0,0.0,14.34
+Hybrid Ensemble (all test),200,0.985,0.9802,0.99,0.9851,0.005,0.48,789.3
+Hybrid Ensemble (non-abstained),199,0.9849,0.9802,0.99,0.9851,0.005,0.48,789.3

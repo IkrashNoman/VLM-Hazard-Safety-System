@@ -1,0 +1,401 @@
+image_id,split,condition,hazard_present,vlm_caption,vlm_hazard_score,vlm_pred,vlm_keywords,vlm_hallucination_flag,vlm_unsupported_classes,vlm_latency_ms
+IMG_23281,valid,clear,1,a green plastic basket with a blue handle,0.0,0,,0,,1117.9
+IMG_23460,valid,clear,1,a street in the city,0.0,0,,1,Road|Tree,691.86
+IMG_22441,valid,clear,1,a manhole on the ground with a drain,0.96,1,drain|hole|manhole,1,Person,771.89
+IMG_22524,valid,clear,1,a fire hydrant sitting on the side of a road,0.8,1,hydrant,1,Road,823.29
+IMG_23382,valid,clear,1,a white car parked on the side of a road,0.45,0,car,1,Road,788.59
+IMG_21324,valid,low_light,1,a bench in the middle of a brick sidewalk,0.45,0,bench,1,Road,773.9
+IMG_22597,valid,clear,1,a concrete box with rust on it,0.0,0,,0,,722.65
+IMG_21733,valid,clear,1,a bike parked in front of a building,0.45,0,bike,1,Building,739.53
+IMG_22589,valid,clear,1,a black trash can with graffiti written on it,0.8,1,trash,1,Dustbin,755.98
+IMG_22514,valid,clear,1,a small pot with a plant in it,0.45,0,pot,0,,747.65
+IMG_22600,valid,clear,1,a pot of plants on a window sie,0.45,0,pot,0,,759.08
+IMG_22560,valid,clear,1,a snake plant on a balcony,0.0,0,,0,,686.17
+IMG_24176,valid,clear,1,two trash cans sitting on the floor,0.8,1,trash,0,,713.22
+IMG_23038,valid,low_light,1,a brown couch sitting in a living room,0.0,0,,0,,735.99
+IMG_23797,valid,cluttered_occluded,1,a brick building with a tree in front,0.0,0,,0,,734.36
+IMG_22623,valid,clear,1,a metal gate with a black handle,0.0,0,,0,,716.06
+IMG_22536,valid,clear,1,a red fire hydrant sitting on the ground,0.8,1,hydrant,0,,759.74
+IMG_22210,valid,clear,1,a chair in the kitchen,0.45,0,chair,0,,676.05
+IMG_21326,valid,low_light,1,a bench in the middle of a city,0.45,0,bench,0,,738.26
+IMG_22835,valid,cluttered_occluded,1,a green bus parked on the side of a road,0.45,0,bus,1,Road,809.4
+IMG_21322,valid,low_light,1,a bench in the middle of a park at night,0.45,0,bench,0,,825.55
+IMG_24035,valid,clear,1,a set of stairs with black and white steps,0.88,1,stair|steps,0,,789.91
+IMG_23792,valid,cluttered_occluded,1,a group of people walking down the street,0.0,0,,1,Road,766.16
+IMG_22668,valid,clear,1,a row of metal pipes on the sidewalk,0.0,0,,1,Road,766.44
+IMG_23795,valid,cluttered_occluded,1,a man riding a motorcycle down a street,0.45,0,motorcycle,1,Person,762.69
+IMG_22937,valid,clear,1,a white truck parked in a parking,0.45,0,truck,0,,758.75
+IMG_23692,valid,clear,1,a street with a traffic cone on the side of it,0.8,1,cone,1,Road|Tree,867.59
+IMG_23784,valid,cluttered_occluded,1,a man in a black jacket and tan pants is dancing in front of a brick building,0.0,0,,0,,1031.55
+IMG_22481,valid,clear,1,a traffic cone on the side of a road,0.8,1,cone,1,Road|Traffic Cone,807.36
+IMG_22006,valid,clear,1,the suzuki motorcycle is shown in yellow and black,0.45,0,motorcycle,1,Motorcycle,811.15
+IMG_22582,valid,clear,1,a grey trash can sitting on the grass,0.8,1,trash,1,Dustbin,759.33
+IMG_21607,valid,clear,1,a manhole in the road,0.88,1,hole|manhole,1,Person|Road,698.2
+IMG_23136,valid,cluttered_occluded,1,a bus parked in a parking next to a building,0.45,0,bus,1,Building,801.35
+IMG_22120,valid,clear,1,a white car with a black bumper,0.45,0,car,0,,755.21
+IMG_24046,valid,clear,1,a man walking up some steps in a building,0.8,1,steps,1,Building|Person,937.17
+IMG_22580,valid,clear,1,a gas furnace sits on a wooden block in a yard,0.0,0,,0,,855.72
+IMG_23462,valid,clear,1,a red and black bike,0.45,0,bike,0,,674.11
+IMG_22494,valid,clear,1,a black metal pole on the sidewalk,0.8,1,pole,1,Electrical Pole|Road,720.91
+IMG_23434,valid,clear,1,a street with a lot of vacant land,0.0,0,,1,Road|Tree,737.4
+IMG_23320,valid,clear,1,three tin tin tin tin tin tin tin tin tin tin tin tin tin tin tin tin tin tin tin tin,0.0,0,,0,,1055.08
+IMG_22552,valid,clear,1,a metal fence with a rusted metal rail,0.45,0,fence,0,,764.82
+IMG_22648,valid,clear,1,a shovel laying on the ground,0.0,0,,0,,693.93
+IMG_24018,valid,clear,1,a stack of concrete blocks,0.0,0,,0,,668.48
+IMG_20936,valid,clear,1,a red and black motorcycle,0.45,0,motorcycle,0,,673.86
+IMG_22475,valid,clear,1,a concrete pool with a metal railing and a concrete wall behind it,0.45,0,railing,1,Building|Guard rail,854.5
+IMG_22518,valid,clear,1,a red fire hydra with blue and yellow paint,0.0,0,,0,,849.98
+IMG_20927,valid,clear,1,a black motorcycle is parked on a white surface,0.45,0,motorcycle,0,,865.14
+IMG_22483,valid,clear,1,two traffic cones on the sidewalk,0.8,1,cone,1,Road|Traffic Cone,706.08
+IMG_22601,valid,cluttered_occluded,1,a pot with a plant in it on a wooden table,0.45,0,pot,0,,809.32
+IMG_22507,valid,clear,1,a small plant in a white pot on a tiled floor,0.45,0,pot,0,,813.58
+IMG_22011,valid,clear,1,a white and blue motorcycle,0.45,0,motorcycle,1,Motorcycle,674.2
+IMG_22531,valid,clear,1,a fire hydrant on the sidewalk,0.8,1,hydrant,1,Road,721.12
+IMG_22993,valid,clear,1,an old truck parked in front of a building,0.45,0,truck,1,Building,775.32
+IMG_22522,valid,clear,1,a fire hydrant sitting on the side of a sidewalk,0.8,1,hydrant,1,Road,822.1
+IMG_24057,valid,clear,1,a brick walkway with a brick wall and steps,0.8,1,steps,1,Building,760.81
+IMG_22986,valid,clear,1,a truck is parked in a garage,0.45,0,truck,1,Building,739.23
+IMG_23786,valid,cluttered_occluded,1,a row of motorcycles parked in front of a building,0.45,0,motorcycle,0,,803.09
+IMG_22669,valid,clear,1,a row of metal springs on a brick sidewalk,0.0,0,,1,Road,770.97
+IMG_21931,valid,clear,1,ask the car before buying,0.45,0,car,0,,687.38
+IMG_23580,valid,low_light,1,a road with a white fence and trees,0.45,0,fence,1,Road|Tree,751.66
+IMG_22490,valid,clear,1,a traffic cone on the sidewalk,0.8,1,cone,1,Road|Traffic Cone,698.6
+IMG_23453,valid,clear,1,a street sign in the middle of a city,0.0,0,,1,Road|Traffic sign|Tree,765.47
+IMG_21329,valid,low_light,1,a bench in the middle of a park at night,0.45,0,bench,0,,787.66
+IMG_22672,valid,clear,1,a bike with a handle and a handlebar,0.45,0,bike,1,Bike,772.52
+IMG_23672,valid,clear,1,a traffic cone sits on the side of a road,0.8,1,cone,1,Road,808.29
+IMG_22681,valid,clear,1,a telephone pole with a sign attached to it,0.8,1,pole,1,Traffic sign,783.34
+IMG_23468,valid,clear,1,the intersection of a street in the city,0.0,0,,1,Road|Tree,746.51
+IMG_21591,valid,clear,1,a manhole with a hole in it,0.88,1,hole|manhole,1,Person,742.1
+IMG_22613,valid,clear,1,a person standing next to a cone on the sidewalk,0.8,1,cone,1,Person|Road,791.36
+IMG_24181,valid,clear,1,"a yellow trash can icon, cartoon, cartoon, cartoon png",0.8,1,car|trash,1,Car,868.49
+IMG_23669,valid,clear,1,a traffic cone on the side of a road,0.8,1,cone,1,Road,787.97
+IMG_22534,valid,clear,1,a fire hydrant on the sidewalk,0.8,1,hydrant,1,Road,720.0
+IMG_23151,valid,cluttered_occluded,1,a bus is parked in a parking with people walking around,0.45,0,bus,1,Person,900.33
+IMG_22503,valid,clear,1,a metal chair with a seat and back rest,0.45,0,chair,1,Bench|Chair,788.65
+IMG_22515,valid,clear,1,a fire hydrant in the grass next to a tree,0.8,1,hydrant,1,Tree,808.17
+IMG_22501,valid,clear,1,a pair of metal chairs on the sidewalk,0.45,0,chair,1,Chair|Road,747.52
+IMG_23342,valid,clear,1,a black trash can with a mesh lid,0.8,1,trash,0,,747.25
+IMG_20832,valid,clear,1,a pot of bamboo plant on a table,0.45,0,pot,0,,748.26
+IMG_23767,valid,cluttered_occluded,1,a motorcycle parked on the side of a road,0.45,0,motorcycle,0,,789.1
+IMG_22629,valid,clear,1,a grey box with two holes on the side,0.8,1,hole,0,,768.02
+IMG_22963,valid,low_light,1,a truck is parked on the side of the road,0.45,0,truck,1,Road,789.67
+IMG_22508,valid,clear,1,a small plant in a white pot on a tiled floor,0.45,0,pot,0,,806.42
+IMG_21311,valid,low_light,1,a bench in the park,0.45,0,bench,0,,676.33
+IMG_22417,valid,cluttered_occluded,1,a set of stairs with metal railings,0.8,1,railing|stair,1,Guard rail,748.54
+IMG_22622,valid,clear,1,an escalator with a metal railing,0.45,0,railing,1,Guard rail,742.88
+IMG_20929,valid,clear,1,a white motorcycle is parked in a studio,0.45,0,motorcycle,0,,762.85
+IMG_21934,valid,clear,1,a car parked on the side of a road,0.45,0,car,1,Road,779.55
+IMG_23968,valid,clear,1,a red and yellow traffic cone sitting on top of a pile of garbage,0.88,1,cone|garbage,1,Dustbin,898.3
+IMG_23687,valid,clear,1,a traffic cone sits on the ground in front of a building,0.8,1,cone,1,Building,849.43
+IMG_22976,valid,clear,1,a white truck parked in a dirt lot,0.45,0,truck,0,,742.99
+IMG_20921,valid,clear,1,a red motorcycle is parked on a white surface,0.45,0,motorcycle,0,,775.4
+IMG_22696,valid,clear,1,a manhole with a manhole in the middle of it,0.88,1,hole|manhole,1,Person,843.35
+IMG_22553,valid,clear,1,a metal fence with a metal post on it,0.45,0,fence,1,Electrical Pole,768.77
+IMG_22602,valid,clear,1,a snake plant in a pot on a wooden shelf,0.45,0,pot,0,,803.5
+IMG_23577,valid,clear,1,a long metal bench sitting on the side of a road,0.45,0,bench,1,Bench|Road,840.71
+IMG_22631,valid,clear,1,a large gray plastic trash bin with two holes,0.88,1,hole|trash,0,,770.89
+IMG_23123,valid,cluttered_occluded,1,bus service in dubai,0.45,0,bus,0,,648.34
+IMG_22842,valid,cluttered_occluded,1,a bus is parked on the side of the road,0.45,0,bus,1,Road,825.0
+IMG_23467,valid,clear,1,the intersection of a street in the city,0.0,0,,1,Road|Tree,760.62
+IMG_22471,valid,clear,1,a traffic cone on the side of a road,0.8,1,cone,1,Road,901.02
+IMG_23240,valid,clear,0,a small dog sitting on a white surface,0.0,0,,0,,792.47
+IMG_23847,valid,clear,0,a man sits on the ground in front of a colorful wall,0.0,0,,1,Building,870.56
+IMG_24295,valid,clear,0,a pug dog with its tongue out,0.0,0,,0,,877.1
+IMG_21011,valid,clear,0,a street with a yellow light on it,0.0,0,,1,Road|Tree,795.75
+IMG_24270,valid,clear,0,two women walking down the street in winter,0.0,0,,1,Road|Tree,776.6
+IMG_22883,valid,clear,0,a red and white sign with the number 100,0.0,0,,0,,763.24
+IMG_21693,valid,clear,0,a large tree in a grassy field,0.0,0,,0,,713.12
+IMG_24312,valid,clear,0,a small dog with its tongue out,0.0,0,,0,,738.21
+IMG_23801,valid,cluttered_occluded,0,a street with a sign and a building in the background,0.0,0,,0,,807.28
+IMG_23262,valid,clear,0,a dog jumping up in the air,0.0,0,,0,,716.28
+IMG_21264,valid,clear,0,a street with a white line on it,0.0,0,,1,Tree,757.9
+IMG_24161,valid,clear,0,a woman walking down the street in a white dress and yellow shoes,0.0,0,,1,Road|Tree,863.6
+IMG_22894,valid,clear,0,a street sign in the middle of a park,0.0,0,,1,Road|Tree,762.32
+IMG_23096,valid,clear,0,a small dog sitting down on a white surface,0.0,0,,0,,760.33
+IMG_23802,valid,cluttered_occluded,0,a street with a sign and a building in the background,0.0,0,,0,,814.73
+IMG_21761,valid,clear,0,a small tree with green leaves on a white background,0.0,0,,0,,813.2
+IMG_21254,valid,clear,0,a street with a white line on it,0.0,0,,1,Tree,737.15
+IMG_21041,valid,clear,0,a white crosswalk on a gray background,0.0,0,,0,,739.43
+IMG_21483,valid,low_light,0,a black and white image of a stairway,0.8,1,stair,1,Stairs,735.78
+IMG_23970,valid,clear,0,a pug dog sitting down with its tongue out,0.0,0,,0,,797.53
+IMG_23236,valid,clear,0,a woman in a yellow shirt and beige pants,0.0,0,,0,,769.65
+IMG_22361,valid,low_light,0,a street sign with a lot of stars in the sky,0.0,0,,1,Road|Tree,814.07
+IMG_22327,valid,low_light,0,a street sign with rain falling down the side of it,0.0,0,,1,Road|Tree,802.49
+IMG_23489,valid,clear,0,a pink building with many windows and bales,0.0,0,,1,Person,759.2
+IMG_23091,valid,clear,0,a beagle puppy dog standing on a white background,0.0,0,,0,,797.02
+IMG_23104,valid,clear,0,a small dog sitting on top of a white surface,0.0,0,,0,,784.91
+IMG_23874,valid,clear,0,a man sitting on top of a mountain looking out over the valley,0.0,0,,0,,886.18
+IMG_21471,valid,low_light,0,a street with cars and buildings in the snow,0.45,0,car,1,Building|Car|Road|Tree,757.16
+IMG_23528,valid,clear,0,a house with a car parked in front of it,0.45,0,car,1,Car,778.91
+IMG_21304,valid,clear,0,a car driving down a road with a sign,0.45,0,car,1,Car|Traffic sign,775.86
+IMG_21635,valid,clear,0,a large tree in a green field,0.0,0,,0,,715.57
+IMG_20964,valid,clear,0,a small tree in a garden,0.0,0,,0,,696.66
+IMG_23110,valid,cluttered_occluded,0,a group of people sitting around a table with laptops,0.0,0,,0,,826.41
+IMG_21262,valid,low_light,0,a car driving down a road with a shadow on the road,0.45,0,car,1,Car,818.58
+IMG_21102,valid,clear,0,a black and white photo of a person walking across a street,0.0,0,,1,Person|Road|Tree,822.19
+IMG_23598,valid,cluttered_occluded,0,a bunch of different cars in a grid,0.45,0,car,0,,735.52
+IMG_22889,valid,clear,0,a yellow and red 100 sign with the number 100,0.0,0,,0,,779.82
+IMG_21740,valid,clear,0,a man walking through an orchard,0.0,0,,1,Person,691.1
+IMG_23511,valid,clear,0,a house with a car parked in front of it,0.45,0,car,1,Car,787.4
+IMG_21288,valid,clear,0,a person riding a bike down a street,0.45,0,bike,1,Bike|Person|Tree,742.75
+IMG_21240,valid,clear,0,a person riding a bike down a street,0.45,0,bike,1,Bike|Person|Tree,735.99
+IMG_23523,valid,clear,0,the building where the hotel is located,0.0,0,,0,,718.69
+IMG_21617,valid,clear,0,a black and white photo of a zebra crossing,0.0,0,,0,,767.86
+IMG_22903,valid,clear,0,a blue sign with chinese writing and a white border,0.0,0,,0,,782.55
+IMG_23810,valid,cluttered_occluded,0,a white building with green shutters and shutters,0.0,0,,0,,820.03
+IMG_23693,valid,clear,0,a woman pushing a shopping cart,0.45,0,car,1,Building|Car,763.14
+IMG_24311,valid,cluttered_occluded,0,a woman sitting on a stool with her dog,0.0,0,,1,Chair,753.2
+IMG_21286,valid,low_light,0,a car driving down a street with a red light,0.45,0,car,1,Car|Tree,790.75
+IMG_22753,valid,low_light,0,no parking sign in the park,0.0,0,,0,,701.07
+IMG_23908,valid,clear,0,a woman with long hair and a sweater,0.0,0,,0,,744.21
+IMG_23806,valid,cluttered_occluded,0,a man walking down a street with a stop sign,0.0,0,,0,,790.83
+IMG_21468,valid,clear,0,a tree with fruit growing on it,0.0,0,,0,,733.75
+IMG_21488,valid,clear,0,a small tree in front of a house,0.0,0,,1,Building,728.52
+IMG_21663,valid,clear,0,a large tree in the middle of a field,0.0,0,,0,,785.13
+IMG_21242,valid,clear,0,a street with a yellow line painted on it,0.0,0,,1,Tree,1017.01
+IMG_23952,valid,clear,0,the building at the corner of the street,0.0,0,,1,Road|Tree,783.72
+IMG_23495,valid,clear,0,the building where the apartment is located,0.0,0,,0,,779.61
+IMG_23260,valid,cluttered_occluded,0,children running in the park,0.0,0,,0,,752.28
+IMG_24004,valid,clear,0,a black and white dog sitting on a brown background,0.0,0,,0,,869.84
+IMG_23809,valid,cluttered_occluded,0,a building with green shutters and a sign on the front,0.0,0,,0,,868.07
+IMG_20891,valid,cluttered_occluded,0,a man and woman are sitting on a bench,0.45,0,bench,1,Bench,777.92
+IMG_23741,valid,clear,0,a dog standing on a white surface,0.0,0,,0,,755.93
+IMG_23494,valid,clear,0,a green building with white windows and a balcony,0.0,0,,0,,796.49
+IMG_22760,valid,low_light,0,two cars parked in front of a tree,0.45,0,car,1,Car|Tree,781.35
+IMG_23509,valid,clear,0,the building where the apartment is located,0.0,0,,0,,749.56
+IMG_22913,valid,clear,0,a stop sign with the word stop in the middle,0.0,0,,0,,816.79
+IMG_21007,valid,clear,0,a black and white photo of a zebra crossing a road,0.0,0,,1,Road,852.44
+IMG_23080,valid,clear,0,a dog with its tongue out,0.0,0,,0,,715.36
+IMG_22886,valid,clear,0,a red and white sign with the number 100,0.0,0,,0,,790.89
+IMG_23896,valid,clear,0,a man in a yellow shirt and gloves holding a soccer ball,0.0,0,,0,,865.04
+IMG_23781,valid,clear,0,a street with a brick wall and a brick wall,0.0,0,,1,Building|Tree,811.74
+IMG_23071,valid,clear,0,a blue and white sign with an arrow pointing up,0.0,0,,0,,833.27
+IMG_21084,valid,clear,0,a crosswalk on a road with white lines,0.0,0,,1,Road,802.51
+IMG_23518,valid,clear,0,the building where the apartment is located,0.0,0,,0,,729.77
+IMG_22365,valid,clear,0,a little girl is pushing a shopping cart in a supermarket,0.45,0,car,1,Building|Car,826.66
+IMG_23764,valid,cluttered_occluded,0,a group of people walking down a street,0.0,0,,1,Road,777.72
+IMG_22565,valid,clear,0,a plant on the balcony,0.0,0,,0,,690.56
+IMG_21491,valid,clear,0,mango tree,0.0,0,,1,Person,613.43
+IMG_21744,valid,clear,0,a man is seen walking across a pedestrian crossing,0.0,0,,1,Person,799.88
+IMG_23419,valid,clear,0,a dog is looking up at a toy,0.0,0,,0,,788.06
+IMG_21659,valid,low_light,0,a forest with lots of trees and a dirt road,0.0,0,,1,Road,820.36
+IMG_23093,valid,clear,0,a puppy sitting on a blue background,0.0,0,,0,,734.01
+IMG_23748,valid,clear,0,a brown and white dog sitting down with its tongue out,0.0,0,,0,,844.45
+IMG_21441,valid,clear,0,a black and white photo of a person walking down a street,0.0,0,,1,Person|Road|Tree,869.62
+IMG_22899,valid,clear,0,a stop sign on the side of a road,0.0,0,,1,Road,786.12
+IMG_22911,valid,clear,0,a yellow sign with the words stop before turning,0.0,0,,0,,804.99
+IMG_23477,valid,clear,0,the building where the apartment is located,0.0,0,,0,,743.93
+IMG_24213,valid,cluttered_occluded,0,a street with cars and buildings on it,0.45,0,car,1,Building|Car|Road|Tree,761.01
+IMG_23860,valid,clear,0,a man standing in a field with his arms crossed,0.0,0,,0,,828.94
+IMG_23493,valid,clear,0,a house with a small tree in front of it,0.0,0,,1,Tree,824.32
+IMG_21073,valid,clear,0,people walking across a street with umbrellas,0.0,0,,1,Person|Road|Tree,777.85
+IMG_23769,valid,cluttered_occluded,0,a brick wall with trees in the background,0.0,0,,0,,828.38
+IMG_23965,valid,clear,0,a puppy is sitting next to a bowl,0.0,0,,0,,758.84
+IMG_23486,valid,clear,0,the building where the apartment is located,0.0,0,,0,,734.86
+IMG_21657,valid,clear,0,a yellow and white striped pedestrian crossing on a street,0.0,0,,1,Person|Road|Tree,821.43
+IMG_23497,valid,clear,0,a white house with a large window and a balcony,0.0,0,,0,,799.39
+IMG_22895,valid,low_light,0,a stop sign with the word stop in white,0.0,0,,0,,770.1
+IMG_23783,valid,cluttered_occluded,0,a group of people walking down a street,0.0,0,,1,Tree,759.23
+IMG_21181,valid,clear,0,a large tree in a field with a blue sky,0.0,0,,0,,801.0
+IMG_21752,valid,clear,0,a large tree in a field,0.0,0,,0,,716.88
+IMG_20046,test,clear,1,a green box with a red and white logo on it,0.0,0,,0,,856.09
+IMG_20536,test,clear,1,a traffic cone on a road,0.8,1,cone,1,Road,760.17
+IMG_19861,test,clear,1,a bench in the snow,0.45,0,bench,0,,707.85
+IMG_19957,test,clear,1,a small plant with a white and black pot,0.45,0,pot,0,,792.42
+IMG_20636,test,clear,1,a truck is seen in the middle of a flooded street,0.45,0,truck,1,Road|Tree,860.82
+IMG_19726,test,clear,1,hero hero vxr 2019,0.0,0,,0,,712.81
+IMG_19404,test,low_light,1,a bench in the middle of a park at night,0.45,0,bench,0,,820.86
+IMG_20030,test,clear,1,a black trash can on the sidewalk,0.8,1,trash,1,Dustbin|Road,742.42
+IMG_20627,test,clear,1,a yellow fire hydrant on the sidewalk,0.8,1,hydrant,1,Road,782.63
+IMG_19234,test,clear,1,a red motorcycle parked on the side of a road,0.45,0,motorcycle,1,Road,829.4
+IMG_20519,test,clear,1,a white car parked in a parking lot,0.45,0,car,0,,758.81
+IMG_20596,test,cluttered_occluded,1,a man walking down the street with his feet on a motorcycle,0.45,0,motorcycle,1,Tree,851.58
+IMG_20027,test,clear,1,two metal brackets on the ground,0.0,0,,0,,726.28
+IMG_19882,test,clear,1,a bench in the snow,0.45,0,bench,0,,707.25
+IMG_20415,test,clear,1,a street with a fence and a street light,0.45,0,fence,1,Guard rail|Road|Tree,799.36
+IMG_20545,test,clear,1,a car parked next to a traffic cone,0.8,1,car|cone,1,Car,775.4
+IMG_19961,test,clear,1,a fire hydrant in the grass,0.8,1,hydrant,0,,746.69
+IMG_20050,test,cluttered_occluded,1,a concrete stair with a metal handrail,0.8,1,stair,1,Guard rail,779.38
+IMG_20709,test,clear,1,a dog is walking up some steps,0.8,1,steps,1,Dog,736.7
+IMG_19645,test,clear,1,a truck is driving down the street in a city,0.45,0,truck,1,Road|Tree,813.08
+IMG_19226,test,clear,1,a man in a helmet and leather jacket riding a motorcycle on a dirt road,0.45,0,motorcycle,1,Person|Road,943.91
+IMG_20189,test,cluttered_occluded,1,a bus parked in a lot with a lot of other vehicles,0.45,0,bus,1,Car,898.54
+IMG_19937,test,cluttered_occluded,1,two traffic cones on the sidewalk,0.8,1,cone,1,Road|Traffic Cone,712.1
+IMG_20422,test,clear,1,a street with cars parked on the side,0.45,0,car,1,Car|Road|Tree,753.83
+IMG_19693,test,cluttered_occluded,1,a car parked on the side of a street,0.45,0,car,1,Road|Tree,784.98
+IMG_19972,test,clear,1,a fire hydrant in the middle of a field,0.8,1,hydrant,0,,819.9
+IMG_19958,test,clear,1,a small plant in a pot on the floor,0.45,0,pot,0,,864.82
+IMG_20136,test,clear,1,a green motorcycle is parked in a studio,0.45,0,motorcycle,1,Motorcycle,798.98
+IMG_19239,test,clear,1,a man and woman sitting on a bike,0.45,0,bike,1,Person,770.59
+IMG_19324,test,low_light,1,a car driving down a road with a hill in the background,0.45,0,car,1,Car|Road,929.25
+IMG_20197,test,clear,1,a bus parked in a garage,0.45,0,bus,1,Building,720.02
+IMG_20430,test,clear,1,the road in front of the hotel,0.0,0,,1,Road,728.65
+IMG_19927,test,clear,1,a metal bench with a metal seat and a metal frame,0.45,0,bench,1,Bench|Chair,813.57
+IMG_20424,test,clear,1,a power line is seen in the fore of a utility line,0.0,0,,0,,843.32
+IMG_20303,test,clear,1,a car driving down a road with trees in the background,0.45,0,car,1,Car|Road|Tree,894.62
+IMG_19779,test,clear,1,a chair in a room with a door,0.45,0,chair,0,,797.06
+IMG_20077,test,clear,1,a metal fence with a metal post in the middle,0.45,0,fence,1,Electrical Pole,848.68
+IMG_19641,test,cluttered_occluded,1,a pink chair with black legs and a black frame,0.45,0,chair,0,,821.48
+IMG_20644,test,clear,1,a truck driving down a road with a blue and yellow truck,0.45,0,truck,1,Road,875.91
+IMG_20095,test,clear,1,a pole with a metal pole on it,0.8,1,pole,0,,760.54
+IMG_19881,test,clear,1,a bench in the snow,0.45,0,bench,0,,692.35
+IMG_20423,test,clear,1,a street with cars parked on the side,0.45,0,car,1,Car|Road|Tree,760.3
+IMG_20477,test,clear,1,a bicycle with a white background,0.45,0,bicycle,0,,698.05
+IMG_19858,test,clear,1,a group of three plastic trash cans,0.8,1,trash,0,,716.26
+IMG_20256,test,clear,1,a red truck driving down a highway,0.45,0,truck,1,Road,709.11
+IMG_20718,test,clear,1,a set of concrete steps,0.8,1,steps,0,,707.57
+IMG_19408,test,low_light,1,a bench in the middle of a park at night,0.45,0,bench,0,,789.16
+IMG_19860,test,clear,1,a bench in the snow,0.45,0,bench,0,,680.56
+IMG_20070,test,clear,1,a metal rail with a metal handle on it,0.0,0,,0,,758.54
+IMG_19310,test,clear,1,a metal rail on a road next to a forest,0.0,0,,1,Road|Tree,779.27
+IMG_19973,test,clear,1,a fire hydrant sitting on the side of a road,0.8,1,hydrant,1,Road,796.61
+IMG_19970,test,clear,1,a fire hydrant sitting on the ground,0.8,1,hydrant,0,,736.7
+IMG_20029,test,clear,1,a black trash can on the sidewalk,0.8,1,trash,1,Dustbin|Road,713.23
+IMG_19668,test,clear,1,a white car parked on the side of a street,0.45,0,car,1,Road|Tree,779.51
+IMG_20326,test,cluttered_occluded,1,a yellow bus parked in front of a building,0.45,0,bus,1,Building,798.69
+IMG_20806,test,low_light,1,a white car parked in a garage,0.45,0,car,1,Building,713.34
+IMG_20530,test,clear,1,a street sign with a man holding a shovel,0.0,0,,1,Person|Road|Traffic sign|Tree,764.03
+IMG_20626,test,clear,1,a yellow and white sign on a pole,0.8,1,pole,1,Traffic sign,734.84
+IMG_20016,test,clear,1,a metal sculpture on a wooden platform,0.0,0,,0,,716.37
+IMG_20482,test,clear,1,a road with a sign on it and a road sign on the side,0.0,0,,1,Road|Traffic sign,861.56
+IMG_20529,test,clear,1,a car is parked in a parking lot with orange cones,0.8,1,car|cone,1,Car,800.9
+IMG_19995,test,clear,1,a small plant in a blue pot,0.45,0,pot,0,,710.7
+IMG_20043,test,clear,1,a green trash can sitting on the grass,0.8,1,trash,1,Dustbin,736.12
+IMG_20421,test,clear,1,a street with cars parked on the side,0.45,0,car,1,Car|Road|Tree,736.07
+IMG_20333,test,clear,1,a double decker bus in the middle of the road,0.45,0,bus,1,Road,783.33
+IMG_19229,test,low_light,1,a motorcycle parked in a garage with a light on,0.45,0,motorcycle,1,Building,777.12
+IMG_19484,test,clear,1,a manhole with a manhole on the ground,0.88,1,hole|manhole,1,Person,772.21
+IMG_20602,test,cluttered_occluded,1,a motorcycle parked on the side of a road,0.45,0,motorcycle,1,Road,761.41
+IMG_19440,test,clear,1,manholes - manholes - manholes - manholes - manholes - manholes - manholes - manhole,0.88,1,hole|manhole,1,Person,1202.42
+IMG_20194,test,clear,1,a bus parked in the middle of a street,0.45,0,bus,1,Road|Tree,748.16
+IMG_19956,test,clear,1,a small plant in a pot on the floor,0.45,0,pot,0,,768.87
+IMG_19947,test,clear,1,a metal chair with a broken seat,0.8,1,broken|chair,1,Bench|Chair,721.79
+IMG_20247,test,clear,1,the new honda pcx150,0.0,0,,0,,733.43
+IMG_19938,test,clear,1,a traffic cone on the side of a road,0.8,1,cone,1,Road|Traffic Cone,813.66
+IMG_19329,test,clear,1,a car is on the side of the road,0.45,0,car,1,Car|Road,850.38
+IMG_20769,test,clear,1,a blue trash can with a red handle,0.8,1,trash,0,,766.84
+IMG_20017,test,clear,1,a gas furnace sits on a wooden block in a yard,0.0,0,,0,,808.38
+IMG_19791,test,clear,1,a chair in a room with a picture on the floor,0.45,0,chair,0,,831.08
+IMG_19392,test,clear,1,a person riding a bike down a street,0.45,0,bike,1,Bike|Person|Road|Tree,760.86
+IMG_19230,test,low_light,1,a motorcycle parked in front of a wooden wall,0.45,0,motorcycle,1,Building,779.5
+IMG_20607,test,clear,1,"a living room with a couch, chair and table",0.45,0,chair,0,,787.39
+IMG_20552,test,clear,1,a traffic cone on the side of a road,0.8,1,cone,1,Road,756.65
+IMG_19948,test,clear,1,a metal pole on the sidewalk,0.8,1,pole,1,Electrical Pole|Road,703.27
+IMG_19384,test,low_light,1,a car driving down a road with a shadow on the road,0.45,0,car,1,Car|Road,840.68
+IMG_19438,test,clear,1,a manhole with water droplets on it,0.88,1,hole|manhole,1,Person,764.82
+IMG_20292,test,clear,1,a manhole with flowers on it,0.88,1,hole|manhole,1,Person,755.22
+IMG_20475,test,clear,1,a green bike with a black rim and a white background,0.45,0,bike,0,,824.47
+IMG_19406,test,low_light,1,a bench in the middle of a city,0.45,0,bench,0,,742.64
+IMG_20642,test,clear,1,a yellow truck driving down a road next to a forest,0.45,0,truck,1,Road|Tree,809.05
+IMG_20335,test,clear,1,a bus is parked in a parking lot,0.45,0,bus,0,,750.2
+IMG_19926,test,clear,1,a traffic cone on the side of a road,0.8,1,cone,1,Road,758.6
+IMG_19864,test,clear,1,a black metal bench in the snow,0.45,0,bench,0,,736.79
+IMG_20418,test,clear,1,a street with cars and motorcycles parked on it,0.55,1,car|motorcycle,1,Car|Motorcycle|Road|Tree,775.78
+IMG_19998,test,clear,1,a pot of plants and a pot of plants,0.45,0,pot,0,,779.18
+IMG_19980,test,clear,1,a fire hydrant on the sidewalk,0.8,1,hydrant,1,Road,741.58
+IMG_19194,test,clear,1,a green plastic pot with a black base,0.45,0,pot,0,,781.61
+IMG_20388,test,clear,1,a black bike is leaning against a wall,0.45,0,bike,1,Building,746.59
+IMG_20088,test,clear,1,a yellow and black sign on a pole,0.8,1,pole,1,Traffic sign,741.34
+IMG_20745,test,clear,1,a close up of a concrete staircase,0.8,1,stair,0,,723.28
+IMG_19867,test,clear,1,a trash can be seen in the snow,0.8,1,trash,0,,741.66
+IMG_20774,test,clear,0,a car driving down a tunnel on a highway,0.45,0,car,1,Road,752.91
+IMG_20810,test,clear,0,a dog with its tongue out,0.0,0,,0,,701.2
+IMG_19391,test,clear,0,a street with a white arrow painted on it,0.0,0,,1,Tree,772.18
+IMG_20305,test,clear,0,a beagle puppy sitting on a white surface,0.0,0,,0,,758.51
+IMG_20274,test,cluttered_occluded,0,a group of people sitting in chairs,0.45,0,chair,1,Chair,713.04
+IMG_20441,test,clear,0,a yellow building with a yellow fence in front of it,0.45,0,fence,1,Guard rail,805.85
+IMG_20634,test,clear,0,a pug dog looking at the camera,0.0,0,,0,,754.22
+IMG_20307,test,clear,0,a woman playing with a dog in a field,0.0,0,,0,,785.48
+IMG_19274,test,clear,0,people crossing a street in tokyo,0.0,0,,1,Person|Road|Tree,708.13
+IMG_19470,test,clear,0,a street with a traffic light and a stop sign,0.0,0,,1,Traffic sign|Tree,855.17
+IMG_20591,test,cluttered_occluded,0,a building with a tree in the middle,0.0,0,,0,,735.02
+IMG_19316,test,clear,0,a city street with cars and pedestrians crossing,0.45,0,car,1,Car|Person|Road|Tree,767.6
+IMG_19461,test,cluttered_occluded,0,three young children running down the sidewalk,0.0,0,,1,Road,717.8
+IMG_19246,test,cluttered_occluded,0,mango trees in the field,0.0,0,,1,Person,668.03
+IMG_20230,test,clear,0,a stop sign with the word arrett,0.0,0,,0,,754.0
+IMG_20329,test,low_light,0,a bus drives through the rain,0.45,0,bus,0,,693.46
+IMG_19595,test,clear,0,a field with a tree in the middle,0.0,0,,0,,743.95
+IMG_20216,test,clear,0,a red and white circle with the number 100 on it,0.0,0,,0,,804.42
+IMG_20446,test,clear,0,a white building with windows and a blue sky,0.0,0,,0,,784.51
+IMG_20528,test,clear,0,a man walking with a backpack,0.0,0,,0,,696.61
+IMG_20243,test,low_light,0,stop sign on a black background,0.0,0,,0,,689.88
+IMG_19530,test,low_light,0,a person walking across a crosswalk on a street,0.0,0,,1,Person|Road|Tree,777.25
+IMG_20585,test,cluttered_occluded,0,a street with a brick wall and trees,0.0,0,,1,Building,788.92
+IMG_19337,test,clear,0,a field with trees and a soccer field,0.0,0,,0,,743.66
+IMG_19565,test,clear,0,a small tree in a field,0.0,0,,0,,696.7
+IMG_20604,test,cluttered_occluded,0,a white building with green shutters and a tree in front,0.0,0,,0,,831.82
+IMG_19824,test,clear,0,a road sign on the side of a mountain,0.0,0,,1,Road,756.7
+IMG_20296,test,clear,0,a puppy sitting on a table with its tongue out,0.0,0,,0,,774.8
+IMG_20611,test,cluttered_occluded,0,a group of kids running down a path,0.0,0,,0,,732.74
+IMG_19258,test,low_light,0,a black and white photo of a stairway,0.8,1,stair,1,Stairs,738.22
+IMG_19527,test,clear,0,a tree in the yard,0.0,0,,0,,668.07
+IMG_19381,test,clear,0,a person is walking down the street with a umbrella,0.0,0,,1,Person|Tree,855.48
+IMG_20453,test,clear,0,a building with a balcony and bals,0.0,0,,0,,772.19
+IMG_20324,test,clear,0,a bus parked in front of a building,0.45,0,bus,1,Building,742.47
+IMG_20001,test,clear,0,two potted plants on the steps of a building,0.8,1,pot|steps,1,Building|Stairs,787.97
+IMG_20012,test,clear,0,two small plants in pots on the ground,0.45,0,pot,0,,736.12
+IMG_20377,test,clear,0,a dog with a toy in its mouth,0.0,0,,0,,735.05
+IMG_19620,test,clear,0,a street sign with a car and a truck in the background,0.55,1,car|truck,1,Car|Road|Tree|Truck,819.5
+IMG_19387,test,clear,0,a car driving down a road with a white line,0.45,0,car,1,Car|Road,781.83
+IMG_20655,test,clear,0,a dog standing up and reaching its paw to the side,0.0,0,,0,,792.44
+IMG_20605,test,clear,0,"the angel oak tree in charleston, sc",0.0,0,,0,,734.36
+IMG_20462,test,clear,0,a brick building with a red brick wall,0.0,0,,0,,732.4
+IMG_20444,test,clear,0,a pink house with a fence in front,0.45,0,fence,1,Guard rail,738.03
+IMG_19211,test,cluttered_occluded,0,a man and woman are sitting at a table,0.0,0,,0,,760.88
+IMG_20235,test,low_light,0,a stop sign with the word stop on it,0.0,0,,0,,761.93
+IMG_19379,test,clear,0,a person standing on a floor with a laptop,0.0,0,,1,Person,775.69
+IMG_19497,test,clear,0,the scene of the shooting at the intersection of the intersection of the intersection and the intersection of the intersection,0.0,0,,0,,1007.01
+IMG_20573,test,clear,0,a husky dog peeking over a wall,0.0,0,,1,Building,723.92
+IMG_19373,test,clear,0,a street with a white line on it,0.0,0,,1,Tree,740.95
+IMG_20645,test,clear,0,a man in a sweater and brown pants is pointing at something,0.0,0,,0,,816.49
+IMG_20796,test,clear,0,a car driving down a street next to a tree,0.45,0,car,1,Car|Road|Tree,777.26
+IMG_19398,test,clear,0,a person walking down a street with a dog,0.0,0,,1,Dog|Person|Tree,759.33
+IMG_19540,test,low_light,0,a piano keyboard in the dark,0.0,0,,0,,704.43
+IMG_20632,test,clear,0,a dog with its tongue out,0.0,0,,0,,728.01
+IMG_20236,test,low_light,0,stop sign clipart stop sign clipart stop sign clipart stop stop stop stop stop stop stop stop stop stop stop stop stop stop stop stop,0.0,0,,0,,1272.45
+IMG_20374,test,clear,0,a small dog sitting on a couch,0.0,0,,0,,720.41
+IMG_20592,test,cluttered_occluded,0,a building with a lot of windows and a lot of windows,0.0,0,,0,,825.1
+IMG_20578,test,clear,0,two women standing next to each other women,0.0,0,,0,,753.47
+IMG_19773,test,clear,0,a chair in a room with a door,0.45,0,chair,0,,734.85
+IMG_20600,test,clear,0,a sign that says parking is on the side of a road,0.0,0,,0,,817.06
+IMG_20781,test,clear,0,a street with buildings and a clock tower,0.0,0,,1,Building|Road|Tree,745.06
+IMG_20408,test,cluttered_occluded,0,a man holding the hand of a small child,0.0,0,,0,,842.8
+IMG_20815,test,clear,0,a car is smoking a lot of smoke,0.45,0,car,0,,864.34
+IMG_20222,test,clear,0,a red and white sign with the number 100,0.0,0,,0,,775.06
+IMG_20603,test,cluttered_occluded,0,a white building with green shutters and a green door,0.0,0,,0,,795.93
+IMG_19386,test,low_light,0,a car driving down a road with a shadow on the ground,0.45,0,car,1,Car|Road,813.29
+IMG_20599,test,cluttered_occluded,0,a street sign in the middle of a town,0.0,0,,0,,751.85
+IMG_20773,test,clear,0,a dog ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya ya,0.0,0,,0,,1008.36
+IMG_19569,test,clear,0,a small tree in the middle of a yard,0.0,0,,0,,751.37
+IMG_20372,test,clear,0,a dog laying on the floor next to a dog crate,0.0,0,,0,,802.7
+IMG_19395,test,clear,0,a street with a white line painted on it,0.0,0,,1,Tree,759.8
+IMG_19209,test,cluttered_occluded,0,a man and woman sitting at a table,0.0,0,,0,,769.33
+IMG_19521,test,low_light,0,a small tree in the middle of a green field,0.0,0,,0,,843.97
+IMG_20438,test,clear,0,a house with a car parked in front of it,0.45,0,car,1,Car,797.72
+IMG_20809,test,clear,0,a small dog sitting on the floor with a towel,0.0,0,,0,,791.97
+IMG_20373,test,clear,0,a small dog with a brown background,0.0,0,,0,,715.77
+IMG_20448,test,clear,0,the building where the apartment is located,0.0,0,,0,,713.92
+IMG_20470,test,clear,0,the building where the apartment is located,0.0,0,,0,,715.71
+IMG_20797,test,clear,0,a view of a street with houses and trees,0.0,0,,1,Building|Road|Tree,764.95
+IMG_19454,test,clear,0,a street with a white crosswalk on it,0.0,0,,1,Road|Tree,759.64
+IMG_20231,test,clear,0,a sign with the word stop police,0.0,0,,0,,716.39
+IMG_20464,test,clear,0,the building where the apartment is located,0.0,0,,0,,765.75
+IMG_20115,test,clear,0,a young boy running to first base during a baseball game,0.0,0,,0,,841.66
+IMG_19999,test,clear,0,a plant in a yellow pot on the ground,0.45,0,pot,0,,774.34
+IMG_20622,test,clear,0,a white and brown building with a green lawn,0.0,0,,0,,762.23
+IMG_20567,test,clear,0,a mother and child walking down a street,0.0,0,,1,Road|Tree,734.88
+IMG_19420,test,low_light,0,a group of children running in a race,0.0,0,,0,,738.25
+IMG_20472,test,clear,0,a building with a car parked in front of it,0.45,0,car,1,Car,789.52
+IMG_19335,test,clear,0,a black and white image of a zebra crossing,0.0,0,,0,,760.93
+IMG_20808,test,clear,0,three children walking across a wooden bridge,0.0,0,,0,,730.14
+IMG_20804,test,clear,0,a dog sitting on the floor next to a bowl of food,0.0,0,,0,,813.76
+IMG_19553,test,clear,0,a tree in a field with a cloudy sky,0.0,0,,0,,759.85
+IMG_19711,test,clear,0,a man running in a tunnel,0.0,0,,0,,701.42
+IMG_20466,test,clear,0,the building where the hotel is located,0.0,0,,0,,727.51
+IMG_20218,test,clear,0,a red and white sign with the number 100,0.0,0,,0,,767.51
+IMG_20154,test,clear,0,a road sign on the side of a road,0.0,0,,1,Road,750.61
+IMG_19385,test,low_light,0,a curved road with a white line on it,0.0,0,,1,Road,755.25
+IMG_20241,test,clear,0,the logo for stop,0.0,0,,0,,650.52
+IMG_19374,test,clear,0,a car driving down a street with a white line painted on the road,0.45,0,car,1,Car|Tree,861.05
+IMG_20240,test,low_light,0,a stop sign with the word stop in white,0.0,0,,0,,758.9
